@@ -22047,56 +22047,6 @@
     },
     "coaches": [
       {
-        "id": 16404,
-        "name": "T. Simons",
-        "firstname": null,
-        "lastname": null,
-        "age": null,
-        "birth": {
-          "date": null,
-          "place": null,
-          "country": null
-        },
-        "nationality": null,
-        "height": null,
-        "weight": null,
-        "photo": "https://media.api-sports.io/football/coachs/16404.png",
-        "team": {
-          "id": 261,
-          "name": "KVC Westerlo",
-          "logo": "https://media.api-sports.io/football/teams/261.png"
-        },
-        "career": [
-          {
-            "team": {
-              "id": 261,
-              "name": "KVC Westerlo",
-              "logo": "https://media.api-sports.io/football/teams/261.png"
-            },
-            "start": "2024-08-01",
-            "end": null
-          },
-          {
-            "team": {
-              "id": 6215,
-              "name": "Dender",
-              "logo": "https://media.api-sports.io/football/teams/6215.png"
-            },
-            "start": "2023-02-01",
-            "end": "2024-07-01"
-          },
-          {
-            "team": {
-              "id": 600,
-              "name": "Zulte Waregem",
-              "logo": "https://media.api-sports.io/football/teams/600.png"
-            },
-            "start": "2021-12-01",
-            "end": "2022-04-01"
-          }
-        ]
-      },
-      {
         "id": 20126,
         "name": "I. Charaï",
         "firstname": "Issame",
@@ -22225,12 +22175,12 @@
         "name": "KVC Westerlo",
         "logo": "https://media.api-sports.io/football/teams/261.png"
       },
-      "form": "LLLDWWWWDLLLL",
+      "form": "LLLDWWWWDLLLLL",
       "fixtures": {
         "played": {
           "home": 7,
-          "away": 6,
-          "total": 13
+          "away": 7,
+          "total": 14
         },
         "wins": {
           "home": 2,
@@ -22244,114 +22194,46 @@
         },
         "loses": {
           "home": 3,
-          "away": 4,
-          "total": 7
+          "away": 5,
+          "total": 8
         }
       },
       "goals": {
         "for": {
           "total": {
             "home": 17,
-            "away": 9,
-            "total": 26
+            "away": 10,
+            "total": 27
           },
           "average": {
             "home": "2.4",
-            "away": "1.5",
-            "total": "2.0"
+            "away": "1.4",
+            "total": "1.9"
           },
           "minute": {
             "0-15": {
               "total": 6,
-              "percentage": "24.00%"
+              "percentage": "23.08%"
             },
             "16-30": {
               "total": 1,
-              "percentage": "4.00%"
+              "percentage": "3.85%"
             },
             "31-45": {
               "total": 3,
-              "percentage": "12.00%"
-            },
-            "46-60": {
-              "total": 5,
-              "percentage": "20.00%"
-            },
-            "61-75": {
-              "total": 3,
-              "percentage": "12.00%"
-            },
-            "76-90": {
-              "total": 7,
-              "percentage": "28.00%"
-            },
-            "91-105": {
-              "total": null,
-              "percentage": null
-            },
-            "106-120": {
-              "total": null,
-              "percentage": null
-            }
-          },
-          "under_over": {
-            "0.5": {
-              "over": 10,
-              "under": 3
-            },
-            "1.5": {
-              "over": 7,
-              "under": 6
-            },
-            "2.5": {
-              "over": 4,
-              "under": 9
-            },
-            "3.5": {
-              "over": 4,
-              "under": 9
-            },
-            "4.5": {
-              "over": 1,
-              "under": 12
-            }
-          }
-        },
-        "against": {
-          "total": {
-            "home": 21,
-            "away": 12,
-            "total": 33
-          },
-          "average": {
-            "home": "3.0",
-            "away": "2.0",
-            "total": "2.5"
-          },
-          "minute": {
-            "0-15": {
-              "total": 1,
-              "percentage": "2.94%"
-            },
-            "16-30": {
-              "total": 4,
-              "percentage": "11.76%"
-            },
-            "31-45": {
-              "total": 7,
-              "percentage": "20.59%"
+              "percentage": "11.54%"
             },
             "46-60": {
               "total": 6,
-              "percentage": "17.65%"
+              "percentage": "23.08%"
             },
             "61-75": {
-              "total": 9,
-              "percentage": "26.47%"
+              "total": 3,
+              "percentage": "11.54%"
             },
             "76-90": {
               "total": 7,
-              "percentage": "20.59%"
+              "percentage": "26.92%"
             },
             "91-105": {
               "total": null,
@@ -22365,23 +22247,91 @@
           "under_over": {
             "0.5": {
               "over": 11,
+              "under": 3
+            },
+            "1.5": {
+              "over": 7,
+              "under": 7
+            },
+            "2.5": {
+              "over": 4,
+              "under": 10
+            },
+            "3.5": {
+              "over": 4,
+              "under": 10
+            },
+            "4.5": {
+              "over": 1,
+              "under": 13
+            }
+          }
+        },
+        "against": {
+          "total": {
+            "home": 21,
+            "away": 14,
+            "total": 35
+          },
+          "average": {
+            "home": "3.0",
+            "away": "2.0",
+            "total": "2.5"
+          },
+          "minute": {
+            "0-15": {
+              "total": 1,
+              "percentage": "2.78%"
+            },
+            "16-30": {
+              "total": 5,
+              "percentage": "13.89%"
+            },
+            "31-45": {
+              "total": 8,
+              "percentage": "22.22%"
+            },
+            "46-60": {
+              "total": 6,
+              "percentage": "16.67%"
+            },
+            "61-75": {
+              "total": 9,
+              "percentage": "25.00%"
+            },
+            "76-90": {
+              "total": 7,
+              "percentage": "19.44%"
+            },
+            "91-105": {
+              "total": null,
+              "percentage": null
+            },
+            "106-120": {
+              "total": null,
+              "percentage": null
+            }
+          },
+          "under_over": {
+            "0.5": {
+              "over": 12,
               "under": 2
             },
             "1.5": {
-              "over": 9,
+              "over": 10,
               "under": 4
             },
             "2.5": {
               "over": 6,
-              "under": 7
+              "under": 8
             },
             "3.5": {
               "over": 5,
-              "under": 8
+              "under": 9
             },
             "4.5": {
               "over": 2,
-              "under": 11
+              "under": 12
             }
           }
         }
@@ -22435,7 +22385,7 @@
       "lineups": [
         {
           "formation": "4-2-3-1",
-          "played": 11
+          "played": 12
         },
         {
           "formation": "3-4-2-1",
@@ -22453,28 +22403,28 @@
             "percentage": null
           },
           "16-30": {
-            "total": 2,
-            "percentage": "11.76%"
+            "total": 3,
+            "percentage": "16.67%"
           },
           "31-45": {
             "total": 3,
-            "percentage": "17.65%"
+            "percentage": "16.67%"
           },
           "46-60": {
             "total": 2,
-            "percentage": "11.76%"
+            "percentage": "11.11%"
           },
           "61-75": {
             "total": 6,
-            "percentage": "35.29%"
+            "percentage": "33.33%"
           },
           "76-90": {
             "total": 3,
-            "percentage": "17.65%"
+            "percentage": "16.67%"
           },
           "91-105": {
             "total": 1,
-            "percentage": "5.88%"
+            "percentage": "5.56%"
           },
           "106-120": {
             "total": null,
@@ -22517,7 +22467,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "2759": {
     "team": {
@@ -31231,22 +31181,22 @@
         "name": "Estoril",
         "logo": "https://media.api-sports.io/football/teams/230.png"
       },
-      "form": "DLLLDLLLLLL",
+      "form": "DLLLDLLLLLLDW",
       "fixtures": {
         "played": {
-          "home": 5,
+          "home": 7,
           "away": 6,
-          "total": 11
+          "total": 13
         },
         "wins": {
-          "home": 0,
+          "home": 1,
           "away": 0,
-          "total": 0
+          "total": 1
         },
         "draws": {
-          "home": 2,
+          "home": 3,
           "away": 0,
-          "total": 2
+          "total": 3
         },
         "loses": {
           "home": 3,
@@ -31257,14 +31207,14 @@
       "goals": {
         "for": {
           "total": {
-            "home": 3,
+            "home": 5,
             "away": 3,
-            "total": 6
+            "total": 8
           },
           "average": {
-            "home": "0.6",
+            "home": "0.7",
             "away": "0.5",
-            "total": "0.5"
+            "total": "0.6"
           },
           "minute": {
             "0-15": {
@@ -31276,24 +31226,24 @@
               "percentage": null
             },
             "31-45": {
-              "total": null,
-              "percentage": null
+              "total": 1,
+              "percentage": "12.50%"
             },
             "46-60": {
               "total": 2,
-              "percentage": "33.33%"
+              "percentage": "25.00%"
             },
             "61-75": {
               "total": 2,
-              "percentage": "33.33%"
+              "percentage": "25.00%"
             },
             "76-90": {
               "total": 2,
-              "percentage": "33.33%"
+              "percentage": "25.00%"
             },
             "91-105": {
-              "total": null,
-              "percentage": null
+              "total": 1,
+              "percentage": "12.50%"
             },
             "106-120": {
               "total": null,
@@ -31302,24 +31252,24 @@
           },
           "under_over": {
             "0.5": {
-              "over": 6,
-              "under": 5
+              "over": 7,
+              "under": 6
             },
             "1.5": {
-              "over": 0,
-              "under": 11
+              "over": 1,
+              "under": 12
             },
             "2.5": {
               "over": 0,
-              "under": 11
+              "under": 13
             },
             "3.5": {
               "over": 0,
-              "under": 11
+              "under": 13
             },
             "4.5": {
               "over": 0,
-              "under": 11
+              "under": 13
             }
           }
         },
@@ -31330,9 +31280,9 @@
             "total": 23
           },
           "average": {
-            "home": "1.6",
+            "home": "1.1",
             "away": "2.5",
-            "total": "2.1"
+            "total": "1.8"
           },
           "minute": {
             "0-15": {
@@ -31352,12 +31302,12 @@
               "percentage": "8.70%"
             },
             "61-75": {
-              "total": 8,
-              "percentage": "34.78%"
+              "total": 7,
+              "percentage": "30.43%"
             },
             "76-90": {
-              "total": 4,
-              "percentage": "17.39%"
+              "total": 5,
+              "percentage": "21.74%"
             },
             "91-105": {
               "total": null,
@@ -31371,23 +31321,23 @@
           "under_over": {
             "0.5": {
               "over": 10,
-              "under": 1
+              "under": 3
             },
             "1.5": {
               "over": 8,
-              "under": 3
+              "under": 5
             },
             "2.5": {
               "over": 3,
-              "under": 8
+              "under": 10
             },
             "3.5": {
               "over": 2,
-              "under": 9
+              "under": 11
             },
             "4.5": {
               "over": 0,
-              "under": 11
+              "under": 13
             }
           }
         }
@@ -31396,10 +31346,10 @@
         "streak": {
           "wins": 0,
           "draws": 1,
-          "loses": 3
+          "loses": 6
         },
         "wins": {
-          "home": null,
+          "home": "2-0",
           "away": null
         },
         "loses": {
@@ -31408,7 +31358,7 @@
         },
         "goals": {
           "for": {
-            "home": 1,
+            "home": 2,
             "away": 1
           },
           "against": {
@@ -31418,14 +31368,14 @@
         }
       },
       "clean_sheet": {
-        "home": 1,
+        "home": 3,
         "away": 0,
-        "total": 1
+        "total": 3
       },
       "failed_to_score": {
-        "home": 2,
+        "home": 3,
         "away": 3,
-        "total": 5
+        "total": 6
       },
       "penalty": {
         "scored": {
@@ -31441,18 +31391,14 @@
       "lineups": [
         {
           "formation": "4-2-3-1",
-          "played": 6
+          "played": 7
         },
         {
           "formation": "3-4-2-1",
-          "played": 2
+          "played": 4
         },
         {
           "formation": "3-4-3",
-          "played": 1
-        },
-        {
-          "formation": "4-3-3",
           "played": 1
         },
         {
@@ -31463,32 +31409,32 @@
       "cards": {
         "yellow": {
           "0-15": {
-            "total": 1,
-            "percentage": "4.35%"
+            "total": 2,
+            "percentage": "7.69%"
           },
           "16-30": {
-            "total": 4,
-            "percentage": "17.39%"
+            "total": 5,
+            "percentage": "19.23%"
           },
           "31-45": {
-            "total": 5,
-            "percentage": "21.74%"
+            "total": 6,
+            "percentage": "23.08%"
           },
           "46-60": {
             "total": 1,
-            "percentage": "4.35%"
+            "percentage": "3.85%"
           },
           "61-75": {
             "total": 5,
-            "percentage": "21.74%"
+            "percentage": "19.23%"
           },
           "76-90": {
             "total": 6,
-            "percentage": "26.09%"
+            "percentage": "23.08%"
           },
           "91-105": {
             "total": 1,
-            "percentage": "4.35%"
+            "percentage": "3.85%"
           },
           "106-120": {
             "total": null,
@@ -31505,8 +31451,8 @@
             "percentage": null
           },
           "31-45": {
-            "total": 1,
-            "percentage": "50.00%"
+            "total": 2,
+            "percentage": "66.67%"
           },
           "46-60": {
             "total": null,
@@ -31514,7 +31460,7 @@
           },
           "61-75": {
             "total": 1,
-            "percentage": "50.00%"
+            "percentage": "33.33%"
           },
           "76-90": {
             "total": null,
@@ -31531,7 +31477,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "80": {
     "team": {
@@ -35580,6 +35526,146 @@
     },
     "coaches": [
       {
+        "id": 4236,
+        "name": "A. Franco",
+        "firstname": "Antonio",
+        "lastname": "Franco López",
+        "age": 44,
+        "birth": {
+          "date": "1981-08-28",
+          "place": "Caracas",
+          "country": "Venezuela"
+        },
+        "nationality": "Venezuela",
+        "height": null,
+        "weight": null,
+        "photo": "https://media.api-sports.io/football/coachs/4236.png",
+        "team": {
+          "id": 214,
+          "name": "Marítimo",
+          "logo": "https://media.api-sports.io/football/teams/214.png"
+        },
+        "career": [
+          {
+            "team": {
+              "id": 214,
+              "name": "Marítimo",
+              "logo": "https://media.api-sports.io/football/teams/214.png"
+            },
+            "start": "2024-02-01",
+            "end": null
+          },
+          {
+            "team": {
+              "id": 2811,
+              "name": "Monagas",
+              "logo": "https://media.api-sports.io/football/teams/2811.png"
+            },
+            "start": "2023-07-01",
+            "end": "2023-10-01"
+          },
+          {
+            "team": {
+              "id": 2824,
+              "name": "Mineros de Guayana",
+              "logo": "https://media.api-sports.io/football/teams/2824.png"
+            },
+            "start": "2023-01-01",
+            "end": "2023-04-01"
+          },
+          {
+            "team": {
+              "id": 2810,
+              "name": "Carabobo",
+              "logo": "https://media.api-sports.io/football/teams/2810.png"
+            },
+            "start": "2022-07-01",
+            "end": "2022-10-01"
+          },
+          {
+            "team": {
+              "id": 2829,
+              "name": "Yaracuyanos",
+              "logo": "https://media.api-sports.io/football/teams/2829.png"
+            },
+            "start": "2021-05-01",
+            "end": "2021-09-01"
+          },
+          {
+            "team": {
+              "id": 9583,
+              "name": "Izarra",
+              "logo": "https://media.api-sports.io/football/teams/9583.png"
+            },
+            "start": "2021-01-01",
+            "end": "2021-03-01"
+          },
+          {
+            "team": {
+              "id": 2810,
+              "name": "Carabobo",
+              "logo": "https://media.api-sports.io/football/teams/2810.png"
+            },
+            "start": "2019-12-01",
+            "end": "2020-10-01"
+          },
+          {
+            "team": {
+              "id": 9583,
+              "name": "Izarra",
+              "logo": "https://media.api-sports.io/football/teams/9583.png"
+            },
+            "start": "2019-10-01",
+            "end": "2019-10-01"
+          },
+          {
+            "team": {
+              "id": 2809,
+              "name": "Atlético Venezuela",
+              "logo": "https://media.api-sports.io/football/teams/2809.png"
+            },
+            "start": "2018-03-01",
+            "end": "2018-12-01"
+          },
+          {
+            "team": {
+              "id": 2817,
+              "name": "Aragua",
+              "logo": "https://media.api-sports.io/football/teams/2817.png"
+            },
+            "start": "2016-12-01",
+            "end": "2017-12-01"
+          },
+          {
+            "team": {
+              "id": 2808,
+              "name": "Caracas",
+              "logo": "https://media.api-sports.io/football/teams/2808.png"
+            },
+            "start": "2015-12-01",
+            "end": "2016-11-01"
+          },
+          {
+            "team": {
+              "id": 2810,
+              "name": "Carabobo",
+              "logo": "https://media.api-sports.io/football/teams/2810.png"
+            },
+            "start": "2015-10-01",
+            "end": "2015-12-01"
+          },
+          {
+            "team": {
+              "id": 2824,
+              "name": "Mineros de Guayana",
+              "logo": "https://media.api-sports.io/football/teams/2824.png"
+            },
+            "start": "2015-03-01",
+            "end": "2015-05-01"
+          }
+        ]
+      },
+      {
         "id": 26808,
         "name": "Miguel Moita",
         "firstname": null,
@@ -35658,12 +35744,12 @@
         "name": "Maritimo",
         "logo": "https://media.api-sports.io/football/teams/214.png"
       },
-      "form": "WWDLLLDLLLL",
+      "form": "WWDLLLDLLLLLL",
       "fixtures": {
         "played": {
-          "home": 6,
-          "away": 5,
-          "total": 11
+          "home": 7,
+          "away": 6,
+          "total": 13
         },
         "wins": {
           "home": 1,
@@ -35676,22 +35762,22 @@
           "total": 2
         },
         "loses": {
-          "home": 4,
-          "away": 3,
-          "total": 7
+          "home": 5,
+          "away": 4,
+          "total": 9
         }
       },
       "goals": {
         "for": {
           "total": {
-            "home": 5,
-            "away": 5,
-            "total": 10
+            "home": 6,
+            "away": 7,
+            "total": 13
           },
           "average": {
-            "home": "0.8",
-            "away": "1.0",
-            "total": "0.9"
+            "home": "0.9",
+            "away": "1.2",
+            "total": "1.0"
           },
           "minute": {
             "0-15": {
@@ -35700,91 +35786,23 @@
             },
             "16-30": {
               "total": 3,
-              "percentage": "27.27%"
+              "percentage": "23.08%"
             },
             "31-45": {
-              "total": null,
-              "percentage": null
+              "total": 1,
+              "percentage": "7.69%"
             },
             "46-60": {
-              "total": 1,
-              "percentage": "9.09%"
+              "total": 2,
+              "percentage": "15.38%"
             },
             "61-75": {
               "total": 2,
-              "percentage": "18.18%"
-            },
-            "76-90": {
-              "total": 4,
-              "percentage": "36.36%"
-            },
-            "91-105": {
-              "total": 1,
-              "percentage": "9.09%"
-            },
-            "106-120": {
-              "total": null,
-              "percentage": null
-            }
-          },
-          "under_over": {
-            "0.5": {
-              "over": 8,
-              "under": 3
-            },
-            "1.5": {
-              "over": 2,
-              "under": 9
-            },
-            "2.5": {
-              "over": 0,
-              "under": 11
-            },
-            "3.5": {
-              "over": 0,
-              "under": 11
-            },
-            "4.5": {
-              "over": 0,
-              "under": 11
-            }
-          }
-        },
-        "against": {
-          "total": {
-            "home": 11,
-            "away": 12,
-            "total": 23
-          },
-          "average": {
-            "home": "1.8",
-            "away": "2.4",
-            "total": "2.1"
-          },
-          "minute": {
-            "0-15": {
-              "total": 3,
-              "percentage": "13.64%"
-            },
-            "16-30": {
-              "total": 3,
-              "percentage": "13.64%"
-            },
-            "31-45": {
-              "total": 6,
-              "percentage": "27.27%"
-            },
-            "46-60": {
-              "total": 4,
-              "percentage": "18.18%"
-            },
-            "61-75": {
-              "total": 1,
-              "percentage": "4.55%"
+              "percentage": "15.38%"
             },
             "76-90": {
               "total": 5,
-              "percentage": "22.73%"
+              "percentage": "38.46%"
             },
             "91-105": {
               "total": null,
@@ -35798,23 +35816,91 @@
           "under_over": {
             "0.5": {
               "over": 10,
+              "under": 3
+            },
+            "1.5": {
+              "over": 3,
+              "under": 10
+            },
+            "2.5": {
+              "over": 0,
+              "under": 13
+            },
+            "3.5": {
+              "over": 0,
+              "under": 13
+            },
+            "4.5": {
+              "over": 0,
+              "under": 13
+            }
+          }
+        },
+        "against": {
+          "total": {
+            "home": 13,
+            "away": 15,
+            "total": 28
+          },
+          "average": {
+            "home": "1.9",
+            "away": "2.5",
+            "total": "2.2"
+          },
+          "minute": {
+            "0-15": {
+              "total": 3,
+              "percentage": "10.71%"
+            },
+            "16-30": {
+              "total": 5,
+              "percentage": "17.86%"
+            },
+            "31-45": {
+              "total": 7,
+              "percentage": "25.00%"
+            },
+            "46-60": {
+              "total": 6,
+              "percentage": "21.43%"
+            },
+            "61-75": {
+              "total": 1,
+              "percentage": "3.57%"
+            },
+            "76-90": {
+              "total": 6,
+              "percentage": "21.43%"
+            },
+            "91-105": {
+              "total": null,
+              "percentage": null
+            },
+            "106-120": {
+              "total": null,
+              "percentage": null
+            }
+          },
+          "under_over": {
+            "0.5": {
+              "over": 12,
               "under": 1
             },
             "1.5": {
-              "over": 8,
+              "over": 10,
               "under": 3
             },
             "2.5": {
-              "over": 3,
-              "under": 8
+              "over": 4,
+              "under": 9
             },
             "3.5": {
               "over": 1,
-              "under": 10
+              "under": 12
             },
             "4.5": {
               "over": 1,
-              "under": 10
+              "under": 12
             }
           }
         }
@@ -35856,19 +35942,19 @@
       },
       "penalty": {
         "scored": {
-          "total": 1,
+          "total": 2,
           "percentage": "100.00%"
         },
         "missed": {
           "total": 0,
           "percentage": "0%"
         },
-        "total": 1
+        "total": 2
       },
       "lineups": [
         {
           "formation": "4-2-3-1",
-          "played": 8
+          "played": 9
         },
         {
           "formation": "4-3-3",
@@ -35877,37 +35963,41 @@
         {
           "formation": "3-4-3",
           "played": 1
+        },
+        {
+          "formation": "5-4-1",
+          "played": 1
         }
       ],
       "cards": {
         "yellow": {
           "0-15": {
             "total": 1,
-            "percentage": "4.17%"
+            "percentage": "2.78%"
           },
           "16-30": {
-            "total": null,
-            "percentage": null
+            "total": 1,
+            "percentage": "2.78%"
           },
           "31-45": {
-            "total": 9,
-            "percentage": "37.50%"
+            "total": 10,
+            "percentage": "27.78%"
           },
           "46-60": {
-            "total": 4,
+            "total": 6,
             "percentage": "16.67%"
           },
           "61-75": {
-            "total": 4,
-            "percentage": "16.67%"
+            "total": 9,
+            "percentage": "25.00%"
           },
           "76-90": {
-            "total": 2,
-            "percentage": "8.33%"
+            "total": 5,
+            "percentage": "13.89%"
           },
           "91-105": {
             "total": 4,
-            "percentage": "16.67%"
+            "percentage": "11.11%"
           },
           "106-120": {
             "total": null,
@@ -35937,11 +36027,11 @@
           },
           "76-90": {
             "total": 1,
-            "percentage": "50.00%"
+            "percentage": "100.00%"
           },
           "91-105": {
-            "total": 1,
-            "percentage": "50.00%"
+            "total": null,
+            "percentage": null
           },
           "106-120": {
             "total": null,
@@ -35950,7 +36040,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "460": {
     "team": {
@@ -38853,15 +38943,15 @@
       {
         "id": 3884,
         "name": "D. Spanos",
-        "firstname": null,
-        "lastname": null,
-        "age": null,
+        "firstname": "Dimitris",
+        "lastname": "Spanos",
+        "age": 56,
         "birth": {
-          "date": null,
+          "date": "1969-07-13",
           "place": null,
-          "country": null
+          "country": "Greece"
         },
-        "nationality": null,
+        "nationality": "Greece",
         "height": null,
         "weight": null,
         "photo": "https://media.api-sports.io/football/coachs/3884.png",
@@ -38877,16 +38967,16 @@
               "name": "Kalamata",
               "logo": "https://media.api-sports.io/football/teams/5046.png"
             },
-            "start": "2024-11-01",
+            "start": "2024-10-01",
             "end": null
           },
           {
             "team": {
               "id": 2096,
-              "name": "Kissamikos",
+              "name": "Chania",
               "logo": "https://media.api-sports.io/football/teams/2096.png"
             },
-            "start": "2024-09-01",
+            "start": "2024-07-01",
             "end": "2024-10-01"
           },
           {
@@ -38895,8 +38985,17 @@
               "name": "Ionikos",
               "logo": "https://media.api-sports.io/football/teams/7513.png"
             },
-            "start": "2021-01-01",
-            "end": "2024-05-01"
+            "start": "2024-01-01",
+            "end": "2024-06-01"
+          },
+          {
+            "team": {
+              "id": 7513,
+              "name": "Ionikos",
+              "logo": "https://media.api-sports.io/football/teams/7513.png"
+            },
+            "start": "2020-09-01",
+            "end": "2023-01-01"
           },
           {
             "team": {
@@ -38909,21 +39008,39 @@
           },
           {
             "team": {
+              "id": 2104,
+              "name": "Doxa Dramas",
+              "logo": "https://media.api-sports.io/football/teams/2104.png"
+            },
+            "start": "2019-03-01",
+            "end": "2019-09-01"
+          },
+          {
+            "team": {
               "id": 2111,
-              "name": "AOK Kerkyra",
+              "name": "Kerkyra",
               "logo": "https://media.api-sports.io/football/teams/2111.png"
             },
-            "start": "2018-09-01",
-            "end": "2019-01-01"
+            "start": "2018-07-01",
+            "end": "2019-02-01"
           },
           {
             "team": {
               "id": 1123,
-              "name": "Aris Thessalonikis",
+              "name": "Aris",
               "logo": "https://media.api-sports.io/football/teams/1123.png"
             },
-            "start": "2017-09-01",
-            "end": "2018-03-01"
+            "start": "2017-07-01",
+            "end": "2018-05-01"
+          },
+          {
+            "team": {
+              "id": 2097,
+              "name": "Panegialios",
+              "logo": "https://media.api-sports.io/football/teams/2097.png"
+            },
+            "start": "2017-01-01",
+            "end": "2017-06-01"
           },
           {
             "team": {
@@ -38931,17 +39048,26 @@
               "name": "Apollon Smirnis",
               "logo": "https://media.api-sports.io/football/teams/951.png"
             },
-            "start": "2016-10-01",
+            "start": "2016-07-01",
             "end": "2016-12-01"
           },
           {
             "team": {
+              "id": 956,
+              "name": "Lamia",
+              "logo": "https://media.api-sports.io/football/teams/956.png"
+            },
+            "start": "2016-01-01",
+            "end": "2016-06-01"
+          },
+          {
+            "team": {
               "id": 2106,
-              "name": "Panachaiki FC",
+              "name": "Panachaiki",
               "logo": "https://media.api-sports.io/football/teams/2106.png"
             },
             "start": "2014-08-01",
-            "end": "2015-12-01"
+            "end": "2016-01-01"
           }
         ]
       },
@@ -39137,17 +39263,17 @@
         "name": "Kalamata",
         "logo": "https://media.api-sports.io/football/teams/5046.png"
       },
-      "form": "LLDWLWWLDDLD",
+      "form": "LLDWLWWLDDLDWW",
       "fixtures": {
         "played": {
-          "home": 6,
+          "home": 8,
           "away": 6,
-          "total": 12
+          "total": 14
         },
         "wins": {
-          "home": 2,
+          "home": 4,
           "away": 1,
-          "total": 3
+          "total": 5
         },
         "draws": {
           "home": 1,
@@ -39163,39 +39289,39 @@
       "goals": {
         "for": {
           "total": {
-            "home": 10,
+            "home": 15,
             "away": 7,
-            "total": 17
+            "total": 22
           },
           "average": {
-            "home": "1.7",
+            "home": "1.9",
             "away": "1.2",
-            "total": "1.4"
+            "total": "1.6"
           },
           "minute": {
             "0-15": {
-              "total": 1,
-              "percentage": "6.25%"
+              "total": 2,
+              "percentage": "9.52%"
             },
             "16-30": {
-              "total": 3,
-              "percentage": "18.75%"
+              "total": 4,
+              "percentage": "19.05%"
             },
             "31-45": {
-              "total": 1,
-              "percentage": "6.25%"
+              "total": 2,
+              "percentage": "9.52%"
             },
             "46-60": {
-              "total": 6,
-              "percentage": "37.50%"
+              "total": 7,
+              "percentage": "33.33%"
             },
             "61-75": {
-              "total": 2,
-              "percentage": "12.50%"
+              "total": 3,
+              "percentage": "14.29%"
             },
             "76-90": {
               "total": 3,
-              "percentage": "18.75%"
+              "percentage": "14.29%"
             },
             "91-105": {
               "total": null,
@@ -39208,62 +39334,62 @@
           },
           "under_over": {
             "0.5": {
-              "over": 8,
+              "over": 10,
               "under": 4
             },
             "1.5": {
-              "over": 5,
+              "over": 7,
               "under": 7
             },
             "2.5": {
-              "over": 3,
-              "under": 9
+              "over": 4,
+              "under": 10
             },
             "3.5": {
               "over": 1,
-              "under": 11
+              "under": 13
             },
             "4.5": {
               "over": 0,
-              "under": 12
+              "under": 14
             }
           }
         },
         "against": {
           "total": {
-            "home": 10,
+            "home": 12,
             "away": 12,
-            "total": 22
+            "total": 24
           },
           "average": {
-            "home": "1.7",
+            "home": "1.5",
             "away": "2.0",
-            "total": "1.8"
+            "total": "1.7"
           },
           "minute": {
             "0-15": {
               "total": 1,
-              "percentage": "4.35%"
+              "percentage": "4.00%"
             },
             "16-30": {
               "total": 2,
-              "percentage": "8.70%"
+              "percentage": "8.00%"
             },
             "31-45": {
-              "total": 6,
-              "percentage": "26.09%"
+              "total": 7,
+              "percentage": "28.00%"
             },
             "46-60": {
               "total": 6,
-              "percentage": "26.09%"
+              "percentage": "24.00%"
             },
             "61-75": {
               "total": 3,
-              "percentage": "13.04%"
+              "percentage": "12.00%"
             },
             "76-90": {
-              "total": 5,
-              "percentage": "21.74%"
+              "total": 6,
+              "percentage": "24.00%"
             },
             "91-105": {
               "total": null,
@@ -39276,24 +39402,24 @@
           },
           "under_over": {
             "0.5": {
-              "over": 12,
+              "over": 14,
               "under": 0
             },
             "1.5": {
               "over": 5,
-              "under": 7
+              "under": 9
             },
             "2.5": {
               "over": 3,
-              "under": 9
+              "under": 11
             },
             "3.5": {
               "over": 1,
-              "under": 11
+              "under": 13
             },
             "4.5": {
               "over": 1,
-              "under": 11
+              "under": 13
             }
           }
         }
@@ -39347,11 +39473,11 @@
       "lineups": [
         {
           "formation": "4-2-3-1",
-          "played": 8
+          "played": 9
         },
         {
           "formation": "4-1-4-1",
-          "played": 2
+          "played": 3
         },
         {
           "formation": "4-4-2",
@@ -39366,31 +39492,31 @@
         "yellow": {
           "0-15": {
             "total": 2,
-            "percentage": "5.88%"
+            "percentage": "5.71%"
           },
           "16-30": {
             "total": 1,
-            "percentage": "2.94%"
+            "percentage": "2.86%"
           },
           "31-45": {
-            "total": 10,
-            "percentage": "29.41%"
+            "total": 11,
+            "percentage": "31.43%"
           },
           "46-60": {
-            "total": 6,
-            "percentage": "17.65%"
+            "total": 5,
+            "percentage": "14.29%"
           },
           "61-75": {
-            "total": 7,
-            "percentage": "20.59%"
+            "total": 8,
+            "percentage": "22.86%"
           },
           "76-90": {
             "total": 3,
-            "percentage": "8.82%"
+            "percentage": "8.57%"
           },
           "91-105": {
             "total": 5,
-            "percentage": "14.71%"
+            "percentage": "14.29%"
           },
           "106-120": {
             "total": null,
@@ -39415,12 +39541,12 @@
             "percentage": null
           },
           "61-75": {
-            "total": 1,
-            "percentage": "50.00%"
+            "total": 2,
+            "percentage": "66.67%"
           },
           "76-90": {
             "total": 1,
-            "percentage": "50.00%"
+            "percentage": "33.33%"
           },
           "91-105": {
             "total": null,
@@ -39433,7 +39559,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "473": {
     "team": {
@@ -65652,12 +65778,12 @@
         "name": "Austria Vienna",
         "logo": "https://media.api-sports.io/football/teams/601.png"
       },
-      "form": "LLWLLWDLLLLDWW",
+      "form": "LLWLLWDLLLLDWWLL",
       "fixtures": {
         "played": {
           "home": 7,
-          "away": 7,
-          "total": 14
+          "away": 9,
+          "total": 16
         },
         "wins": {
           "home": 3,
@@ -65671,50 +65797,50 @@
         },
         "loses": {
           "home": 4,
-          "away": 4,
-          "total": 8
+          "away": 6,
+          "total": 10
         }
       },
       "goals": {
         "for": {
           "total": {
             "home": 7,
-            "away": 9,
-            "total": 16
+            "away": 10,
+            "total": 17
           },
           "average": {
             "home": "1.0",
-            "away": "1.3",
+            "away": "1.1",
             "total": "1.1"
           },
           "minute": {
             "0-15": {
               "total": 1,
-              "percentage": "5.56%"
+              "percentage": "5.26%"
             },
             "16-30": {
               "total": 2,
-              "percentage": "11.11%"
+              "percentage": "10.53%"
             },
             "31-45": {
               "total": 4,
-              "percentage": "22.22%"
+              "percentage": "21.05%"
             },
             "46-60": {
               "total": 1,
-              "percentage": "5.56%"
+              "percentage": "5.26%"
             },
             "61-75": {
-              "total": null,
-              "percentage": null
+              "total": 1,
+              "percentage": "5.26%"
             },
             "76-90": {
-              "total": 9,
-              "percentage": "50.00%"
+              "total": 7,
+              "percentage": "36.84%"
             },
             "91-105": {
-              "total": 1,
-              "percentage": "5.56%"
+              "total": 3,
+              "percentage": "15.79%"
             },
             "106-120": {
               "total": null,
@@ -65723,66 +65849,66 @@
           },
           "under_over": {
             "0.5": {
-              "over": 9,
-              "under": 5
+              "over": 10,
+              "under": 6
             },
             "1.5": {
               "over": 5,
-              "under": 9
+              "under": 11
             },
             "2.5": {
               "over": 1,
-              "under": 13
+              "under": 15
             },
             "3.5": {
               "over": 1,
-              "under": 13
+              "under": 15
             },
             "4.5": {
               "over": 0,
-              "under": 14
+              "under": 16
             }
           }
         },
         "against": {
           "total": {
             "home": 9,
-            "away": 15,
-            "total": 24
+            "away": 20,
+            "total": 29
           },
           "average": {
             "home": "1.3",
-            "away": "2.1",
-            "total": "1.7"
+            "away": "2.2",
+            "total": "1.8"
           },
           "minute": {
             "0-15": {
               "total": 1,
-              "percentage": "4.55%"
+              "percentage": "3.70%"
             },
             "16-30": {
               "total": 5,
-              "percentage": "22.73%"
+              "percentage": "18.52%"
             },
             "31-45": {
-              "total": 2,
-              "percentage": "9.09%"
+              "total": 1,
+              "percentage": "3.70%"
             },
             "46-60": {
-              "total": 7,
-              "percentage": "31.82%"
+              "total": 8,
+              "percentage": "29.63%"
             },
             "61-75": {
-              "total": 3,
-              "percentage": "13.64%"
+              "total": 6,
+              "percentage": "22.22%"
             },
             "76-90": {
-              "total": 3,
-              "percentage": "13.64%"
+              "total": 4,
+              "percentage": "14.81%"
             },
             "91-105": {
-              "total": 1,
-              "percentage": "4.55%"
+              "total": 2,
+              "percentage": "7.41%"
             },
             "106-120": {
               "total": null,
@@ -65791,31 +65917,31 @@
           },
           "under_over": {
             "0.5": {
-              "over": 12,
+              "over": 14,
               "under": 2
             },
             "1.5": {
-              "over": 8,
-              "under": 6
+              "over": 9,
+              "under": 7
             },
             "2.5": {
-              "over": 3,
-              "under": 11
+              "over": 4,
+              "under": 12
             },
             "3.5": {
-              "over": 1,
-              "under": 13
+              "over": 2,
+              "under": 14
             },
             "4.5": {
               "over": 0,
-              "under": 14
+              "under": 16
             }
           }
         }
       },
       "biggest": {
         "streak": {
-          "wins": 1,
+          "wins": 2,
           "draws": 1,
           "loses": 4
         },
@@ -65845,8 +65971,8 @@
       },
       "failed_to_score": {
         "home": 4,
-        "away": 1,
-        "total": 5
+        "away": 2,
+        "total": 6
       },
       "penalty": {
         "scored": {
@@ -65862,7 +65988,7 @@
       "lineups": [
         {
           "formation": "3-4-2-1",
-          "played": 10
+          "played": 11
         },
         {
           "formation": "3-4-1-2",
@@ -65879,37 +66005,41 @@
         {
           "formation": "4-3-2-1",
           "played": 1
+        },
+        {
+          "formation": "4-1-4-1",
+          "played": 1
         }
       ],
       "cards": {
         "yellow": {
           "0-15": {
             "total": 1,
-            "percentage": "4.00%"
+            "percentage": "3.45%"
           },
           "16-30": {
             "total": 4,
-            "percentage": "16.00%"
+            "percentage": "13.79%"
           },
           "31-45": {
-            "total": 1,
-            "percentage": "4.00%"
+            "total": 2,
+            "percentage": "6.90%"
           },
           "46-60": {
-            "total": 1,
-            "percentage": "4.00%"
+            "total": 3,
+            "percentage": "10.34%"
           },
           "61-75": {
             "total": 6,
-            "percentage": "24.00%"
+            "percentage": "20.69%"
           },
           "76-90": {
             "total": 9,
-            "percentage": "36.00%"
+            "percentage": "31.03%"
           },
           "91-105": {
-            "total": 3,
-            "percentage": "12.00%"
+            "total": 4,
+            "percentage": "13.79%"
           },
           "106-120": {
             "total": null,
@@ -65952,7 +66082,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "1028": {
     "team": {
@@ -75683,22 +75813,22 @@
         "name": "Frosinone",
         "logo": "https://media.api-sports.io/football/teams/512.png"
       },
-      "form": "LWWDWLWDWWLLW",
+      "form": "LWWDWLWDWWLLWDW",
       "fixtures": {
         "played": {
-          "home": 7,
-          "away": 6,
-          "total": 13
+          "home": 8,
+          "away": 7,
+          "total": 15
         },
         "wins": {
           "home": 6,
-          "away": 1,
-          "total": 7
+          "away": 2,
+          "total": 8
         },
         "draws": {
-          "home": 0,
+          "home": 1,
           "away": 2,
-          "total": 2
+          "total": 3
         },
         "loses": {
           "home": 1,
@@ -75709,43 +75839,43 @@
       "goals": {
         "for": {
           "total": {
-            "home": 19,
-            "away": 9,
-            "total": 28
+            "home": 23,
+            "away": 12,
+            "total": 35
           },
           "average": {
-            "home": "2.7",
-            "away": "1.5",
-            "total": "2.2"
+            "home": "2.9",
+            "away": "1.7",
+            "total": "2.3"
           },
           "minute": {
             "0-15": {
-              "total": 5,
-              "percentage": "17.24%"
+              "total": 8,
+              "percentage": "22.22%"
             },
             "16-30": {
-              "total": 7,
-              "percentage": "24.14%"
+              "total": 9,
+              "percentage": "25.00%"
             },
             "31-45": {
-              "total": 3,
-              "percentage": "10.34%"
+              "total": 2,
+              "percentage": "5.56%"
             },
             "46-60": {
-              "total": 6,
-              "percentage": "20.69%"
+              "total": 8,
+              "percentage": "22.22%"
             },
             "61-75": {
               "total": 3,
-              "percentage": "10.34%"
+              "percentage": "8.33%"
             },
             "76-90": {
-              "total": 3,
-              "percentage": "10.34%"
+              "total": 5,
+              "percentage": "13.89%"
             },
             "91-105": {
-              "total": 2,
-              "percentage": "6.90%"
+              "total": 1,
+              "percentage": "2.78%"
             },
             "106-120": {
               "total": null,
@@ -75754,66 +75884,66 @@
           },
           "under_over": {
             "0.5": {
-              "over": 10,
+              "over": 12,
               "under": 3
             },
             "1.5": {
-              "over": 8,
+              "over": 10,
               "under": 5
             },
             "2.5": {
-              "over": 6,
+              "over": 8,
               "under": 7
             },
             "3.5": {
-              "over": 3,
-              "under": 10
+              "over": 4,
+              "under": 11
             },
             "4.5": {
               "over": 1,
-              "under": 12
+              "under": 14
             }
           }
         },
         "against": {
           "total": {
-            "home": 6,
-            "away": 14,
-            "total": 20
+            "home": 10,
+            "away": 16,
+            "total": 26
           },
           "average": {
-            "home": "0.9",
+            "home": "1.3",
             "away": "2.3",
-            "total": "1.5"
+            "total": "1.7"
           },
           "minute": {
             "0-15": {
-              "total": 2,
-              "percentage": "10.53%"
+              "total": 3,
+              "percentage": "12.00%"
             },
             "16-30": {
               "total": 3,
-              "percentage": "15.79%"
+              "percentage": "12.00%"
             },
             "31-45": {
-              "total": 5,
-              "percentage": "26.32%"
+              "total": 6,
+              "percentage": "24.00%"
             },
             "46-60": {
               "total": 4,
-              "percentage": "21.05%"
+              "percentage": "16.00%"
             },
             "61-75": {
-              "total": 3,
-              "percentage": "15.79%"
+              "total": 5,
+              "percentage": "20.00%"
             },
             "76-90": {
               "total": 2,
-              "percentage": "10.53%"
+              "percentage": "8.00%"
             },
             "91-105": {
-              "total": null,
-              "percentage": null
+              "total": 2,
+              "percentage": "8.00%"
             },
             "106-120": {
               "total": null,
@@ -75822,24 +75952,24 @@
           },
           "under_over": {
             "0.5": {
-              "over": 9,
+              "over": 11,
               "under": 4
             },
             "1.5": {
-              "over": 5,
+              "over": 7,
               "under": 8
             },
             "2.5": {
-              "over": 3,
-              "under": 10
+              "over": 4,
+              "under": 11
             },
             "3.5": {
-              "over": 2,
-              "under": 11
+              "over": 3,
+              "under": 12
             },
             "4.5": {
               "over": 1,
-              "under": 12
+              "under": 14
             }
           }
         }
@@ -75864,7 +75994,7 @@
             "away": 4
           },
           "against": {
-            "home": 2,
+            "home": 4,
             "away": 5
           }
         }
@@ -75893,7 +76023,7 @@
       "lineups": [
         {
           "formation": "4-2-3-1",
-          "played": 12
+          "played": 14
         },
         {
           "formation": "3-4-1-2",
@@ -75904,31 +76034,31 @@
         "yellow": {
           "0-15": {
             "total": 3,
-            "percentage": "12.00%"
+            "percentage": "9.38%"
           },
           "16-30": {
             "total": 3,
-            "percentage": "12.00%"
+            "percentage": "9.38%"
           },
           "31-45": {
-            "total": 5,
-            "percentage": "20.00%"
+            "total": 7,
+            "percentage": "21.88%"
           },
           "46-60": {
-            "total": 5,
-            "percentage": "20.00%"
+            "total": 7,
+            "percentage": "21.88%"
           },
           "61-75": {
-            "total": 4,
-            "percentage": "16.00%"
+            "total": 5,
+            "percentage": "15.63%"
           },
           "76-90": {
-            "total": 2,
-            "percentage": "8.00%"
+            "total": 3,
+            "percentage": "9.38%"
           },
           "91-105": {
-            "total": 3,
-            "percentage": "12.00%"
+            "total": 4,
+            "percentage": "12.50%"
           },
           "106-120": {
             "total": null,
@@ -75971,7 +76101,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "251": {
     "team": {
@@ -111543,20 +111673,20 @@
     },
     "coaches": [
       {
-        "id": 22191,
-        "name": "J. Vik",
-        "firstname": null,
-        "lastname": null,
-        "age": null,
+        "id": 1873,
+        "name": "G. Helstrup",
+        "firstname": "Gaute Ugelstad",
+        "lastname": "Helstrup",
+        "age": 49,
         "birth": {
-          "date": null,
-          "place": null,
-          "country": null
+          "date": "1976-05-15",
+          "place": "Tromsø",
+          "country": "Norway"
         },
-        "nationality": null,
+        "nationality": "Norway",
         "height": null,
         "weight": null,
-        "photo": "https://media.api-sports.io/football/coachs/22191.png",
+        "photo": "https://media.api-sports.io/football/coachs/1873.png",
         "team": {
           "id": 325,
           "name": "Tromso",
@@ -111569,7 +111699,107 @@
               "name": "Tromso",
               "logo": "https://media.api-sports.io/football/teams/325.png"
             },
-            "start": "2024-04-01",
+            "start": "2020-07-01",
+            "end": null
+          },
+          {
+            "team": {
+              "id": 2159,
+              "name": "Ham-Kam",
+              "logo": "https://media.api-sports.io/football/teams/2159.png"
+            },
+            "start": "2019-03-01",
+            "end": "2019-11-01"
+          },
+          {
+            "team": {
+              "id": 2158,
+              "name": "Tromsdalen Uil",
+              "logo": "https://media.api-sports.io/football/teams/2158.png"
+            },
+            "start": "2017-04-01",
+            "end": "2018-11-01"
+          }
+        ]
+      },
+      {
+        "id": 12076,
+        "name": "G. Holme",
+        "firstname": "Gard Johan",
+        "lastname": "Holme",
+        "age": 41,
+        "birth": {
+          "date": "1984-08-14",
+          "place": null,
+          "country": "Norway"
+        },
+        "nationality": "Norway",
+        "height": null,
+        "weight": null,
+        "photo": "https://media.api-sports.io/football/coachs/12076.png",
+        "team": {
+          "id": 325,
+          "name": "Tromsø",
+          "logo": "https://media.api-sports.io/football/teams/325.png"
+        },
+        "career": [
+          {
+            "team": {
+              "id": 325,
+              "name": "Tromsø",
+              "logo": "https://media.api-sports.io/football/teams/325.png"
+            },
+            "start": "2024-01-01",
+            "end": "2024-12-01"
+          },
+          {
+            "team": {
+              "id": 2239,
+              "name": "Skeid",
+              "logo": "https://media.api-sports.io/football/teams/2239.png"
+            },
+            "start": "2020-01-01",
+            "end": "2023-08-01"
+          },
+          {
+            "team": {
+              "id": 10114,
+              "name": "Vålerenga II",
+              "logo": "https://media.api-sports.io/football/teams/10114.png"
+            },
+            "start": "2018-04-01",
+            "end": "2018-12-01"
+          }
+        ]
+      },
+      {
+        "id": 22191,
+        "name": "J. Vik",
+        "firstname": "Jørgen",
+        "lastname": "Vik",
+        "age": 35,
+        "birth": {
+          "date": "1990-04-26",
+          "place": "Tromsø",
+          "country": "Norway"
+        },
+        "nationality": "Norway",
+        "height": "176 cm",
+        "weight": "77 kg",
+        "photo": "https://media.api-sports.io/football/coachs/22191.png",
+        "team": {
+          "id": 325,
+          "name": "Tromsø",
+          "logo": "https://media.api-sports.io/football/teams/325.png"
+        },
+        "career": [
+          {
+            "team": {
+              "id": 325,
+              "name": "Tromsø",
+              "logo": "https://media.api-sports.io/football/teams/325.png"
+            },
+            "start": "2024-01-01",
             "end": null
           }
         ]
@@ -111621,17 +111851,17 @@
         "name": "Tromso",
         "logo": "https://media.api-sports.io/football/teams/325.png"
       },
-      "form": "WWWWDWWLDWLDDWWWLDLLWDDLLLWD",
+      "form": "WWWWDWWLDWLDDWWWLDLLWDDLLLWDWW",
       "fixtures": {
         "played": {
-          "home": 14,
-          "away": 14,
-          "total": 28
+          "home": 15,
+          "away": 15,
+          "total": 30
         },
         "wins": {
-          "home": 8,
-          "away": 4,
-          "total": 12
+          "home": 9,
+          "away": 5,
+          "total": 14
         },
         "draws": {
           "home": 4,
@@ -111647,43 +111877,43 @@
       "goals": {
         "for": {
           "total": {
-            "home": 25,
-            "away": 23,
-            "total": 48
+            "home": 30,
+            "away": 26,
+            "total": 56
           },
           "average": {
-            "home": "1.8",
-            "away": "1.6",
-            "total": "1.7"
+            "home": "2.0",
+            "away": "1.7",
+            "total": "1.9"
           },
           "minute": {
             "0-15": {
-              "total": 8,
-              "percentage": "17.02%"
+              "total": 9,
+              "percentage": "16.36%"
             },
             "16-30": {
               "total": 6,
-              "percentage": "12.77%"
+              "percentage": "10.91%"
             },
             "31-45": {
               "total": 3,
-              "percentage": "6.38%"
+              "percentage": "5.45%"
             },
             "46-60": {
-              "total": 14,
-              "percentage": "29.79%"
+              "total": 15,
+              "percentage": "27.27%"
             },
             "61-75": {
-              "total": 6,
-              "percentage": "12.77%"
+              "total": 8,
+              "percentage": "14.55%"
             },
             "76-90": {
               "total": 9,
-              "percentage": "19.15%"
+              "percentage": "16.36%"
             },
             "91-105": {
-              "total": 1,
-              "percentage": "2.13%"
+              "total": 5,
+              "percentage": "9.09%"
             },
             "106-120": {
               "total": null,
@@ -111692,24 +111922,24 @@
           },
           "under_over": {
             "0.5": {
-              "over": 20,
+              "over": 22,
               "under": 8
             },
             "1.5": {
-              "over": 14,
+              "over": 16,
               "under": 14
             },
             "2.5": {
-              "over": 8,
+              "over": 10,
               "under": 20
             },
             "3.5": {
-              "over": 4,
-              "under": 24
+              "over": 5,
+              "under": 25
             },
             "4.5": {
-              "over": 1,
-              "under": 27
+              "over": 2,
+              "under": 28
             }
           }
         },
@@ -111720,14 +111950,14 @@
             "total": 44
           },
           "average": {
-            "home": "1.0",
-            "away": "2.1",
-            "total": "1.6"
+            "home": "0.9",
+            "away": "2.0",
+            "total": "1.5"
           },
           "minute": {
             "0-15": {
-              "total": 4,
-              "percentage": "8.89%"
+              "total": 5,
+              "percentage": "11.11%"
             },
             "16-30": {
               "total": 6,
@@ -111746,8 +111976,8 @@
               "percentage": "13.33%"
             },
             "76-90": {
-              "total": 9,
-              "percentage": "20.00%"
+              "total": 8,
+              "percentage": "17.78%"
             },
             "91-105": {
               "total": 2,
@@ -111761,23 +111991,23 @@
           "under_over": {
             "0.5": {
               "over": 19,
-              "under": 9
+              "under": 11
             },
             "1.5": {
               "over": 12,
-              "under": 16
+              "under": 18
             },
             "2.5": {
               "over": 6,
-              "under": 22
+              "under": 24
             },
             "3.5": {
               "over": 4,
-              "under": 24
+              "under": 26
             },
             "4.5": {
               "over": 3,
-              "under": 25
+              "under": 27
             }
           }
         }
@@ -111789,7 +112019,7 @@
           "loses": 3
         },
         "wins": {
-          "home": "4-0",
+          "home": "5-0",
           "away": "2-6"
         },
         "loses": {
@@ -111798,7 +112028,7 @@
         },
         "goals": {
           "for": {
-            "home": 4,
+            "home": 5,
             "away": 6
           },
           "against": {
@@ -111808,9 +112038,9 @@
         }
       },
       "clean_sheet": {
-        "home": 7,
-        "away": 2,
-        "total": 9
+        "home": 8,
+        "away": 3,
+        "total": 11
       },
       "failed_to_score": {
         "home": 4,
@@ -111831,7 +112061,7 @@
       "lineups": [
         {
           "formation": "5-3-2",
-          "played": 27
+          "played": 29
         },
         {
           "formation": "3-5-2",
@@ -111841,32 +112071,32 @@
       "cards": {
         "yellow": {
           "0-15": {
-            "total": 3,
-            "percentage": "7.50%"
+            "total": 4,
+            "percentage": "9.09%"
           },
           "16-30": {
             "total": 3,
-            "percentage": "7.50%"
+            "percentage": "6.82%"
           },
           "31-45": {
             "total": 5,
-            "percentage": "12.50%"
+            "percentage": "11.36%"
           },
           "46-60": {
             "total": 10,
-            "percentage": "25.00%"
+            "percentage": "22.73%"
           },
           "61-75": {
             "total": 8,
-            "percentage": "20.00%"
+            "percentage": "18.18%"
           },
           "76-90": {
-            "total": 7,
-            "percentage": "17.50%"
+            "total": 10,
+            "percentage": "22.73%"
           },
           "91-105": {
             "total": 4,
-            "percentage": "10.00%"
+            "percentage": "9.09%"
           },
           "106-120": {
             "total": null,
@@ -111909,7 +112139,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "398": {
     "team": {
@@ -138303,79 +138533,20 @@
         ]
       },
       {
-        "id": 11951,
-        "name": "A. Majewski",
-        "firstname": "Adam Marcin",
-        "lastname": "Majewski",
-        "age": 52,
+        "id": 15092,
+        "name": "M. Misiura",
+        "firstname": "Mariusz",
+        "lastname": "Misiura",
+        "age": 44,
         "birth": {
-          "date": "1973-12-24",
-          "place": "Płock",
+          "date": "1981-06-01",
+          "place": null,
           "country": "Poland"
         },
         "nationality": "Poland",
-        "height": "175 cm",
+        "height": null,
         "weight": null,
-        "photo": "https://media.api-sports.io/football/coachs/11951.png",
-        "team": {
-          "id": 341,
-          "name": "Wisla Plock",
-          "logo": "https://media.api-sports.io/football/teams/341.png"
-        },
-        "career": [
-          {
-            "team": {
-              "id": 341,
-              "name": "Wisla Plock",
-              "logo": "https://media.api-sports.io/football/teams/341.png"
-            },
-            "start": "2026-10-01",
-            "end": null
-          },
-          {
-            "team": {
-              "id": 8215,
-              "name": "Poland U21",
-              "logo": "https://media.api-sports.io/football/teams/8215.png"
-            },
-            "start": "2023-09-01",
-            "end": "2025-09-01"
-          },
-          {
-            "team": {
-              "id": 3493,
-              "name": "Stal Mielec",
-              "logo": "https://media.api-sports.io/football/teams/3493.png"
-            },
-            "start": "2021-07-01",
-            "end": "2023-03-01"
-          },
-          {
-            "team": {
-              "id": 3494,
-              "name": "Stomil Olsztyn",
-              "logo": "https://media.api-sports.io/football/teams/3494.png"
-            },
-            "start": "2020-06-01",
-            "end": "2021-04-01"
-          }
-        ]
-      },
-      {
-        "id": 16814,
-        "name": "L. Nadolski",
-        "firstname": "Lukasz",
-        "lastname": "Nadolski",
-        "age": 38,
-        "birth": {
-          "date": "1987-09-03",
-          "place": "Gdańsk",
-          "country": "Poland"
-        },
-        "nationality": "Poland",
-        "height": "187 cm",
-        "weight": "81 kg",
-        "photo": "https://media.api-sports.io/football/coachs/16814.png",
+        "photo": "https://media.api-sports.io/football/coachs/15092.png",
         "team": {
           "id": 341,
           "name": "Wisła Płock",
@@ -138388,8 +138559,26 @@
               "name": "Wisła Płock",
               "logo": "https://media.api-sports.io/football/teams/341.png"
             },
-            "start": "2022-03-01",
-            "end": "2022-03-01"
+            "start": "2024-06-01",
+            "end": null
+          },
+          {
+            "team": {
+              "id": 6964,
+              "name": "Znicz Pruszków",
+              "logo": "https://media.api-sports.io/football/teams/6964.png"
+            },
+            "start": "2021-07-01",
+            "end": "2024-06-01"
+          },
+          {
+            "team": {
+              "id": null,
+              "name": "Hohen Neuendorf",
+              "logo": null
+            },
+            "start": "2015-07-01",
+            "end": "2017-06-01"
           }
         ]
       },
@@ -138440,17 +138629,17 @@
         "name": "Wisla Plock",
         "logo": "https://media.api-sports.io/football/teams/341.png"
       },
-      "form": "WDLLLDWWLWLDLLL",
+      "form": "WDLLLDWWLWLDLLLWL",
       "fixtures": {
         "played": {
-          "home": 6,
+          "home": 8,
           "away": 9,
-          "total": 15
+          "total": 17
         },
         "wins": {
-          "home": 2,
+          "home": 3,
           "away": 2,
-          "total": 4
+          "total": 5
         },
         "draws": {
           "home": 2,
@@ -138458,17 +138647,17 @@
           "total": 3
         },
         "loses": {
-          "home": 2,
+          "home": 3,
           "away": 6,
-          "total": 8
+          "total": 9
         }
       },
       "goals": {
         "for": {
           "total": {
-            "home": 6,
+            "home": 8,
             "away": 10,
-            "total": 16
+            "total": 18
           },
           "average": {
             "home": "1.0",
@@ -138478,27 +138667,27 @@
           "minute": {
             "0-15": {
               "total": 2,
-              "percentage": "14.29%"
+              "percentage": "11.76%"
             },
             "16-30": {
               "total": 1,
-              "percentage": "7.14%"
+              "percentage": "5.88%"
             },
             "31-45": {
-              "total": 3,
-              "percentage": "21.43%"
+              "total": 4,
+              "percentage": "23.53%"
             },
             "46-60": {
               "total": 3,
-              "percentage": "21.43%"
+              "percentage": "17.65%"
             },
             "61-75": {
-              "total": 3,
-              "percentage": "21.43%"
+              "total": 4,
+              "percentage": "23.53%"
             },
             "76-90": {
-              "total": 2,
-              "percentage": "14.29%"
+              "total": 3,
+              "percentage": "17.65%"
             },
             "91-105": {
               "total": null,
@@ -138511,66 +138700,66 @@
           },
           "under_over": {
             "0.5": {
-              "over": 9,
+              "over": 11,
               "under": 6
             },
             "1.5": {
               "over": 6,
-              "under": 9
+              "under": 11
             },
             "2.5": {
               "over": 1,
-              "under": 14
+              "under": 16
             },
             "3.5": {
               "over": 0,
-              "under": 15
+              "under": 17
             },
             "4.5": {
               "over": 0,
-              "under": 15
+              "under": 17
             }
           }
         },
         "against": {
           "total": {
-            "home": 6,
+            "home": 8,
             "away": 19,
-            "total": 25
+            "total": 27
           },
           "average": {
             "home": "1.0",
             "away": "2.1",
-            "total": "1.7"
+            "total": "1.6"
           },
           "minute": {
             "0-15": {
               "total": 4,
-              "percentage": "14.81%"
+              "percentage": "14.29%"
             },
             "16-30": {
               "total": 4,
-              "percentage": "14.81%"
+              "percentage": "14.29%"
             },
             "31-45": {
-              "total": 5,
-              "percentage": "18.52%"
+              "total": 4,
+              "percentage": "14.29%"
             },
             "46-60": {
               "total": 3,
-              "percentage": "11.11%"
+              "percentage": "10.71%"
             },
             "61-75": {
-              "total": 6,
-              "percentage": "22.22%"
+              "total": 8,
+              "percentage": "28.57%"
             },
             "76-90": {
               "total": 4,
-              "percentage": "14.81%"
+              "percentage": "14.29%"
             },
             "91-105": {
               "total": 1,
-              "percentage": "3.70%"
+              "percentage": "3.57%"
             },
             "106-120": {
               "total": null,
@@ -138579,24 +138768,24 @@
           },
           "under_over": {
             "0.5": {
-              "over": 12,
-              "under": 3
+              "over": 13,
+              "under": 4
             },
             "1.5": {
-              "over": 7,
-              "under": 8
+              "over": 8,
+              "under": 9
             },
             "2.5": {
               "over": 4,
-              "under": 11
+              "under": 13
             },
             "3.5": {
               "over": 1,
-              "under": 14
+              "under": 16
             },
             "4.5": {
               "over": 1,
-              "under": 14
+              "under": 16
             }
           }
         }
@@ -138627,9 +138816,9 @@
         }
       },
       "clean_sheet": {
-        "home": 2,
+        "home": 3,
         "away": 1,
-        "total": 3
+        "total": 4
       },
       "failed_to_score": {
         "home": 3,
@@ -138653,51 +138842,55 @@
           "played": 10
         },
         {
+          "formation": "5-4-1",
+          "played": 3
+        },
+        {
           "formation": "3-4-2-1",
           "played": 2
         },
         {
           "formation": "3-5-2",
           "played": 2
-        },
-        {
-          "formation": "5-4-1",
-          "played": 1
         }
       ],
       "cards": {
         "yellow": {
           "0-15": {
             "total": 2,
-            "percentage": "8.00%"
+            "percentage": "6.45%"
           },
           "16-30": {
-            "total": 1,
-            "percentage": "4.00%"
+            "total": 2,
+            "percentage": "6.45%"
           },
           "31-45": {
             "total": 5,
-            "percentage": "20.00%"
+            "percentage": "16.13%"
           },
           "46-60": {
-            "total": 1,
-            "percentage": "4.00%"
+            "total": 2,
+            "percentage": "6.45%"
           },
           "61-75": {
-            "total": 6,
-            "percentage": "24.00%"
+            "total": 9,
+            "percentage": "29.03%"
           },
           "76-90": {
             "total": 9,
-            "percentage": "36.00%"
+            "percentage": "29.03%"
           },
           "91-105": {
             "total": 1,
-            "percentage": "4.00%"
+            "percentage": "3.23%"
           },
           "106-120": {
             "total": null,
             "percentage": null
+          },
+          "": {
+            "total": 1,
+            "percentage": "3.23%"
           }
         },
         "red": {
@@ -138736,7 +138929,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "3714": {
     "team": {
@@ -145482,6 +145675,56 @@
         ]
       },
       {
+        "id": 14970,
+        "name": "S. Čabraja",
+        "firstname": "Silvijo",
+        "lastname": "Čabraja",
+        "age": 57,
+        "birth": {
+          "date": "1968-06-04",
+          "place": "Zagreb",
+          "country": "Croatia"
+        },
+        "nationality": "Croatia",
+        "height": null,
+        "weight": null,
+        "photo": "https://media.api-sports.io/football/coachs/14970.png",
+        "team": {
+          "id": 1017,
+          "name": "Lokomotiva Zagreb",
+          "logo": "https://media.api-sports.io/football/teams/1017.png"
+        },
+        "career": [
+          {
+            "team": {
+              "id": 1017,
+              "name": "Lokomotiva Zagreb",
+              "logo": "https://media.api-sports.io/football/teams/1017.png"
+            },
+            "start": "2021-06-01",
+            "end": "2025-03-01"
+          },
+          {
+            "team": {
+              "id": 1477,
+              "name": "Lučko",
+              "logo": "https://media.api-sports.io/football/teams/1477.png"
+            },
+            "start": "2016-01-01",
+            "end": "2016-07-01"
+          },
+          {
+            "team": {
+              "id": 1477,
+              "name": "Lučko",
+              "logo": "https://media.api-sports.io/football/teams/1477.png"
+            },
+            "start": "2015-01-01",
+            "end": "2015-06-01"
+          }
+        ]
+      },
+      {
         "id": 23768,
         "name": "N. Jelavić",
         "firstname": "Nikica",
@@ -145601,12 +145844,12 @@
         "name": "NK Lokomotiva Zagreb",
         "logo": "https://media.api-sports.io/football/teams/1017.png"
       },
-      "form": "WWLLLLDLLWDLLLW",
+      "form": "WWLLLLDLLWDLLLWDL",
       "fixtures": {
         "played": {
-          "home": 8,
-          "away": 7,
-          "total": 15
+          "home": 9,
+          "away": 8,
+          "total": 17
         },
         "wins": {
           "home": 3,
@@ -145615,51 +145858,51 @@
         },
         "draws": {
           "home": 1,
-          "away": 1,
-          "total": 2
+          "away": 2,
+          "total": 3
         },
         "loses": {
-          "home": 4,
+          "home": 5,
           "away": 5,
-          "total": 9
+          "total": 10
         }
       },
       "goals": {
         "for": {
           "total": {
             "home": 10,
-            "away": 7,
-            "total": 17
+            "away": 9,
+            "total": 19
           },
           "average": {
-            "home": "1.3",
-            "away": "1.0",
+            "home": "1.1",
+            "away": "1.1",
             "total": "1.1"
           },
           "minute": {
             "0-15": {
               "total": 4,
-              "percentage": "25.00%"
+              "percentage": "23.53%"
             },
             "16-30": {
               "total": 2,
-              "percentage": "12.50%"
+              "percentage": "11.76%"
             },
             "31-45": {
               "total": 2,
-              "percentage": "12.50%"
+              "percentage": "11.76%"
             },
             "46-60": {
               "total": 2,
-              "percentage": "12.50%"
+              "percentage": "11.76%"
             },
             "61-75": {
-              "total": 3,
-              "percentage": "18.75%"
+              "total": 4,
+              "percentage": "23.53%"
             },
             "76-90": {
               "total": 3,
-              "percentage": "18.75%"
+              "percentage": "17.65%"
             },
             "91-105": {
               "total": null,
@@ -145672,66 +145915,66 @@
           },
           "under_over": {
             "0.5": {
-              "over": 10,
-              "under": 5
+              "over": 11,
+              "under": 6
             },
             "1.5": {
-              "over": 5,
-              "under": 10
+              "over": 6,
+              "under": 11
             },
             "2.5": {
               "over": 2,
-              "under": 13
+              "under": 15
             },
             "3.5": {
               "over": 0,
-              "under": 15
+              "under": 17
             },
             "4.5": {
               "over": 0,
-              "under": 15
+              "under": 17
             }
           }
         },
         "against": {
           "total": {
-            "home": 10,
-            "away": 14,
-            "total": 24
+            "home": 14,
+            "away": 16,
+            "total": 30
           },
           "average": {
-            "home": "1.3",
+            "home": "1.6",
             "away": "2.0",
-            "total": "1.6"
+            "total": "1.8"
           },
           "minute": {
             "0-15": {
               "total": 3,
-              "percentage": "12.00%"
+              "percentage": "9.38%"
             },
             "16-30": {
-              "total": 5,
-              "percentage": "20.00%"
+              "total": 6,
+              "percentage": "18.75%"
             },
             "31-45": {
               "total": 4,
-              "percentage": "16.00%"
+              "percentage": "12.50%"
             },
             "46-60": {
               "total": 9,
-              "percentage": "36.00%"
+              "percentage": "28.13%"
             },
             "61-75": {
-              "total": 1,
-              "percentage": "4.00%"
+              "total": 4,
+              "percentage": "12.50%"
             },
             "76-90": {
-              "total": 2,
-              "percentage": "8.00%"
+              "total": 6,
+              "percentage": "18.75%"
             },
             "91-105": {
-              "total": 1,
-              "percentage": "4.00%"
+              "total": null,
+              "percentage": null
             },
             "106-120": {
               "total": null,
@@ -145740,24 +145983,24 @@
           },
           "under_over": {
             "0.5": {
-              "over": 13,
+              "over": 15,
               "under": 2
             },
             "1.5": {
-              "over": 7,
+              "over": 9,
               "under": 8
             },
             "2.5": {
-              "over": 3,
-              "under": 12
+              "over": 4,
+              "under": 13
             },
             "3.5": {
-              "over": 1,
-              "under": 14
+              "over": 2,
+              "under": 15
             },
             "4.5": {
               "over": 0,
-              "under": 15
+              "under": 17
             }
           }
         }
@@ -145773,7 +146016,7 @@
           "away": "2-3"
         },
         "loses": {
-          "home": "1-3",
+          "home": "0-4",
           "away": "4-1"
         },
         "goals": {
@@ -145782,7 +146025,7 @@
             "away": 3
           },
           "against": {
-            "home": 3,
+            "home": 4,
             "away": 4
           }
         }
@@ -145793,9 +146036,9 @@
         "total": 2
       },
       "failed_to_score": {
-        "home": 2,
+        "home": 3,
         "away": 3,
-        "total": 5
+        "total": 6
       },
       "penalty": {
         "scored": {
@@ -145811,14 +146054,18 @@
       "lineups": [
         {
           "formation": "4-2-3-1",
-          "played": 12
-        },
-        {
-          "formation": "4-1-4-1",
-          "played": 1
+          "played": 11
         },
         {
           "formation": "3-4-2-1",
+          "played": 2
+        },
+        {
+          "formation": "4-3-2-1",
+          "played": 2
+        },
+        {
+          "formation": "4-1-4-1",
           "played": 1
         },
         {
@@ -145830,35 +146077,39 @@
         "yellow": {
           "0-15": {
             "total": 2,
-            "percentage": "5.13%"
+            "percentage": "4.88%"
           },
           "16-30": {
-            "total": 6,
-            "percentage": "15.38%"
+            "total": 7,
+            "percentage": "17.07%"
           },
           "31-45": {
             "total": 4,
-            "percentage": "10.26%"
+            "percentage": "9.76%"
           },
           "46-60": {
             "total": 5,
-            "percentage": "12.82%"
+            "percentage": "12.20%"
           },
           "61-75": {
-            "total": 10,
-            "percentage": "25.64%"
+            "total": 9,
+            "percentage": "21.95%"
           },
           "76-90": {
-            "total": 8,
-            "percentage": "20.51%"
+            "total": 10,
+            "percentage": "24.39%"
           },
           "91-105": {
-            "total": 4,
-            "percentage": "10.26%"
+            "total": 3,
+            "percentage": "7.32%"
           },
           "106-120": {
             "total": null,
             "percentage": null
+          },
+          "": {
+            "total": 1,
+            "percentage": "2.44%"
           }
         },
         "red": {
@@ -145901,7 +146152,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "620": {
     "team": {
@@ -158601,17 +158852,17 @@
         "name": "Rudes",
         "logo": "https://media.api-sports.io/football/teams/1019.png"
       },
-      "form": "LLLWLLLDWLWWWLL",
+      "form": "LLLWLLLDWLWWWLLW",
       "fixtures": {
         "played": {
           "home": 7,
-          "away": 8,
-          "total": 15
+          "away": 9,
+          "total": 16
         },
         "wins": {
           "home": 2,
-          "away": 3,
-          "total": 5
+          "away": 4,
+          "total": 6
         },
         "draws": {
           "home": 1,
@@ -158628,13 +158879,13 @@
         "for": {
           "total": {
             "home": 9,
-            "away": 8,
-            "total": 17
+            "away": 10,
+            "total": 19
           },
           "average": {
             "home": "1.3",
-            "away": "1.0",
-            "total": "1.1"
+            "away": "1.1",
+            "total": "1.2"
           },
           "minute": {
             "0-15": {
@@ -158643,91 +158894,23 @@
             },
             "16-30": {
               "total": 3,
-              "percentage": "16.67%"
+              "percentage": "15.00%"
             },
             "31-45": {
-              "total": 1,
-              "percentage": "5.56%"
+              "total": 2,
+              "percentage": "10.00%"
             },
             "46-60": {
-              "total": 5,
-              "percentage": "27.78%"
+              "total": 6,
+              "percentage": "30.00%"
             },
             "61-75": {
               "total": 2,
-              "percentage": "11.11%"
+              "percentage": "10.00%"
             },
             "76-90": {
               "total": 7,
-              "percentage": "38.89%"
-            },
-            "91-105": {
-              "total": null,
-              "percentage": null
-            },
-            "106-120": {
-              "total": null,
-              "percentage": null
-            }
-          },
-          "under_over": {
-            "0.5": {
-              "over": 11,
-              "under": 4
-            },
-            "1.5": {
-              "over": 4,
-              "under": 11
-            },
-            "2.5": {
-              "over": 1,
-              "under": 14
-            },
-            "3.5": {
-              "over": 1,
-              "under": 14
-            },
-            "4.5": {
-              "over": 0,
-              "under": 15
-            }
-          }
-        },
-        "against": {
-          "total": {
-            "home": 17,
-            "away": 16,
-            "total": 33
-          },
-          "average": {
-            "home": "2.4",
-            "away": "2.0",
-            "total": "2.2"
-          },
-          "minute": {
-            "0-15": {
-              "total": 6,
-              "percentage": "18.75%"
-            },
-            "16-30": {
-              "total": 3,
-              "percentage": "9.38%"
-            },
-            "31-45": {
-              "total": 6,
-              "percentage": "18.75%"
-            },
-            "46-60": {
-              "total": 2,
-              "percentage": "6.25%"
-            },
-            "61-75": {
-              "total": 8,
-              "percentage": "25.00%"
-            },
-            "76-90": {
-              "total": 7,
-              "percentage": "21.88%"
+              "percentage": "35.00%"
             },
             "91-105": {
               "total": null,
@@ -158741,23 +158924,91 @@
           "under_over": {
             "0.5": {
               "over": 12,
+              "under": 4
+            },
+            "1.5": {
+              "over": 5,
+              "under": 11
+            },
+            "2.5": {
+              "over": 1,
+              "under": 15
+            },
+            "3.5": {
+              "over": 1,
+              "under": 15
+            },
+            "4.5": {
+              "over": 0,
+              "under": 16
+            }
+          }
+        },
+        "against": {
+          "total": {
+            "home": 17,
+            "away": 17,
+            "total": 34
+          },
+          "average": {
+            "home": "2.4",
+            "away": "1.9",
+            "total": "2.1"
+          },
+          "minute": {
+            "0-15": {
+              "total": 7,
+              "percentage": "21.21%"
+            },
+            "16-30": {
+              "total": 3,
+              "percentage": "9.09%"
+            },
+            "31-45": {
+              "total": 6,
+              "percentage": "18.18%"
+            },
+            "46-60": {
+              "total": 2,
+              "percentage": "6.06%"
+            },
+            "61-75": {
+              "total": 8,
+              "percentage": "24.24%"
+            },
+            "76-90": {
+              "total": 7,
+              "percentage": "21.21%"
+            },
+            "91-105": {
+              "total": null,
+              "percentage": null
+            },
+            "106-120": {
+              "total": null,
+              "percentage": null
+            }
+          },
+          "under_over": {
+            "0.5": {
+              "over": 13,
               "under": 3
             },
             "1.5": {
               "over": 10,
-              "under": 5
+              "under": 6
             },
             "2.5": {
               "over": 5,
-              "under": 10
+              "under": 11
             },
             "3.5": {
               "over": 4,
-              "under": 11
+              "under": 12
             },
             "4.5": {
               "over": 1,
-              "under": 14
+              "under": 15
             }
           }
         }
@@ -158811,11 +159062,11 @@
       "lineups": [
         {
           "formation": "4-2-3-1",
-          "played": 6
+          "played": 7
         },
         {
           "formation": "3-4-2-1",
-          "played": 4
+          "played": 5
         },
         {
           "formation": "3-4-1-2",
@@ -158828,10 +159079,6 @@
         {
           "formation": "4-3-1-2",
           "played": 1
-        },
-        {
-          "formation": "3-4-3",
-          "played": 1
         }
       ],
       "cards": {
@@ -158842,27 +159089,27 @@
           },
           "16-30": {
             "total": 3,
-            "percentage": "8.82%"
+            "percentage": "8.33%"
           },
           "31-45": {
             "total": 5,
-            "percentage": "14.71%"
+            "percentage": "13.89%"
           },
           "46-60": {
-            "total": 4,
-            "percentage": "11.76%"
+            "total": 5,
+            "percentage": "13.89%"
           },
           "61-75": {
             "total": 8,
-            "percentage": "23.53%"
+            "percentage": "22.22%"
           },
           "76-90": {
-            "total": 8,
-            "percentage": "23.53%"
+            "total": 9,
+            "percentage": "25.00%"
           },
           "91-105": {
             "total": 6,
-            "percentage": "17.65%"
+            "percentage": "16.67%"
           },
           "106-120": {
             "total": null,
@@ -158905,7 +159152,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "2278": {
     "team": {
@@ -162649,17 +162896,17 @@
         "name": "Teplice",
         "logo": "https://media.api-sports.io/football/teams/3720.png"
       },
-      "form": "WWDLLWWLWDLDWLWD",
+      "form": "WWDLLWWLWDLDWLWDLW",
       "fixtures": {
         "played": {
-          "home": 9,
-          "away": 7,
-          "total": 16
+          "home": 10,
+          "away": 8,
+          "total": 18
         },
         "wins": {
-          "home": 2,
+          "home": 3,
           "away": 5,
-          "total": 7
+          "total": 8
         },
         "draws": {
           "home": 4,
@@ -162668,50 +162915,50 @@
         },
         "loses": {
           "home": 3,
-          "away": 2,
-          "total": 5
+          "away": 3,
+          "total": 6
         }
       },
       "goals": {
         "for": {
           "total": {
-            "home": 14,
-            "away": 12,
-            "total": 26
+            "home": 17,
+            "away": 14,
+            "total": 31
           },
           "average": {
-            "home": "1.6",
-            "away": "1.7",
-            "total": "1.6"
+            "home": "1.7",
+            "away": "1.8",
+            "total": "1.7"
           },
           "minute": {
             "0-15": {
               "total": 3,
-              "percentage": "10.71%"
+              "percentage": "9.09%"
             },
             "16-30": {
-              "total": 6,
-              "percentage": "21.43%"
+              "total": 7,
+              "percentage": "21.21%"
             },
             "31-45": {
               "total": 3,
-              "percentage": "10.71%"
+              "percentage": "9.09%"
             },
             "46-60": {
               "total": 6,
-              "percentage": "21.43%"
+              "percentage": "18.18%"
             },
             "61-75": {
-              "total": 3,
-              "percentage": "10.71%"
+              "total": 5,
+              "percentage": "15.15%"
             },
             "76-90": {
-              "total": 7,
-              "percentage": "25.00%"
+              "total": 8,
+              "percentage": "24.24%"
             },
             "91-105": {
-              "total": null,
-              "percentage": null
+              "total": 1,
+              "percentage": "3.03%"
             },
             "106-120": {
               "total": null,
@@ -162720,62 +162967,62 @@
           },
           "under_over": {
             "0.5": {
-              "over": 12,
+              "over": 14,
               "under": 4
             },
             "1.5": {
-              "over": 8,
+              "over": 10,
               "under": 8
             },
             "2.5": {
-              "over": 4,
-              "under": 12
+              "over": 5,
+              "under": 13
             },
             "3.5": {
               "over": 1,
-              "under": 15
+              "under": 17
             },
             "4.5": {
               "over": 1,
-              "under": 15
+              "under": 17
             }
           }
         },
         "against": {
           "total": {
-            "home": 17,
-            "away": 8,
-            "total": 25
+            "home": 18,
+            "away": 11,
+            "total": 29
           },
           "average": {
-            "home": "1.9",
-            "away": "1.1",
+            "home": "1.8",
+            "away": "1.4",
             "total": "1.6"
           },
           "minute": {
             "0-15": {
-              "total": 5,
-              "percentage": "21.74%"
+              "total": 6,
+              "percentage": "22.22%"
             },
             "16-30": {
-              "total": 3,
-              "percentage": "13.04%"
+              "total": 5,
+              "percentage": "18.52%"
             },
             "31-45": {
-              "total": 6,
-              "percentage": "26.09%"
+              "total": 7,
+              "percentage": "25.93%"
             },
             "46-60": {
-              "total": 3,
-              "percentage": "13.04%"
+              "total": 2,
+              "percentage": "7.41%"
             },
             "61-75": {
               "total": 3,
-              "percentage": "13.04%"
+              "percentage": "11.11%"
             },
             "76-90": {
-              "total": 3,
-              "percentage": "13.04%"
+              "total": 4,
+              "percentage": "14.81%"
             },
             "91-105": {
               "total": null,
@@ -162788,24 +163035,24 @@
           },
           "under_over": {
             "0.5": {
-              "over": 12,
+              "over": 14,
               "under": 4
             },
             "1.5": {
-              "over": 6,
-              "under": 10
+              "over": 7,
+              "under": 11
             },
             "2.5": {
-              "over": 3,
-              "under": 13
+              "over": 4,
+              "under": 14
             },
             "3.5": {
               "over": 3,
-              "under": 13
+              "under": 15
             },
             "4.5": {
               "over": 1,
-              "under": 15
+              "under": 17
             }
           }
         }
@@ -162851,15 +163098,19 @@
           "percentage": "0%"
         },
         "missed": {
-          "total": 0,
-          "percentage": "0%"
+          "total": 1,
+          "percentage": "100.00%"
         },
-        "total": 0
+        "total": 1
       },
       "lineups": [
         {
           "formation": "4-2-3-1",
-          "played": 14
+          "played": 13
+        },
+        {
+          "formation": "3-4-2-1",
+          "played": 1
         },
         {
           "formation": "4-3-3",
@@ -162868,37 +163119,45 @@
         {
           "formation": "4-4-2",
           "played": 1
+        },
+        {
+          "formation": "4-1-4-1",
+          "played": 1
+        },
+        {
+          "formation": "3-4-3",
+          "played": 1
         }
       ],
       "cards": {
         "yellow": {
           "0-15": {
             "total": 1,
-            "percentage": "2.78%"
+            "percentage": "2.63%"
           },
           "16-30": {
             "total": 6,
-            "percentage": "16.67%"
+            "percentage": "15.79%"
           },
           "31-45": {
-            "total": 3,
-            "percentage": "8.33%"
+            "total": 4,
+            "percentage": "10.53%"
           },
           "46-60": {
             "total": 5,
-            "percentage": "13.89%"
+            "percentage": "13.16%"
           },
           "61-75": {
-            "total": 8,
-            "percentage": "22.22%"
+            "total": 9,
+            "percentage": "23.68%"
           },
           "76-90": {
             "total": 11,
-            "percentage": "30.56%"
+            "percentage": "28.95%"
           },
           "91-105": {
             "total": 2,
-            "percentage": "5.56%"
+            "percentage": "5.26%"
           },
           "106-120": {
             "total": null,
@@ -162941,7 +163200,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "1068": {
     "team": {
@@ -174685,7 +174944,7 @@
         }
       }
     },
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "994": {
     "team": {
@@ -184825,56 +185084,6 @@
         ]
       },
       {
-        "id": 14031,
-        "name": "D. Myśliwiec",
-        "firstname": "Daniel",
-        "lastname": "Myśliwiec",
-        "age": 40,
-        "birth": {
-          "date": "1985-11-19",
-          "place": "Jasło",
-          "country": "Poland"
-        },
-        "nationality": "Poland",
-        "height": null,
-        "weight": null,
-        "photo": "https://media.api-sports.io/football/coachs/14031.png",
-        "team": {
-          "id": 349,
-          "name": "Piast Gliwice",
-          "logo": "https://media.api-sports.io/football/teams/349.png"
-        },
-        "career": [
-          {
-            "team": {
-              "id": 349,
-              "name": "Piast Gliwice",
-              "logo": "https://media.api-sports.io/football/teams/349.png"
-            },
-            "start": "2026-10-01",
-            "end": null
-          },
-          {
-            "team": {
-              "id": 6962,
-              "name": "Widzew Łódź",
-              "logo": "https://media.api-sports.io/football/teams/6962.png"
-            },
-            "start": "2023-09-01",
-            "end": "2025-02-01"
-          },
-          {
-            "team": {
-              "id": 6957,
-              "name": "Stal Rzeszów",
-              "logo": "https://media.api-sports.io/football/teams/6957.png"
-            },
-            "start": "2020-12-01",
-            "end": "2023-06-01"
-          }
-        ]
-      },
-      {
         "id": 25695,
         "name": "Daniel Mysliwiec",
         "firstname": null,
@@ -184921,17 +185130,17 @@
         "name": "Piast Gliwice",
         "logo": "https://media.api-sports.io/football/teams/349.png"
       },
-      "form": "LWLLDWWWLWDWDDWW",
+      "form": "LWLLDWWWLWDWDDWWLW",
       "fixtures": {
         "played": {
-          "home": 8,
+          "home": 10,
           "away": 8,
-          "total": 16
+          "total": 18
         },
         "wins": {
-          "home": 5,
+          "home": 6,
           "away": 3,
-          "total": 8
+          "total": 9
         },
         "draws": {
           "home": 1,
@@ -184939,51 +185148,119 @@
           "total": 4
         },
         "loses": {
-          "home": 2,
+          "home": 3,
           "away": 2,
-          "total": 4
+          "total": 5
         }
       },
       "goals": {
         "for": {
           "total": {
-            "home": 19,
+            "home": 22,
             "away": 9,
-            "total": 28
+            "total": 31
           },
           "average": {
-            "home": "2.4",
+            "home": "2.2",
             "away": "1.1",
-            "total": "1.8"
+            "total": "1.7"
           },
           "minute": {
             "0-15": {
               "total": 3,
-              "percentage": "11.11%"
+              "percentage": "10.00%"
             },
             "16-30": {
               "total": 4,
-              "percentage": "14.81%"
+              "percentage": "13.33%"
             },
             "31-45": {
               "total": 7,
-              "percentage": "25.93%"
+              "percentage": "23.33%"
             },
             "46-60": {
-              "total": 1,
-              "percentage": "3.70%"
+              "total": 2,
+              "percentage": "6.67%"
             },
             "61-75": {
-              "total": 2,
-              "percentage": "7.41%"
+              "total": 3,
+              "percentage": "10.00%"
             },
             "76-90": {
-              "total": 9,
-              "percentage": "33.33%"
+              "total": 7,
+              "percentage": "23.33%"
             },
             "91-105": {
+              "total": 4,
+              "percentage": "13.33%"
+            },
+            "106-120": {
+              "total": null,
+              "percentage": null
+            }
+          },
+          "under_over": {
+            "0.5": {
+              "over": 14,
+              "under": 4
+            },
+            "1.5": {
+              "over": 11,
+              "under": 7
+            },
+            "2.5": {
+              "over": 5,
+              "under": 13
+            },
+            "3.5": {
+              "over": 1,
+              "under": 17
+            },
+            "4.5": {
+              "over": 0,
+              "under": 18
+            }
+          }
+        },
+        "against": {
+          "total": {
+            "home": 14,
+            "away": 9,
+            "total": 23
+          },
+          "average": {
+            "home": "1.4",
+            "away": "1.1",
+            "total": "1.3"
+          },
+          "minute": {
+            "0-15": {
+              "total": 3,
+              "percentage": "12.50%"
+            },
+            "16-30": {
               "total": 1,
-              "percentage": "3.70%"
+              "percentage": "4.17%"
+            },
+            "31-45": {
+              "total": 1,
+              "percentage": "4.17%"
+            },
+            "46-60": {
+              "total": 4,
+              "percentage": "16.67%"
+            },
+            "61-75": {
+              "total": 12,
+              "percentage": "50.00%"
+            },
+            "76-90": {
+              "total": 3,
+              "percentage": "12.50%"
+            },
+            "91-105": {
+              "total": null,
+              "percentage": null
             },
             "106-120": {
               "total": null,
@@ -184993,91 +185270,23 @@
           "under_over": {
             "0.5": {
               "over": 13,
-              "under": 3
-            },
-            "1.5": {
-              "over": 10,
-              "under": 6
-            },
-            "2.5": {
-              "over": 4,
-              "under": 12
-            },
-            "3.5": {
-              "over": 1,
-              "under": 15
-            },
-            "4.5": {
-              "over": 0,
-              "under": 16
-            }
-          }
-        },
-        "against": {
-          "total": {
-            "home": 12,
-            "away": 9,
-            "total": 21
-          },
-          "average": {
-            "home": "1.5",
-            "away": "1.1",
-            "total": "1.3"
-          },
-          "minute": {
-            "0-15": {
-              "total": 3,
-              "percentage": "13.64%"
-            },
-            "16-30": {
-              "total": 1,
-              "percentage": "4.55%"
-            },
-            "31-45": {
-              "total": 1,
-              "percentage": "4.55%"
-            },
-            "46-60": {
-              "total": 4,
-              "percentage": "18.18%"
-            },
-            "61-75": {
-              "total": 10,
-              "percentage": "45.45%"
-            },
-            "76-90": {
-              "total": 3,
-              "percentage": "13.64%"
-            },
-            "91-105": {
-              "total": null,
-              "percentage": null
-            },
-            "106-120": {
-              "total": null,
-              "percentage": null
-            }
-          },
-          "under_over": {
-            "0.5": {
-              "over": 11,
               "under": 5
             },
             "1.5": {
               "over": 6,
-              "under": 10
+              "under": 12
             },
             "2.5": {
               "over": 3,
-              "under": 13
+              "under": 15
             },
             "3.5": {
               "over": 1,
-              "under": 15
+              "under": 17
             },
             "4.5": {
               "over": 0,
-              "under": 16
+              "under": 18
             }
           }
         }
@@ -185113,25 +185322,25 @@
         "total": 5
       },
       "failed_to_score": {
-        "home": 0,
+        "home": 1,
         "away": 3,
-        "total": 3
+        "total": 4
       },
       "penalty": {
         "scored": {
-          "total": 3,
+          "total": 5,
           "percentage": "100.00%"
         },
         "missed": {
           "total": 0,
           "percentage": "0%"
         },
-        "total": 3
+        "total": 5
       },
       "lineups": [
         {
           "formation": "4-4-2",
-          "played": 12
+          "played": 14
         },
         {
           "formation": "4-4-1-1",
@@ -185150,31 +185359,31 @@
         "yellow": {
           "0-15": {
             "total": 3,
-            "percentage": "8.57%"
+            "percentage": "7.69%"
           },
           "16-30": {
             "total": 4,
-            "percentage": "11.43%"
+            "percentage": "10.26%"
           },
           "31-45": {
-            "total": 3,
-            "percentage": "8.57%"
+            "total": 5,
+            "percentage": "12.82%"
           },
           "46-60": {
             "total": 5,
-            "percentage": "14.29%"
+            "percentage": "12.82%"
           },
           "61-75": {
-            "total": 6,
-            "percentage": "17.14%"
+            "total": 8,
+            "percentage": "20.51%"
           },
           "76-90": {
             "total": 10,
-            "percentage": "28.57%"
+            "percentage": "25.64%"
           },
           "91-105": {
             "total": 4,
-            "percentage": "11.43%"
+            "percentage": "10.26%"
           },
           "106-120": {
             "total": null,
@@ -185217,7 +185426,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "2287": {
     "team": {
@@ -188069,32 +188278,32 @@
       {
         "id": 3943,
         "name": "R. Puente",
-        "firstname": null,
-        "lastname": null,
-        "age": null,
+        "firstname": "Rafael",
+        "lastname": "Puente del Río",
+        "age": 46,
         "birth": {
-          "date": null,
-          "place": null,
-          "country": null
+          "date": "1979-01-31",
+          "place": "Ciudad de México",
+          "country": "Mexico"
         },
-        "nationality": null,
-        "height": null,
-        "weight": null,
+        "nationality": "Mexico",
+        "height": "173 cm",
+        "weight": "75 kg",
         "photo": "https://media.api-sports.io/football/coachs/3943.png",
         "team": {
           "id": 2286,
-          "name": "U.N.A.M. - Pumas",
+          "name": "Pumas UNAM",
           "logo": "https://media.api-sports.io/football/teams/2286.png"
         },
         "career": [
           {
             "team": {
               "id": 2286,
-              "name": "U.N.A.M. - Pumas",
+              "name": "Pumas UNAM",
               "logo": "https://media.api-sports.io/football/teams/2286.png"
             },
-            "start": "2023-01-01",
-            "end": null
+            "start": "2022-10-01",
+            "end": "2023-04-01"
           },
           {
             "team": {
@@ -188102,13 +188311,13 @@
               "name": "Atlas",
               "logo": "https://media.api-sports.io/football/teams/2283.png"
             },
-            "start": "2020-02-01",
+            "start": "2020-01-01",
             "end": "2020-08-01"
           },
           {
             "team": {
               "id": 2290,
-              "name": "Club Queretaro",
+              "name": "Querétaro",
               "logo": "https://media.api-sports.io/football/teams/2290.png"
             },
             "start": "2018-07-01",
@@ -188117,11 +188326,11 @@
           {
             "team": {
               "id": 2296,
-              "name": "Lobos Buap",
+              "name": "Lobos BUAP",
               "logo": "https://media.api-sports.io/football/teams/2296.png"
             },
             "start": "2016-10-01",
-            "end": "2018-03-01"
+            "end": "2018-04-01"
           }
         ]
       },
@@ -188154,6 +188363,47 @@
             },
             "start": "2023-12-01",
             "end": "2025-02-01"
+          }
+        ]
+      },
+      {
+        "id": 23160,
+        "name": "E. Juárez",
+        "firstname": "Efraín",
+        "lastname": "Juárez Váldez",
+        "age": 37,
+        "birth": {
+          "date": "1988-02-22",
+          "place": "Ciudad de México",
+          "country": "Mexico"
+        },
+        "nationality": "Mexico",
+        "height": "180 cm",
+        "weight": "70 kg",
+        "photo": "https://media.api-sports.io/football/coachs/23160.png",
+        "team": {
+          "id": 2286,
+          "name": "Pumas UNAM",
+          "logo": "https://media.api-sports.io/football/teams/2286.png"
+        },
+        "career": [
+          {
+            "team": {
+              "id": 2286,
+              "name": "Pumas UNAM",
+              "logo": "https://media.api-sports.io/football/teams/2286.png"
+            },
+            "start": "2025-03-01",
+            "end": null
+          },
+          {
+            "team": {
+              "id": 1137,
+              "name": "Atlético Nacional",
+              "logo": "https://media.api-sports.io/football/teams/1137.png"
+            },
+            "start": "2024-08-01",
+            "end": "2025-01-01"
           }
         ]
       },
@@ -188445,31 +188695,31 @@
         "yellow": {
           "0-15": {
             "total": 1,
-            "percentage": "3.23%"
+            "percentage": "3.33%"
           },
           "16-30": {
             "total": 5,
-            "percentage": "16.13%"
+            "percentage": "16.67%"
           },
           "31-45": {
             "total": 4,
-            "percentage": "12.90%"
+            "percentage": "13.33%"
           },
           "46-60": {
             "total": 4,
-            "percentage": "12.90%"
+            "percentage": "13.33%"
           },
           "61-75": {
-            "total": 8,
-            "percentage": "25.81%"
+            "total": 7,
+            "percentage": "23.33%"
           },
           "76-90": {
             "total": 5,
-            "percentage": "16.13%"
+            "percentage": "16.67%"
           },
           "91-105": {
             "total": 4,
-            "percentage": "12.90%"
+            "percentage": "13.33%"
           },
           "106-120": {
             "total": null,
@@ -188512,7 +188762,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "2540": {
     "team": {
@@ -198646,32 +198896,59 @@
       {
         "id": 4155,
         "name": "D. Šarac",
-        "firstname": null,
-        "lastname": null,
+        "firstname": "Dragan",
+        "lastname": "Šarac",
         "age": null,
         "birth": {
           "date": null,
           "place": null,
-          "country": null
+          "country": "Serbia"
         },
-        "nationality": null,
+        "nationality": "Serbia",
         "height": null,
         "weight": null,
         "photo": "https://media.api-sports.io/football/coachs/4155.png",
         "team": {
           "id": 2254,
-          "name": "Radnicki NIS",
+          "name": "Radnički Niš",
           "logo": "https://media.api-sports.io/football/teams/2254.png"
         },
         "career": [
           {
             "team": {
               "id": 2254,
-              "name": "Radnicki NIS",
+              "name": "Radnički Niš",
+              "logo": "https://media.api-sports.io/football/teams/2254.png"
+            },
+            "start": "2023-03-01",
+            "end": "2023-06-01"
+          },
+          {
+            "team": {
+              "id": 2254,
+              "name": "Radnički Niš",
               "logo": "https://media.api-sports.io/football/teams/2254.png"
             },
             "start": "2018-11-01",
-            "end": null
+            "end": "2018-11-01"
+          },
+          {
+            "team": {
+              "id": 702,
+              "name": "Vojvodina",
+              "logo": "https://media.api-sports.io/football/teams/702.png"
+            },
+            "start": "2016-10-01",
+            "end": "2016-10-01"
+          },
+          {
+            "team": {
+              "id": 702,
+              "name": "Vojvodina",
+              "logo": "https://media.api-sports.io/football/teams/702.png"
+            },
+            "start": "2015-12-01",
+            "end": "2015-12-01"
           }
         ]
       },
@@ -199087,17 +199364,17 @@
         "name": "Radnicki NIS",
         "logo": "https://media.api-sports.io/football/teams/2254.png"
       },
-      "form": "LLWDLDLWLLLLLLWLL",
+      "form": "LLWDLDLWLLLLLLWLLW",
       "fixtures": {
         "played": {
-          "home": 8,
+          "home": 9,
           "away": 9,
-          "total": 17
+          "total": 18
         },
         "wins": {
-          "home": 2,
+          "home": 3,
           "away": 1,
-          "total": 3
+          "total": 4
         },
         "draws": {
           "home": 1,
@@ -199113,39 +199390,39 @@
       "goals": {
         "for": {
           "total": {
-            "home": 8,
+            "home": 11,
             "away": 3,
-            "total": 11
+            "total": 14
           },
           "average": {
-            "home": "1.0",
+            "home": "1.2",
             "away": "0.3",
-            "total": "0.6"
+            "total": "0.8"
           },
           "minute": {
             "0-15": {
-              "total": 2,
-              "percentage": "20.00%"
+              "total": 3,
+              "percentage": "23.08%"
             },
             "16-30": {
               "total": 1,
-              "percentage": "10.00%"
+              "percentage": "7.69%"
             },
             "31-45": {
               "total": 2,
-              "percentage": "20.00%"
+              "percentage": "15.38%"
             },
             "46-60": {
-              "total": 1,
-              "percentage": "10.00%"
+              "total": 2,
+              "percentage": "15.38%"
             },
             "61-75": {
               "total": 2,
-              "percentage": "20.00%"
+              "percentage": "15.38%"
             },
             "76-90": {
-              "total": 2,
-              "percentage": "20.00%"
+              "total": 3,
+              "percentage": "23.08%"
             },
             "91-105": {
               "total": null,
@@ -199158,62 +199435,62 @@
           },
           "under_over": {
             "0.5": {
-              "over": 8,
+              "over": 9,
               "under": 9
             },
             "1.5": {
-              "over": 2,
+              "over": 3,
               "under": 15
             },
             "2.5": {
-              "over": 1,
+              "over": 2,
               "under": 16
             },
             "3.5": {
               "over": 0,
-              "under": 17
+              "under": 18
             },
             "4.5": {
               "over": 0,
-              "under": 17
+              "under": 18
             }
           }
         },
         "against": {
           "total": {
-            "home": 15,
+            "home": 17,
             "away": 13,
-            "total": 28
+            "total": 30
           },
           "average": {
             "home": "1.9",
             "away": "1.4",
-            "total": "1.6"
+            "total": "1.7"
           },
           "minute": {
             "0-15": {
               "total": 3,
-              "percentage": "10.34%"
+              "percentage": "9.68%"
             },
             "16-30": {
               "total": 5,
-              "percentage": "17.24%"
+              "percentage": "16.13%"
             },
             "31-45": {
               "total": 6,
-              "percentage": "20.69%"
+              "percentage": "19.35%"
             },
             "46-60": {
-              "total": 5,
-              "percentage": "17.24%"
+              "total": 6,
+              "percentage": "19.35%"
             },
             "61-75": {
-              "total": 7,
-              "percentage": "24.14%"
+              "total": 8,
+              "percentage": "25.81%"
             },
             "76-90": {
               "total": 3,
-              "percentage": "10.34%"
+              "percentage": "9.68%"
             },
             "91-105": {
               "total": null,
@@ -199226,24 +199503,24 @@
           },
           "under_over": {
             "0.5": {
-              "over": 14,
+              "over": 15,
               "under": 3
             },
             "1.5": {
-              "over": 9,
+              "over": 10,
               "under": 8
             },
             "2.5": {
               "over": 4,
-              "under": 13
+              "under": 14
             },
             "3.5": {
               "over": 1,
-              "under": 16
+              "under": 17
             },
             "4.5": {
               "over": 0,
-              "under": 17
+              "under": 18
             }
           }
         }
@@ -199310,37 +199587,41 @@
         {
           "formation": "3-4-1-2",
           "played": 1
+        },
+        {
+          "formation": "5-3-2",
+          "played": 1
         }
       ],
       "cards": {
         "yellow": {
           "0-15": {
-            "total": 5,
-            "percentage": "8.47%"
+            "total": 6,
+            "percentage": "9.23%"
           },
           "16-30": {
-            "total": 6,
-            "percentage": "10.17%"
+            "total": 7,
+            "percentage": "10.77%"
           },
           "31-45": {
-            "total": 12,
-            "percentage": "20.34%"
+            "total": 13,
+            "percentage": "20.00%"
           },
           "46-60": {
-            "total": 9,
-            "percentage": "15.25%"
+            "total": 10,
+            "percentage": "15.38%"
           },
           "61-75": {
-            "total": 9,
-            "percentage": "15.25%"
+            "total": 10,
+            "percentage": "15.38%"
           },
           "76-90": {
-            "total": 15,
-            "percentage": "25.42%"
+            "total": 16,
+            "percentage": "24.62%"
           },
           "91-105": {
             "total": 1,
-            "percentage": "1.69%"
+            "percentage": "1.54%"
           },
           "106-120": {
             "total": null,
@@ -199348,13 +199629,13 @@
           },
           "": {
             "total": 2,
-            "percentage": "3.39%"
+            "percentage": "3.08%"
           }
         },
         "red": {
           "0-15": {
             "total": 1,
-            "percentage": "50.00%"
+            "percentage": "33.33%"
           },
           "16-30": {
             "total": null,
@@ -199362,7 +199643,7 @@
           },
           "31-45": {
             "total": 1,
-            "percentage": "50.00%"
+            "percentage": "33.33%"
           },
           "46-60": {
             "total": null,
@@ -199373,8 +199654,8 @@
             "percentage": null
           },
           "76-90": {
-            "total": null,
-            "percentage": null
+            "total": 1,
+            "percentage": "33.33%"
           },
           "91-105": {
             "total": null,
@@ -199387,7 +199668,7 @@
         }
       }
     },
-    "updated_at": "2026-12-06T22:54:17.803942+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "2363": {
     "team": {
@@ -225397,38 +225678,6 @@
     },
     "coaches": [
       {
-        "id": 4451,
-        "name": "J. Paszulewicz",
-        "firstname": null,
-        "lastname": null,
-        "age": null,
-        "birth": {
-          "date": null,
-          "place": null,
-          "country": null
-        },
-        "nationality": null,
-        "height": null,
-        "weight": null,
-        "photo": "https://media.api-sports.io/football/coachs/4451.png",
-        "team": {
-          "id": 3484,
-          "name": "GKS Katowice",
-          "logo": "https://media.api-sports.io/football/teams/3484.png"
-        },
-        "career": [
-          {
-            "team": {
-              "id": 3484,
-              "name": "GKS Katowice",
-              "logo": "https://media.api-sports.io/football/teams/3484.png"
-            },
-            "start": "2018-07-01",
-            "end": null
-          }
-        ]
-      },
-      {
         "id": 5049,
         "name": "R. Górak",
         "firstname": "Rafał",
@@ -225525,22 +225774,22 @@
         "name": "GKS Katowice",
         "logo": "https://media.api-sports.io/football/teams/3484.png"
       },
-      "form": "LWLWWLLWWWLLWLLW",
+      "form": "LWLWWLLWWWLLWLLWDW",
       "fixtures": {
         "played": {
-          "home": 7,
+          "home": 9,
           "away": 9,
-          "total": 16
+          "total": 18
         },
         "wins": {
-          "home": 5,
+          "home": 6,
           "away": 3,
-          "total": 8
+          "total": 9
         },
         "draws": {
-          "home": 0,
+          "home": 1,
           "away": 0,
-          "total": 0
+          "total": 1
         },
         "loses": {
           "home": 2,
@@ -225551,43 +225800,43 @@
       "goals": {
         "for": {
           "total": {
-            "home": 16,
+            "home": 22,
             "away": 12,
-            "total": 28
+            "total": 34
           },
           "average": {
-            "home": "2.3",
+            "home": "2.4",
             "away": "1.3",
-            "total": "1.8"
+            "total": "1.9"
           },
           "minute": {
             "0-15": {
               "total": 2,
-              "percentage": "7.14%"
+              "percentage": "5.88%"
             },
             "16-30": {
-              "total": 2,
-              "percentage": "7.14%"
+              "total": 3,
+              "percentage": "8.82%"
             },
             "31-45": {
-              "total": 3,
-              "percentage": "10.71%"
+              "total": 4,
+              "percentage": "11.76%"
             },
             "46-60": {
               "total": 4,
-              "percentage": "14.29%"
+              "percentage": "11.76%"
             },
             "61-75": {
-              "total": 8,
-              "percentage": "28.57%"
+              "total": 11,
+              "percentage": "32.35%"
             },
             "76-90": {
-              "total": 9,
-              "percentage": "32.14%"
+              "total": 7,
+              "percentage": "20.59%"
             },
             "91-105": {
-              "total": null,
-              "percentage": null
+              "total": 3,
+              "percentage": "8.82%"
             },
             "106-120": {
               "total": null,
@@ -225596,62 +225845,62 @@
           },
           "under_over": {
             "0.5": {
-              "over": 10,
+              "over": 12,
               "under": 6
             },
             "1.5": {
-              "over": 8,
-              "under": 8
-            },
-            "2.5": {
-              "over": 7,
+              "over": 9,
               "under": 9
             },
+            "2.5": {
+              "over": 8,
+              "under": 10
+            },
             "3.5": {
-              "over": 2,
-              "under": 14
+              "over": 3,
+              "under": 15
             },
             "4.5": {
-              "over": 1,
-              "under": 15
+              "over": 2,
+              "under": 16
             }
           }
         },
         "against": {
           "total": {
-            "home": 8,
+            "home": 12,
             "away": 13,
-            "total": 21
+            "total": 25
           },
           "average": {
-            "home": "1.1",
+            "home": "1.3",
             "away": "1.4",
-            "total": "1.3"
+            "total": "1.4"
           },
           "minute": {
             "0-15": {
               "total": 1,
-              "percentage": "4.76%"
+              "percentage": "4.00%"
             },
             "16-30": {
               "total": null,
               "percentage": null
             },
             "31-45": {
-              "total": 4,
-              "percentage": "19.05%"
+              "total": 5,
+              "percentage": "20.00%"
             },
             "46-60": {
               "total": 6,
-              "percentage": "28.57%"
+              "percentage": "24.00%"
             },
             "61-75": {
               "total": 6,
-              "percentage": "28.57%"
+              "percentage": "24.00%"
             },
             "76-90": {
-              "total": 4,
-              "percentage": "19.05%"
+              "total": 7,
+              "percentage": "28.00%"
             },
             "91-105": {
               "total": null,
@@ -225664,24 +225913,24 @@
           },
           "under_over": {
             "0.5": {
-              "over": 14,
+              "over": 16,
               "under": 2
             },
             "1.5": {
-              "over": 6,
-              "under": 10
+              "over": 7,
+              "under": 11
             },
             "2.5": {
-              "over": 1,
-              "under": 15
+              "over": 2,
+              "under": 16
             },
             "3.5": {
               "over": 0,
-              "under": 16
+              "under": 18
             },
             "4.5": {
               "over": 0,
-              "under": 16
+              "under": 18
             }
           }
         }
@@ -225689,7 +225938,7 @@
       "biggest": {
         "streak": {
           "wins": 3,
-          "draws": 0,
+          "draws": 1,
           "loses": 2
         },
         "wins": {
@@ -225706,7 +225955,7 @@
             "away": 4
           },
           "against": {
-            "home": 2,
+            "home": 3,
             "away": 3
           }
         }
@@ -225723,19 +225972,19 @@
       },
       "penalty": {
         "scored": {
-          "total": 4,
-          "percentage": "80.00%"
+          "total": 5,
+          "percentage": "83.33%"
         },
         "missed": {
           "total": 1,
-          "percentage": "20.00%"
+          "percentage": "16.67%"
         },
-        "total": 5
+        "total": 6
       },
       "lineups": [
         {
           "formation": "3-4-3",
-          "played": 15
+          "played": 17
         },
         {
           "formation": "3-4-2-1",
@@ -225746,31 +225995,31 @@
         "yellow": {
           "0-15": {
             "total": 3,
-            "percentage": "8.82%"
+            "percentage": "8.33%"
           },
           "16-30": {
             "total": 4,
-            "percentage": "11.76%"
+            "percentage": "11.11%"
           },
           "31-45": {
             "total": 3,
-            "percentage": "8.82%"
+            "percentage": "8.33%"
           },
           "46-60": {
-            "total": 5,
-            "percentage": "14.71%"
+            "total": 6,
+            "percentage": "16.67%"
           },
           "61-75": {
             "total": 6,
-            "percentage": "17.65%"
+            "percentage": "16.67%"
           },
           "76-90": {
             "total": 10,
-            "percentage": "29.41%"
+            "percentage": "27.78%"
           },
           "91-105": {
-            "total": 3,
-            "percentage": "8.82%"
+            "total": 4,
+            "percentage": "11.11%"
           },
           "106-120": {
             "total": null,
@@ -225813,7 +226062,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "1134": {
     "team": {
@@ -235501,17 +235750,17 @@
         "name": "Baník Ostrava",
         "logo": "https://media.api-sports.io/football/teams/3713.png"
       },
-      "form": "WLLWWLLLDLDLWLLL",
+      "form": "WLLWWLLLDLDLWLLLLW",
       "fixtures": {
         "played": {
-          "home": 7,
-          "away": 9,
-          "total": 16
+          "home": 8,
+          "away": 10,
+          "total": 18
         },
         "wins": {
           "home": 2,
-          "away": 2,
-          "total": 4
+          "away": 3,
+          "total": 5
         },
         "draws": {
           "home": 1,
@@ -235519,47 +235768,47 @@
           "total": 2
         },
         "loses": {
-          "home": 4,
+          "home": 5,
           "away": 6,
-          "total": 10
+          "total": 11
         }
       },
       "goals": {
         "for": {
           "total": {
             "home": 4,
-            "away": 10,
-            "total": 14
+            "away": 14,
+            "total": 18
           },
           "average": {
-            "home": "0.6",
-            "away": "1.1",
-            "total": "0.9"
+            "home": "0.5",
+            "away": "1.4",
+            "total": "1.0"
           },
           "minute": {
             "0-15": {
               "total": 1,
-              "percentage": "7.14%"
+              "percentage": "5.88%"
             },
             "16-30": {
-              "total": 4,
-              "percentage": "28.57%"
+              "total": 6,
+              "percentage": "35.29%"
             },
             "31-45": {
-              "total": null,
-              "percentage": null
+              "total": 2,
+              "percentage": "11.76%"
             },
             "46-60": {
-              "total": 5,
-              "percentage": "35.71%"
+              "total": 3,
+              "percentage": "17.65%"
             },
             "61-75": {
-              "total": 2,
-              "percentage": "14.29%"
+              "total": 3,
+              "percentage": "17.65%"
             },
             "76-90": {
               "total": 2,
-              "percentage": "14.29%"
+              "percentage": "11.76%"
             },
             "91-105": {
               "total": null,
@@ -235572,66 +235821,66 @@
           },
           "under_over": {
             "0.5": {
-              "over": 10,
-              "under": 6
+              "over": 11,
+              "under": 7
             },
             "1.5": {
-              "over": 3,
-              "under": 13
+              "over": 4,
+              "under": 14
             },
             "2.5": {
-              "over": 1,
-              "under": 15
+              "over": 2,
+              "under": 16
             },
             "3.5": {
-              "over": 0,
-              "under": 16
+              "over": 1,
+              "under": 17
             },
             "4.5": {
               "over": 0,
-              "under": 16
+              "under": 18
             }
           }
         },
         "against": {
           "total": {
-            "home": 12,
-            "away": 19,
-            "total": 31
+            "home": 13,
+            "away": 20,
+            "total": 33
           },
           "average": {
-            "home": "1.7",
-            "away": "2.1",
-            "total": "1.9"
+            "home": "1.6",
+            "away": "2.0",
+            "total": "1.8"
           },
           "minute": {
             "0-15": {
               "total": 4,
-              "percentage": "12.90%"
+              "percentage": "11.76%"
             },
             "16-30": {
-              "total": 4,
-              "percentage": "12.90%"
+              "total": 5,
+              "percentage": "14.71%"
             },
             "31-45": {
               "total": 4,
-              "percentage": "12.90%"
+              "percentage": "11.76%"
             },
             "46-60": {
               "total": 9,
-              "percentage": "29.03%"
+              "percentage": "26.47%"
             },
             "61-75": {
-              "total": 6,
-              "percentage": "19.35%"
+              "total": 8,
+              "percentage": "23.53%"
             },
             "76-90": {
-              "total": 3,
-              "percentage": "9.68%"
+              "total": 4,
+              "percentage": "11.76%"
             },
             "91-105": {
-              "total": 1,
-              "percentage": "3.23%"
+              "total": null,
+              "percentage": null
             },
             "106-120": {
               "total": null,
@@ -235640,24 +235889,24 @@
           },
           "under_over": {
             "0.5": {
-              "over": 12,
+              "over": 14,
               "under": 4
             },
             "1.5": {
               "over": 10,
-              "under": 6
+              "under": 8
             },
             "2.5": {
               "over": 6,
-              "under": 10
+              "under": 12
             },
             "3.5": {
               "over": 3,
-              "under": 13
+              "under": 15
             },
             "4.5": {
               "over": 0,
-              "under": 16
+              "under": 18
             }
           }
         }
@@ -235666,11 +235915,11 @@
         "streak": {
           "wins": 2,
           "draws": 1,
-          "loses": 3
+          "loses": 4
         },
         "wins": {
           "home": "1-0",
-          "away": "1-3"
+          "away": "1-4"
         },
         "loses": {
           "home": "0-4",
@@ -235679,7 +235928,7 @@
         "goals": {
           "for": {
             "home": 1,
-            "away": 3
+            "away": 4
           },
           "against": {
             "home": 4,
@@ -235693,9 +235942,9 @@
         "total": 4
       },
       "failed_to_score": {
-        "home": 3,
+        "home": 4,
         "away": 3,
-        "total": 6
+        "total": 7
       },
       "penalty": {
         "scored": {
@@ -235711,11 +235960,11 @@
       "lineups": [
         {
           "formation": "3-4-2-1",
-          "played": 9
+          "played": 10
         },
         {
           "formation": "3-4-1-2",
-          "played": 2
+          "played": 3
         },
         {
           "formation": "3-5-2",
@@ -235738,31 +235987,31 @@
         "yellow": {
           "0-15": {
             "total": 1,
-            "percentage": "3.23%"
+            "percentage": "2.94%"
           },
           "16-30": {
-            "total": 5,
-            "percentage": "16.13%"
+            "total": 6,
+            "percentage": "17.65%"
           },
           "31-45": {
-            "total": 5,
-            "percentage": "16.13%"
+            "total": 7,
+            "percentage": "20.59%"
           },
           "46-60": {
             "total": 10,
-            "percentage": "32.26%"
+            "percentage": "29.41%"
           },
           "61-75": {
             "total": 3,
-            "percentage": "9.68%"
+            "percentage": "8.82%"
           },
           "76-90": {
             "total": 6,
-            "percentage": "19.35%"
+            "percentage": "17.65%"
           },
           "91-105": {
             "total": 1,
-            "percentage": "3.23%"
+            "percentage": "2.94%"
           },
           "106-120": {
             "total": null,
@@ -235805,7 +236054,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "1122": {
     "team": {
@@ -252640,17 +252889,17 @@
       {
         "id": 8187,
         "name": "J. Magiera",
-        "firstname": null,
-        "lastname": null,
-        "age": null,
+        "firstname": "Jacek",
+        "lastname": "Magiera",
+        "age": 48,
         "birth": {
-          "date": null,
-          "place": null,
-          "country": null
+          "date": "1977-01-01",
+          "place": "Częstochowa",
+          "country": "Poland"
         },
-        "nationality": null,
-        "height": null,
-        "weight": null,
+        "nationality": "Poland",
+        "height": "185 cm",
+        "weight": "77 kg",
         "photo": "https://media.api-sports.io/football/coachs/8187.png",
         "team": {
           "id": 337,
@@ -252664,8 +252913,26 @@
               "name": "Slask Wroclaw",
               "logo": "https://media.api-sports.io/football/teams/337.png"
             },
-            "start": "2021-04-01",
-            "end": null
+            "start": "2023-04-01",
+            "end": "2024-11-01"
+          },
+          {
+            "team": {
+              "id": 337,
+              "name": "Slask Wroclaw",
+              "logo": "https://media.api-sports.io/football/teams/337.png"
+            },
+            "start": "2021-03-01",
+            "end": "2022-03-01"
+          },
+          {
+            "team": {
+              "id": 10376,
+              "name": "Poland U19",
+              "logo": "https://media.api-sports.io/football/teams/10376.png"
+            },
+            "start": "2020-07-01",
+            "end": "2021-09-01"
           },
           {
             "team": {
@@ -252674,16 +252941,25 @@
               "logo": "https://media.api-sports.io/football/teams/10298.png"
             },
             "start": "2019-05-01",
-            "end": "2019-06-01"
+            "end": "2020-06-01"
           },
           {
             "team": {
               "id": 339,
-              "name": "Legia Warszawa",
+              "name": "Legia Warsaw",
               "logo": "https://media.api-sports.io/football/teams/339.png"
             },
             "start": "2016-09-01",
-            "end": "2017-08-01"
+            "end": "2017-09-01"
+          },
+          {
+            "team": {
+              "id": 342,
+              "name": "Zagłębie Sosnowiec",
+              "logo": "https://media.api-sports.io/football/teams/342.png"
+            },
+            "start": "2016-06-01",
+            "end": "2016-09-01"
           }
         ]
       },
@@ -252734,12 +253010,12 @@
         "name": "Slask Wroclaw",
         "logo": "https://media.api-sports.io/football/teams/337.png"
       },
-      "form": "LWDLDDLLLLLWLDWL",
+      "form": "LWDLDDLLLLLWLDWLLD",
       "fixtures": {
         "played": {
-          "home": 8,
-          "away": 8,
-          "total": 16
+          "home": 9,
+          "away": 9,
+          "total": 18
         },
         "wins": {
           "home": 2,
@@ -252747,52 +253023,52 @@
           "total": 3
         },
         "draws": {
-          "home": 3,
+          "home": 4,
           "away": 1,
-          "total": 4
+          "total": 5
         },
         "loses": {
           "home": 3,
-          "away": 6,
-          "total": 9
+          "away": 7,
+          "total": 10
         }
       },
       "goals": {
         "for": {
           "total": {
-            "home": 9,
+            "home": 10,
             "away": 10,
-            "total": 19
+            "total": 20
           },
           "average": {
             "home": "1.1",
-            "away": "1.3",
-            "total": "1.2"
+            "away": "1.1",
+            "total": "1.1"
           },
           "minute": {
             "0-15": {
               "total": 3,
-              "percentage": "15.79%"
+              "percentage": "15.00%"
             },
             "16-30": {
               "total": 1,
-              "percentage": "5.26%"
+              "percentage": "5.00%"
             },
             "31-45": {
               "total": 2,
-              "percentage": "10.53%"
+              "percentage": "10.00%"
             },
             "46-60": {
               "total": 1,
-              "percentage": "5.26%"
+              "percentage": "5.00%"
             },
             "61-75": {
-              "total": 3,
-              "percentage": "15.79%"
+              "total": 4,
+              "percentage": "20.00%"
             },
             "76-90": {
               "total": 9,
-              "percentage": "47.37%"
+              "percentage": "45.00%"
             },
             "91-105": {
               "total": null,
@@ -252805,66 +253081,66 @@
           },
           "under_over": {
             "0.5": {
-              "over": 13,
-              "under": 3
+              "over": 14,
+              "under": 4
             },
             "1.5": {
               "over": 5,
-              "under": 11
+              "under": 13
             },
             "2.5": {
               "over": 1,
-              "under": 15
+              "under": 17
             },
             "3.5": {
               "over": 0,
-              "under": 16
+              "under": 18
             },
             "4.5": {
               "over": 0,
-              "under": 16
+              "under": 18
             }
           }
         },
         "against": {
           "total": {
-            "home": 13,
-            "away": 16,
-            "total": 29
+            "home": 14,
+            "away": 17,
+            "total": 31
           },
           "average": {
             "home": "1.6",
-            "away": "2.0",
-            "total": "1.8"
+            "away": "1.9",
+            "total": "1.7"
           },
           "minute": {
             "0-15": {
               "total": 2,
-              "percentage": "6.90%"
+              "percentage": "6.45%"
             },
             "16-30": {
-              "total": 3,
-              "percentage": "10.34%"
+              "total": 4,
+              "percentage": "12.90%"
             },
             "31-45": {
               "total": 4,
-              "percentage": "13.79%"
+              "percentage": "12.90%"
             },
             "46-60": {
               "total": 6,
-              "percentage": "20.69%"
+              "percentage": "19.35%"
             },
             "61-75": {
-              "total": 7,
-              "percentage": "24.14%"
+              "total": 8,
+              "percentage": "25.81%"
             },
             "76-90": {
-              "total": 7,
-              "percentage": "24.14%"
+              "total": 6,
+              "percentage": "19.35%"
             },
             "91-105": {
-              "total": null,
-              "percentage": null
+              "total": 1,
+              "percentage": "3.23%"
             },
             "106-120": {
               "total": null,
@@ -252873,24 +253149,24 @@
           },
           "under_over": {
             "0.5": {
-              "over": 13,
+              "over": 15,
               "under": 3
             },
             "1.5": {
               "over": 10,
-              "under": 6
+              "under": 8
             },
             "2.5": {
               "over": 5,
-              "under": 11
+              "under": 13
             },
             "3.5": {
               "over": 1,
-              "under": 15
+              "under": 17
             },
             "4.5": {
               "over": 0,
-              "under": 16
+              "under": 18
             }
           }
         }
@@ -252927,8 +253203,8 @@
       },
       "failed_to_score": {
         "home": 3,
-        "away": 0,
-        "total": 3
+        "away": 1,
+        "total": 4
       },
       "penalty": {
         "scored": {
@@ -252944,7 +253220,7 @@
       "lineups": [
         {
           "formation": "5-3-2",
-          "played": 14
+          "played": 15
         },
         {
           "formation": "5-4-1",
@@ -252958,32 +253234,32 @@
       "cards": {
         "yellow": {
           "0-15": {
-            "total": 1,
-            "percentage": "3.33%"
+            "total": 2,
+            "percentage": "5.71%"
           },
           "16-30": {
             "total": 1,
-            "percentage": "3.33%"
+            "percentage": "2.86%"
           },
           "31-45": {
-            "total": 2,
-            "percentage": "6.67%"
+            "total": 3,
+            "percentage": "8.57%"
           },
           "46-60": {
-            "total": 4,
-            "percentage": "13.33%"
+            "total": 5,
+            "percentage": "14.29%"
           },
           "61-75": {
-            "total": 8,
-            "percentage": "26.67%"
+            "total": 10,
+            "percentage": "28.57%"
           },
           "76-90": {
             "total": 10,
-            "percentage": "33.33%"
+            "percentage": "28.57%"
           },
           "91-105": {
             "total": 4,
-            "percentage": "13.33%"
+            "percentage": "11.43%"
           },
           "106-120": {
             "total": null,
@@ -253026,7 +253302,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "1138": {
     "team": {
@@ -277830,17 +278106,17 @@
         "name": "FC Augsburg",
         "logo": "https://media.api-sports.io/football/teams/170.png"
       },
-      "form": "WWDLDLDLLWW",
+      "form": "WWDLDLDLLWWWL",
       "fixtures": {
         "played": {
-          "home": 6,
-          "away": 5,
-          "total": 11
+          "home": 7,
+          "away": 6,
+          "total": 13
         },
         "wins": {
-          "home": 2,
+          "home": 3,
           "away": 2,
-          "total": 4
+          "total": 5
         },
         "draws": {
           "home": 3,
@@ -277849,50 +278125,50 @@
         },
         "loses": {
           "home": 1,
-          "away": 3,
-          "total": 4
+          "away": 4,
+          "total": 5
         }
       },
       "goals": {
         "for": {
           "total": {
-            "home": 12,
-            "away": 15,
-            "total": 27
+            "home": 14,
+            "away": 17,
+            "total": 31
           },
           "average": {
             "home": "2.0",
-            "away": "3.0",
-            "total": "2.5"
+            "away": "2.8",
+            "total": "2.4"
           },
           "minute": {
             "0-15": {
               "total": 3,
-              "percentage": "11.11%"
+              "percentage": "9.68%"
             },
             "16-30": {
-              "total": 5,
-              "percentage": "18.52%"
+              "total": 6,
+              "percentage": "19.35%"
             },
             "31-45": {
-              "total": 3,
-              "percentage": "11.11%"
+              "total": 4,
+              "percentage": "12.90%"
             },
             "46-60": {
               "total": 6,
-              "percentage": "22.22%"
+              "percentage": "19.35%"
             },
             "61-75": {
-              "total": 3,
-              "percentage": "11.11%"
+              "total": 4,
+              "percentage": "12.90%"
             },
             "76-90": {
-              "total": 6,
-              "percentage": "22.22%"
+              "total": 8,
+              "percentage": "25.81%"
             },
             "91-105": {
-              "total": 1,
-              "percentage": "3.70%"
+              "total": null,
+              "percentage": null
             },
             "106-120": {
               "total": null,
@@ -277901,62 +278177,62 @@
           },
           "under_over": {
             "0.5": {
-              "over": 11,
+              "over": 13,
               "under": 0
             },
             "1.5": {
-              "over": 9,
+              "over": 11,
               "under": 2
             },
             "2.5": {
               "over": 5,
-              "under": 6
+              "under": 8
             },
             "3.5": {
               "over": 2,
-              "under": 9
+              "under": 11
             },
             "4.5": {
               "over": 0,
-              "under": 11
+              "under": 13
             }
           }
         },
         "against": {
           "total": {
             "home": 8,
-            "away": 13,
-            "total": 21
+            "away": 17,
+            "total": 25
           },
           "average": {
-            "home": "1.3",
-            "away": "2.6",
+            "home": "1.1",
+            "away": "2.8",
             "total": "1.9"
           },
           "minute": {
             "0-15": {
               "total": 3,
-              "percentage": "13.64%"
+              "percentage": "11.11%"
             },
             "16-30": {
-              "total": 2,
-              "percentage": "9.09%"
+              "total": 4,
+              "percentage": "14.81%"
             },
             "31-45": {
-              "total": 2,
-              "percentage": "9.09%"
+              "total": 5,
+              "percentage": "18.52%"
             },
             "46-60": {
-              "total": 5,
-              "percentage": "22.73%"
+              "total": 4,
+              "percentage": "14.81%"
             },
             "61-75": {
-              "total": 4,
-              "percentage": "18.18%"
+              "total": 5,
+              "percentage": "18.52%"
             },
             "76-90": {
               "total": 6,
-              "percentage": "27.27%"
+              "percentage": "22.22%"
             },
             "91-105": {
               "total": null,
@@ -277969,31 +278245,31 @@
           },
           "under_over": {
             "0.5": {
-              "over": 9,
-              "under": 2
+              "over": 10,
+              "under": 3
             },
             "1.5": {
-              "over": 6,
-              "under": 5
+              "over": 7,
+              "under": 6
             },
             "2.5": {
-              "over": 3,
-              "under": 8
+              "over": 4,
+              "under": 9
             },
             "3.5": {
-              "over": 2,
-              "under": 9
+              "over": 3,
+              "under": 10
             },
             "4.5": {
               "over": 1,
-              "under": 10
+              "under": 12
             }
           }
         }
       },
       "biggest": {
         "streak": {
-          "wins": 2,
+          "wins": 3,
           "draws": 1,
           "loses": 2
         },
@@ -278017,9 +278293,9 @@
         }
       },
       "clean_sheet": {
-        "home": 1,
+        "home": 2,
         "away": 1,
-        "total": 2
+        "total": 3
       },
       "failed_to_score": {
         "home": 0,
@@ -278040,7 +278316,7 @@
       "lineups": [
         {
           "formation": "3-4-2-1",
-          "played": 10
+          "played": 12
         },
         {
           "formation": "5-3-2",
@@ -278051,31 +278327,31 @@
         "yellow": {
           "0-15": {
             "total": 1,
-            "percentage": "6.25%"
+            "percentage": "5.00%"
           },
           "16-30": {
             "total": 4,
-            "percentage": "25.00%"
+            "percentage": "20.00%"
           },
           "31-45": {
             "total": 6,
-            "percentage": "37.50%"
+            "percentage": "30.00%"
           },
           "46-60": {
-            "total": 2,
-            "percentage": "12.50%"
+            "total": 3,
+            "percentage": "15.00%"
           },
           "61-75": {
-            "total": 2,
-            "percentage": "12.50%"
+            "total": 3,
+            "percentage": "15.00%"
           },
           "76-90": {
-            "total": 1,
-            "percentage": "6.25%"
+            "total": 2,
+            "percentage": "10.00%"
           },
           "91-105": {
-            "total": null,
-            "percentage": null
+            "total": 1,
+            "percentage": "5.00%"
           },
           "106-120": {
             "total": null,
@@ -278092,8 +278368,8 @@
             "percentage": null
           },
           "31-45": {
-            "total": 1,
-            "percentage": "50.00%"
+            "total": null,
+            "percentage": null
           },
           "46-60": {
             "total": null,
@@ -278101,7 +278377,7 @@
           },
           "61-75": {
             "total": 1,
-            "percentage": "50.00%"
+            "percentage": "100.00%"
           },
           "76-90": {
             "total": null,
@@ -278118,7 +278394,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "5635": {
     "team": {
@@ -280638,20 +280914,20 @@
         ]
       },
       {
-        "id": 18966,
-        "name": "V. Vrtelka",
-        "firstname": "Vít",
-        "lastname": "Vrtělka",
-        "age": 43,
+        "id": 19314,
+        "name": "B. Cervenka",
+        "firstname": "Bronislav",
+        "lastname": "Červenka",
+        "age": 50,
         "birth": {
-          "date": "1982-10-21",
-          "place": null,
+          "date": "1975-09-27",
+          "place": "Luhačovice",
           "country": "Czechia"
         },
         "nationality": "Czechia",
-        "height": "180 cm",
-        "weight": "70 kg",
-        "photo": "https://media.api-sports.io/football/coachs/18966.png",
+        "height": "182 cm",
+        "weight": "77 kg",
+        "photo": "https://media.api-sports.io/football/coachs/19314.png",
         "team": {
           "id": 603,
           "name": "Zlín",
@@ -280664,39 +280940,7 @@
               "name": "Zlín",
               "logo": "https://media.api-sports.io/football/teams/603.png"
             },
-            "start": "2022-11-01",
-            "end": "2022-12-01"
-          }
-        ]
-      },
-      {
-        "id": 19314,
-        "name": "B. Cervenka",
-        "firstname": null,
-        "lastname": null,
-        "age": null,
-        "birth": {
-          "date": null,
-          "place": null,
-          "country": null
-        },
-        "nationality": null,
-        "height": null,
-        "weight": null,
-        "photo": "https://media.api-sports.io/football/coachs/19314.png",
-        "team": {
-          "id": 603,
-          "name": "Zlin",
-          "logo": "https://media.api-sports.io/football/teams/603.png"
-        },
-        "career": [
-          {
-            "team": {
-              "id": 603,
-              "name": "Zlin",
-              "logo": "https://media.api-sports.io/football/teams/603.png"
-            },
-            "start": "2023-11-01",
+            "start": "2023-10-01",
             "end": null
           },
           {
@@ -280705,7 +280949,7 @@
               "name": "Hanácká",
               "logo": "https://media.api-sports.io/football/teams/7291.png"
             },
-            "start": "2023-02-01",
+            "start": "2018-07-01",
             "end": "2023-10-01"
           }
         ]
@@ -280789,12 +281033,12 @@
         "name": "Zlin",
         "logo": "https://media.api-sports.io/football/teams/603.png"
       },
-      "form": "LLLLLLLLDLLDDLLL",
+      "form": "LLLLLLLLDLLDDLLLL",
       "fixtures": {
         "played": {
           "home": 9,
-          "away": 7,
-          "total": 16
+          "away": 8,
+          "total": 17
         },
         "wins": {
           "home": 0,
@@ -280808,16 +281052,16 @@
         },
         "loses": {
           "home": 8,
-          "away": 5,
-          "total": 13
+          "away": 6,
+          "total": 14
         }
       },
       "goals": {
         "for": {
           "total": {
             "home": 3,
-            "away": 8,
-            "total": 11
+            "away": 9,
+            "total": 12
           },
           "average": {
             "home": "0.3",
@@ -280827,27 +281071,27 @@
           "minute": {
             "0-15": {
               "total": 4,
-              "percentage": "30.77%"
+              "percentage": "28.57%"
             },
             "16-30": {
               "total": 1,
-              "percentage": "7.69%"
+              "percentage": "7.14%"
             },
             "31-45": {
-              "total": null,
-              "percentage": null
+              "total": 1,
+              "percentage": "7.14%"
             },
             "46-60": {
-              "total": 4,
-              "percentage": "30.77%"
+              "total": 3,
+              "percentage": "21.43%"
             },
             "61-75": {
-              "total": 1,
-              "percentage": "7.69%"
+              "total": 2,
+              "percentage": "14.29%"
             },
             "76-90": {
               "total": 3,
-              "percentage": "23.08%"
+              "percentage": "21.43%"
             },
             "91-105": {
               "total": null,
@@ -280860,66 +281104,66 @@
           },
           "under_over": {
             "0.5": {
-              "over": 8,
+              "over": 9,
               "under": 8
             },
             "1.5": {
               "over": 3,
-              "under": 13
+              "under": 14
             },
             "2.5": {
               "over": 0,
-              "under": 16
+              "under": 17
             },
             "3.5": {
               "over": 0,
-              "under": 16
+              "under": 17
             },
             "4.5": {
               "over": 0,
-              "under": 16
+              "under": 17
             }
           }
         },
         "against": {
           "total": {
             "home": 15,
-            "away": 16,
-            "total": 31
+            "away": 20,
+            "total": 35
           },
           "average": {
             "home": "1.7",
-            "away": "2.3",
-            "total": "1.9"
+            "away": "2.5",
+            "total": "2.1"
           },
           "minute": {
             "0-15": {
               "total": 6,
-              "percentage": "20.69%"
+              "percentage": "17.65%"
             },
             "16-30": {
               "total": 3,
-              "percentage": "10.34%"
+              "percentage": "8.82%"
             },
             "31-45": {
-              "total": 5,
-              "percentage": "17.24%"
+              "total": 6,
+              "percentage": "17.65%"
             },
             "46-60": {
-              "total": 6,
-              "percentage": "20.69%"
+              "total": 7,
+              "percentage": "20.59%"
             },
             "61-75": {
-              "total": 5,
-              "percentage": "17.24%"
+              "total": 7,
+              "percentage": "20.59%"
             },
             "76-90": {
-              "total": 3,
-              "percentage": "10.34%"
+              "total": 5,
+              "percentage": "14.71%"
             },
             "91-105": {
-              "total": 1,
-              "percentage": "3.45%"
+              "total": null,
+              "percentage": null
             },
             "106-120": {
               "total": null,
@@ -280928,24 +281172,24 @@
           },
           "under_over": {
             "0.5": {
-              "over": 16,
+              "over": 17,
               "under": 0
             },
             "1.5": {
-              "over": 9,
+              "over": 10,
               "under": 7
             },
             "2.5": {
-              "over": 6,
+              "over": 7,
               "under": 10
             },
             "3.5": {
-              "over": 0,
+              "over": 1,
               "under": 16
             },
             "4.5": {
               "over": 0,
-              "under": 16
+              "under": 17
             }
           }
         }
@@ -280962,7 +281206,7 @@
         },
         "loses": {
           "home": "0-3",
-          "away": "3-0"
+          "away": "4-1"
         },
         "goals": {
           "for": {
@@ -280971,7 +281215,7 @@
           },
           "against": {
             "home": 3,
-            "away": 3
+            "away": 4
           }
         }
       },
@@ -280999,7 +281243,7 @@
       "lineups": [
         {
           "formation": "4-2-3-1",
-          "played": 11
+          "played": 12
         },
         {
           "formation": "4-4-1-1",
@@ -281007,10 +281251,6 @@
         },
         {
           "formation": "5-4-1",
-          "played": 1
-        },
-        {
-          "formation": "4-1-4-1",
           "played": 1
         },
         {
@@ -281022,31 +281262,31 @@
         "yellow": {
           "0-15": {
             "total": 1,
-            "percentage": "2.50%"
+            "percentage": "2.33%"
           },
           "16-30": {
-            "total": 4,
-            "percentage": "10.00%"
+            "total": 6,
+            "percentage": "13.95%"
           },
           "31-45": {
             "total": 6,
-            "percentage": "15.00%"
+            "percentage": "13.95%"
           },
           "46-60": {
             "total": 8,
-            "percentage": "20.00%"
+            "percentage": "18.60%"
           },
           "61-75": {
             "total": 8,
-            "percentage": "20.00%"
+            "percentage": "18.60%"
           },
           "76-90": {
             "total": 7,
-            "percentage": "17.50%"
+            "percentage": "16.28%"
           },
           "91-105": {
-            "total": 6,
-            "percentage": "15.00%"
+            "total": 7,
+            "percentage": "16.28%"
           },
           "106-120": {
             "total": null,
@@ -281089,7 +281329,7 @@
         }
       }
     },
-    "updated_at": "2026-12-04T14:00:05.993953+00:00"
+    "updated_at": "2026-12-15T19:42:43.167385+00:00"
   },
   "2073": {
     "team": {
