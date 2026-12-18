@@ -123298,6 +123298,80 @@
     "statistics": [
       {
         "team": {
+          "id": 201,
+          "name": "AZ Alkmaar",
+          "logo": "https://media.api-sports.io/football/teams/201.png"
+        },
+        "league": {
+          "id": 88,
+          "name": "Eredivisie",
+          "country": "Netherlands",
+          "logo": "https://media.api-sports.io/football/leagues/88.png",
+          "flag": "https://media.api-sports.io/flags/nl.svg",
+          "season": 2026
+        },
+        "games": {
+          "appearences": 0,
+          "lineups": 0,
+          "minutes": null,
+          "number": 13,
+          "position": "Defender",
+          "rating": null,
+          "captain": false
+        },
+        "substitutes": {
+          "in": 0,
+          "out": 0,
+          "bench": 1
+        },
+        "shots": {
+          "total": null,
+          "on": null
+        },
+        "goals": {
+          "total": 0,
+          "conceded": 0,
+          "assists": 0,
+          "saves": null
+        },
+        "passes": {
+          "total": null,
+          "key": null,
+          "accuracy": null
+        },
+        "tackles": {
+          "total": null,
+          "blocks": null,
+          "interceptions": null
+        },
+        "duels": {
+          "total": null,
+          "won": null
+        },
+        "dribbles": {
+          "attempts": null,
+          "success": null,
+          "past": null
+        },
+        "fouls": {
+          "drawn": null,
+          "committed": null
+        },
+        "cards": {
+          "yellow": 0,
+          "yellowred": 0,
+          "red": 0
+        },
+        "penalty": {
+          "won": null,
+          "commited": null,
+          "scored": 0,
+          "missed": 0,
+          "saved": null
+        }
+      },
+      {
+        "team": {
           "id": 259,
           "name": "Lommel United",
           "logo": "https://media.api-sports.io/football/teams/259.png"
@@ -123316,7 +123390,7 @@
           "minutes": 116,
           "number": 79,
           "position": "Defender",
-          "rating": "6.4",
+          "rating": "6.31",
           "captain": false
         },
         "substitutes": {
@@ -123325,7 +123399,7 @@
           "bench": 1
         },
         "shots": {
-          "total": null,
+          "total": 1,
           "on": 0
         },
         "goals": {
@@ -123341,7 +123415,7 @@
         },
         "tackles": {
           "total": 0,
-          "blocks": 0,
+          "blocks": 1,
           "interceptions": 2
         },
         "duels": {
@@ -123372,80 +123446,6 @@
       },
       {
         "team": {
-          "id": 201,
-          "name": "AZ Alkmaar",
-          "logo": "https://media.api-sports.io/football/teams/201.png"
-        },
-        "league": {
-          "id": 88,
-          "name": "Eredivisie",
-          "country": "Netherlands",
-          "logo": "https://media.api-sports.io/football/leagues/88.png",
-          "flag": "https://media.api-sports.io/flags/nl.svg",
-          "season": 2026
-        },
-        "games": {
-          "appearences": 0,
-          "lineups": 0,
-          "minutes": 0,
-          "number": 13,
-          "position": "Defender",
-          "rating": "0",
-          "captain": false
-        },
-        "substitutes": {
-          "in": 0,
-          "out": 0,
-          "bench": 1
-        },
-        "shots": {
-          "total": 0,
-          "on": 0
-        },
-        "goals": {
-          "total": 0,
-          "conceded": 0,
-          "assists": 0,
-          "saves": 0
-        },
-        "passes": {
-          "total": 0,
-          "key": 0,
-          "accuracy": null
-        },
-        "tackles": {
-          "total": 0,
-          "blocks": 0,
-          "interceptions": 0
-        },
-        "duels": {
-          "total": 0,
-          "won": 0
-        },
-        "dribbles": {
-          "attempts": 0,
-          "success": 0,
-          "past": null
-        },
-        "fouls": {
-          "drawn": 0,
-          "committed": 0
-        },
-        "cards": {
-          "yellow": 0,
-          "yellowred": 0,
-          "red": 0
-        },
-        "penalty": {
-          "won": null,
-          "commited": null,
-          "scored": 0,
-          "missed": null,
-          "saved": null
-        }
-      },
-      {
-        "team": {
           "id": 418,
           "name": "Jong AZ",
           "logo": "https://media.api-sports.io/football/teams/418.png"
@@ -123464,7 +123464,7 @@
           "minutes": 223,
           "number": 5,
           "position": "Defender",
-          "rating": "6.72",
+          "rating": "6.4",
           "captain": false
         },
         "substitutes": {
@@ -123473,7 +123473,7 @@
           "bench": 0
         },
         "shots": {
-          "total": 0,
+          "total": null,
           "on": 0
         },
         "goals": {
@@ -123483,21 +123483,21 @@
           "saves": 0
         },
         "passes": {
-          "total": 107,
+          "total": 111,
           "key": 3,
-          "accuracy": 85
+          "accuracy": 84
         },
         "tackles": {
           "total": 0,
-          "blocks": 1,
+          "blocks": 2,
           "interceptions": 1
         },
         "duels": {
-          "total": 14,
+          "total": 13,
           "won": 4
         },
         "dribbles": {
-          "attempts": 4,
+          "attempts": 3,
           "success": 1,
           "past": null
         },
@@ -123511,8 +123511,8 @@
           "red": 0
         },
         "penalty": {
-          "won": null,
-          "commited": null,
+          "won": 0,
+          "commited": 0,
           "scored": 0,
           "missed": 0,
           "saved": null
@@ -123522,25 +123522,26 @@
     "career": [
       {
         "team": {
+          "id": 201,
+          "name": "AZ Alkmaar",
+          "logo": "https://media.api-sports.io/football/teams/201.png"
+        },
+        "seasons": [
+          2026,
+          2025
+        ]
+      },
+      {
+        "team": {
           "id": 259,
           "name": "Lommel United",
           "logo": "https://media.api-sports.io/football/teams/259.png"
         },
         "seasons": [
-          2026,
-          2025,
           2024,
           2023,
           2022
         ]
-      },
-      {
-        "team": {
-          "id": 201,
-          "name": "AZ Alkmaar",
-          "logo": "https://media.api-sports.io/football/teams/201.png"
-        },
-        "seasons": []
       },
       {
         "team": {
@@ -123587,7 +123588,7 @@
         "end": null
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "328648": {
     "career": [
@@ -377065,7 +377066,7 @@
       }
     ],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "432485": {
     "career": [
@@ -563300,7 +563301,7 @@
       }
     ],
     "sidelined": [],
-    "updated_at": "2026-12-08T02:19:04.450098+00:00",
+    "updated_at": "2026-12-18T05:38:27.480993+00:00",
     "profile": {
       "id": 513117,
       "name": "E. Odede",
@@ -563345,7 +563346,7 @@
         "substitutes": {
           "in": 0,
           "out": 0,
-          "bench": 6
+          "bench": 7
         },
         "shots": {
           "total": 0,
@@ -563693,9 +563694,14 @@
         "type": "Contusion",
         "start": "2026-10-08",
         "end": null
+      },
+      {
+        "type": "Knock",
+        "start": "2026-10-08",
+        "end": null
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "475124": {
     "profile": {
@@ -563736,7 +563742,7 @@
           "minutes": 60,
           "number": 55,
           "position": "Defender",
-          "rating": "2.29",
+          "rating": "2.86",
           "captain": false
         },
         "substitutes": {
@@ -563817,7 +563823,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "449102": {
     "profile": {
@@ -564368,7 +564374,7 @@
           "minutes": 9,
           "number": 22,
           "position": "Attacker",
-          "rating": "4.23",
+          "rating": "6.2",
           "captain": false
         },
         "substitutes": {
@@ -564377,7 +564383,7 @@
           "bench": 3
         },
         "shots": {
-          "total": 0,
+          "total": null,
           "on": 0
         },
         "goals": {
@@ -564388,7 +564394,7 @@
         },
         "passes": {
           "total": 2,
-          "key": 0,
+          "key": null,
           "accuracy": 100
         },
         "tackles": {
@@ -564415,8 +564421,8 @@
           "red": 0
         },
         "penalty": {
-          "won": null,
-          "commited": null,
+          "won": 0,
+          "commited": 0,
           "scored": 0,
           "missed": 0,
           "saved": null
@@ -564465,7 +564471,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "423802": {
     "profile": {
@@ -564575,18 +564581,18 @@
           "season": 2026
         },
         "games": {
-          "appearences": 7,
+          "appearences": 8,
           "lineups": 0,
-          "minutes": 142,
+          "minutes": 156,
           "number": 13,
           "position": "Midfielder",
-          "rating": "5.53",
+          "rating": "5.56",
           "captain": false
         },
         "substitutes": {
-          "in": 7,
+          "in": 8,
           "out": 0,
-          "bench": 9
+          "bench": 10
         },
         "shots": {
           "total": 3,
@@ -564599,18 +564605,18 @@
           "saves": 0
         },
         "passes": {
-          "total": 46,
+          "total": 53,
           "key": 2,
-          "accuracy": 89
+          "accuracy": 88
         },
         "tackles": {
-          "total": 3,
+          "total": 4,
           "blocks": 0,
           "interceptions": 1
         },
         "duels": {
-          "total": 23,
-          "won": 7
+          "total": 25,
+          "won": 8
         },
         "dribbles": {
           "attempts": 4,
@@ -564683,7 +564689,7 @@
       }
     ],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "406591": {
     "profile": {
@@ -564798,7 +564804,7 @@
           "minutes": 12,
           "number": 15,
           "position": "Defender",
-          "rating": "2.23",
+          "rating": "6.7",
           "captain": false
         },
         "substitutes": {
@@ -564807,7 +564813,7 @@
           "bench": 4
         },
         "shots": {
-          "total": 0,
+          "total": null,
           "on": 0
         },
         "goals": {
@@ -564818,7 +564824,7 @@
         },
         "passes": {
           "total": 4,
-          "key": 1,
+          "key": 2,
           "accuracy": 75
         },
         "tackles": {
@@ -564827,7 +564833,7 @@
           "interceptions": 0
         },
         "duels": {
-          "total": 0,
+          "total": null,
           "won": 0
         },
         "dribbles": {
@@ -564845,8 +564851,8 @@
           "red": 0
         },
         "penalty": {
-          "won": null,
-          "commited": null,
+          "won": 0,
+          "commited": 0,
           "scored": 0,
           "missed": 0,
           "saved": null
@@ -564924,7 +564930,7 @@
         "end": "2023-12-02"
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "392412": {
     "profile": {
@@ -565034,12 +565040,12 @@
           "season": 2026
         },
         "games": {
-          "appearences": 9,
-          "lineups": 8,
-          "minutes": 706,
+          "appearences": 10,
+          "lineups": 9,
+          "minutes": 796,
           "number": 18,
           "position": "Attacker",
-          "rating": "7.07",
+          "rating": "6.89",
           "captain": false
         },
         "substitutes": {
@@ -565048,8 +565054,8 @@
           "bench": 1
         },
         "shots": {
-          "total": 20,
-          "on": 7
+          "total": 23,
+          "on": 8
         },
         "goals": {
           "total": 3,
@@ -565058,27 +565064,27 @@
           "saves": 0
         },
         "passes": {
-          "total": 134,
-          "key": 5,
+          "total": 157,
+          "key": 7,
           "accuracy": 64
         },
         "tackles": {
           "total": 4,
-          "blocks": 2,
+          "blocks": 3,
           "interceptions": 0
         },
         "duels": {
-          "total": 128,
-          "won": 66
+          "total": 148,
+          "won": 71
         },
         "dribbles": {
-          "attempts": 22,
-          "success": 17,
+          "attempts": 28,
+          "success": 18,
           "past": null
         },
         "fouls": {
-          "drawn": 11,
-          "committed": 15
+          "drawn": 13,
+          "committed": 17
         },
         "cards": {
           "yellow": 2,
@@ -565232,7 +565238,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "36916": {
     "profile": {
@@ -565260,6 +565266,80 @@
           "logo": "https://media.api-sports.io/football/teams/495.png"
         },
         "league": {
+          "id": 135,
+          "name": "Serie A",
+          "country": "Italy",
+          "logo": "https://media.api-sports.io/football/leagues/135.png",
+          "flag": "https://media.api-sports.io/flags/it.svg",
+          "season": 2026
+        },
+        "games": {
+          "appearences": 11,
+          "lineups": 9,
+          "minutes": 756,
+          "number": 3,
+          "position": "Defender",
+          "rating": "6.64",
+          "captain": false
+        },
+        "substitutes": {
+          "in": 2,
+          "out": 5,
+          "bench": 2
+        },
+        "shots": {
+          "total": 6,
+          "on": 1
+        },
+        "goals": {
+          "total": 1,
+          "conceded": 0,
+          "assists": 0,
+          "saves": 0
+        },
+        "passes": {
+          "total": 225,
+          "key": 3,
+          "accuracy": 78
+        },
+        "tackles": {
+          "total": 11,
+          "blocks": 0,
+          "interceptions": 8
+        },
+        "duels": {
+          "total": 60,
+          "won": 31
+        },
+        "dribbles": {
+          "attempts": 6,
+          "success": 3,
+          "past": null
+        },
+        "fouls": {
+          "drawn": 9,
+          "committed": 9
+        },
+        "cards": {
+          "yellow": 2,
+          "yellowred": 0,
+          "red": 0
+        },
+        "penalty": {
+          "won": 0,
+          "commited": 0,
+          "scored": 0,
+          "missed": 0,
+          "saved": null
+        }
+      },
+      {
+        "team": {
+          "id": 495,
+          "name": "Genoa",
+          "logo": "https://media.api-sports.io/football/teams/495.png"
+        },
+        "league": {
           "id": 137,
           "name": "Coppa Italia",
           "country": "Italy",
@@ -565273,7 +565353,7 @@
           "minutes": 90,
           "number": 3,
           "position": "Defender",
-          "rating": "3.24",
+          "rating": "3.35",
           "captain": false
         },
         "substitutes": {
@@ -565320,82 +565400,8 @@
           "red": 0
         },
         "penalty": {
-          "won": null,
-          "commited": null,
-          "scored": 0,
-          "missed": null,
-          "saved": null
-        }
-      },
-      {
-        "team": {
-          "id": 495,
-          "name": "Genoa",
-          "logo": "https://media.api-sports.io/football/teams/495.png"
-        },
-        "league": {
-          "id": 135,
-          "name": "Serie A",
-          "country": "Italy",
-          "logo": "https://media.api-sports.io/football/leagues/135.png",
-          "flag": "https://media.api-sports.io/flags/it.svg",
-          "season": 2026
-        },
-        "games": {
-          "appearences": 10,
-          "lineups": 8,
-          "minutes": 684,
-          "number": 3,
-          "position": "Defender",
-          "rating": "6.46",
-          "captain": false
-        },
-        "substitutes": {
-          "in": 2,
-          "out": 4,
-          "bench": 2
-        },
-        "shots": {
-          "total": 5,
-          "on": 1
-        },
-        "goals": {
-          "total": 1,
-          "conceded": 0,
-          "assists": 0,
-          "saves": 0
-        },
-        "passes": {
-          "total": 192,
-          "key": 3,
-          "accuracy": 76
-        },
-        "tackles": {
-          "total": 11,
-          "blocks": 0,
-          "interceptions": 6
-        },
-        "duels": {
-          "total": 56,
-          "won": 31
-        },
-        "dribbles": {
-          "attempts": 5,
-          "success": 3,
-          "past": null
-        },
-        "fouls": {
-          "drawn": 9,
-          "committed": 7
-        },
-        "cards": {
-          "yellow": 2,
-          "yellowred": 0,
-          "red": 0
-        },
-        "penalty": {
-          "won": null,
-          "commited": null,
+          "won": 0,
+          "commited": 0,
           "scored": 0,
           "missed": 0,
           "saved": null
@@ -565521,7 +565527,7 @@
         "end": "2021-02-13"
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "339936": {
     "profile": {
@@ -574278,6 +574284,80 @@
         "games": {
           "appearences": 0,
           "lineups": 0,
+          "minutes": 0,
+          "number": 27,
+          "position": "Defender",
+          "rating": "0",
+          "captain": false
+        },
+        "substitutes": {
+          "in": 0,
+          "out": 0,
+          "bench": 3
+        },
+        "shots": {
+          "total": 0,
+          "on": 0
+        },
+        "goals": {
+          "total": 0,
+          "conceded": 0,
+          "assists": 0,
+          "saves": 0
+        },
+        "passes": {
+          "total": 0,
+          "key": 0,
+          "accuracy": null
+        },
+        "tackles": {
+          "total": 0,
+          "blocks": 0,
+          "interceptions": 0
+        },
+        "duels": {
+          "total": 0,
+          "won": 0
+        },
+        "dribbles": {
+          "attempts": 0,
+          "success": 0,
+          "past": null
+        },
+        "fouls": {
+          "drawn": 0,
+          "committed": 0
+        },
+        "cards": {
+          "yellow": 0,
+          "yellowred": 0,
+          "red": 0
+        },
+        "penalty": {
+          "won": null,
+          "commited": null,
+          "scored": 0,
+          "missed": 0,
+          "saved": null
+        }
+      },
+      {
+        "team": {
+          "id": 801,
+          "name": "Pisa",
+          "logo": "https://media.api-sports.io/football/teams/801.png"
+        },
+        "league": {
+          "id": 136,
+          "name": "Serie B",
+          "country": "Italy",
+          "logo": "https://media.api-sports.io/football/leagues/136.png",
+          "flag": "https://media.api-sports.io/flags/it.svg",
+          "season": 2026
+        },
+        "games": {
+          "appearences": 0,
+          "lineups": 0,
           "minutes": null,
           "number": 27,
           "position": "Defender",
@@ -574287,7 +574367,7 @@
         "substitutes": {
           "in": 0,
           "out": 0,
-          "bench": 3
+          "bench": 1
         },
         "shots": {
           "total": null,
@@ -574352,10 +574432,10 @@
         "games": {
           "appearences": 0,
           "lineups": 0,
-          "minutes": 0,
+          "minutes": null,
           "number": 27,
           "position": "Defender",
-          "rating": "0",
+          "rating": null,
           "captain": false
         },
         "substitutes": {
@@ -574364,37 +574444,37 @@
           "bench": 1
         },
         "shots": {
-          "total": 0,
-          "on": 0
+          "total": null,
+          "on": null
         },
         "goals": {
           "total": 0,
           "conceded": 0,
           "assists": 0,
-          "saves": 0
+          "saves": null
         },
         "passes": {
-          "total": 0,
-          "key": 0,
+          "total": null,
+          "key": null,
           "accuracy": null
         },
         "tackles": {
-          "total": 0,
-          "blocks": 0,
-          "interceptions": 0
+          "total": null,
+          "blocks": null,
+          "interceptions": null
         },
         "duels": {
-          "total": 0,
-          "won": 0
+          "total": null,
+          "won": null
         },
         "dribbles": {
-          "attempts": 0,
-          "success": 0,
+          "attempts": null,
+          "success": null,
           "past": null
         },
         "fouls": {
-          "drawn": 0,
-          "committed": 0
+          "drawn": null,
+          "committed": null
         },
         "cards": {
           "yellow": 0,
@@ -574405,81 +574485,7 @@
           "won": null,
           "commited": null,
           "scored": 0,
-          "missed": null,
-          "saved": null
-        }
-      },
-      {
-        "team": {
-          "id": 801,
-          "name": "Pisa",
-          "logo": "https://media.api-sports.io/football/teams/801.png"
-        },
-        "league": {
-          "id": 136,
-          "name": "Serie B",
-          "country": "Italy",
-          "logo": "https://media.api-sports.io/football/leagues/136.png",
-          "flag": "https://media.api-sports.io/flags/it.svg",
-          "season": 2026
-        },
-        "games": {
-          "appearences": 0,
-          "lineups": 0,
-          "minutes": 0,
-          "number": 27,
-          "position": "Defender",
-          "rating": "0",
-          "captain": false
-        },
-        "substitutes": {
-          "in": 0,
-          "out": 0,
-          "bench": 1
-        },
-        "shots": {
-          "total": 0,
-          "on": 0
-        },
-        "goals": {
-          "total": 0,
-          "conceded": 0,
-          "assists": 0,
-          "saves": 0
-        },
-        "passes": {
-          "total": 0,
-          "key": 0,
-          "accuracy": null
-        },
-        "tackles": {
-          "total": 0,
-          "blocks": 0,
-          "interceptions": 0
-        },
-        "duels": {
-          "total": 0,
-          "won": 0
-        },
-        "dribbles": {
-          "attempts": 0,
-          "success": 0,
-          "past": null
-        },
-        "fouls": {
-          "drawn": 0,
-          "committed": 0
-        },
-        "cards": {
-          "yellow": 0,
-          "yellowred": 0,
-          "red": 0
-        },
-        "penalty": {
-          "won": null,
-          "commited": null,
-          "scored": 0,
-          "missed": null,
+          "missed": 0,
           "saved": null
         }
       }
@@ -574508,7 +574514,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T02:19:04.450098+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "511601": {
     "career": [
@@ -574526,7 +574532,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T02:19:04.450098+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "477124": {
     "profile": {
@@ -574567,13 +574573,13 @@
           "minutes": 91,
           "number": 12,
           "position": "Attacker",
-          "rating": "6.43",
+          "rating": "6.4",
           "captain": false
         },
         "substitutes": {
           "in": 8,
           "out": 0,
-          "bench": 11
+          "bench": 12
         },
         "shots": {
           "total": 3,
@@ -574680,7 +574686,7 @@
         "end": "2025-02-01"
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "459485": {
     "profile": {
@@ -574864,18 +574870,18 @@
           "season": 2026
         },
         "games": {
-          "appearences": 7,
+          "appearences": 8,
           "lineups": 4,
-          "minutes": 284,
+          "minutes": 285,
           "number": 3,
           "position": "Defender",
-          "rating": "3.71",
+          "rating": "5.84",
           "captain": false
         },
         "substitutes": {
-          "in": 3,
+          "in": 4,
           "out": 4,
-          "bench": 8
+          "bench": 9
         },
         "shots": {
           "total": 1,
@@ -574888,13 +574894,13 @@
           "saves": 0
         },
         "passes": {
-          "total": 115,
+          "total": 116,
           "key": 2,
-          "accuracy": 77
+          "accuracy": 76
         },
         "tackles": {
           "total": 2,
-          "blocks": 5,
+          "blocks": 6,
           "interceptions": 6
         },
         "duels": {
@@ -574916,8 +574922,8 @@
           "red": 0
         },
         "penalty": {
-          "won": null,
-          "commited": null,
+          "won": 0,
+          "commited": 0,
           "scored": 0,
           "missed": 0,
           "saved": null
@@ -575000,7 +575006,7 @@
         "end": "2025-08-29"
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "444464": {
     "career": [
@@ -575049,7 +575055,7 @@
         "end": null
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00",
+    "updated_at": "2026-12-18T05:38:27.480993+00:00",
     "profile": {
       "id": 444464,
       "name": "L. Kabashi",
@@ -575083,42 +575089,42 @@
           "season": 2026
         },
         "games": {
-          "appearences": 5,
-          "lineups": 3,
-          "minutes": 229,
+          "appearences": 6,
+          "lineups": 4,
+          "minutes": 299,
           "number": 20,
           "position": "Attacker",
-          "rating": "6.62",
+          "rating": "6.98",
           "captain": false
         },
         "substitutes": {
           "in": 2,
-          "out": 2,
+          "out": 3,
           "bench": 2
         },
         "shots": {
           "total": 5,
-          "on": 1
+          "on": 2
         },
         "goals": {
           "total": 0,
           "conceded": 0,
-          "assists": 1,
+          "assists": 2,
           "saves": 0
         },
         "passes": {
-          "total": 146,
-          "key": 4,
+          "total": 167,
+          "key": 6,
           "accuracy": 82
         },
         "tackles": {
-          "total": 4,
-          "blocks": 1,
-          "interceptions": 2
+          "total": 9,
+          "blocks": 0,
+          "interceptions": 4
         },
         "duels": {
-          "total": 30,
-          "won": 15
+          "total": 39,
+          "won": 21
         },
         "dribbles": {
           "attempts": 7,
@@ -575126,19 +575132,19 @@
           "past": null
         },
         "fouls": {
-          "drawn": 4,
-          "committed": 3
+          "drawn": 5,
+          "committed": 5
         },
         "cards": {
-          "yellow": 1,
+          "yellow": 2,
           "yellowred": 0,
           "red": 0
         },
         "penalty": {
-          "won": null,
-          "commited": null,
+          "won": 0,
+          "commited": 0,
           "scored": 0,
-          "missed": null,
+          "missed": 0,
           "saved": null
         }
       }
@@ -575178,21 +575184,21 @@
           "season": 2026
         },
         "games": {
-          "appearences": 7,
-          "lineups": 7,
-          "minutes": 536,
+          "appearences": 8,
+          "lineups": 8,
+          "minutes": 617,
           "number": 6,
           "position": "Midfielder",
-          "rating": "6.91",
+          "rating": "6.74",
           "captain": false
         },
         "substitutes": {
           "in": 0,
-          "out": 3,
+          "out": 4,
           "bench": 1
         },
         "shots": {
-          "total": 12,
+          "total": 13,
           "on": 1
         },
         "goals": {
@@ -575202,18 +575208,18 @@
           "saves": 0
         },
         "passes": {
-          "total": 188,
-          "key": 5,
-          "accuracy": 82
+          "total": 238,
+          "key": 4,
+          "accuracy": 84
         },
         "tackles": {
-          "total": 24,
+          "total": 27,
           "blocks": 2,
-          "interceptions": 10
+          "interceptions": 11
         },
         "duels": {
-          "total": 89,
-          "won": 49
+          "total": 98,
+          "won": 55
         },
         "dribbles": {
           "attempts": 11,
@@ -575221,8 +575227,8 @@
           "past": null
         },
         "fouls": {
-          "drawn": 7,
-          "committed": 9
+          "drawn": 8,
+          "committed": 11
         },
         "cards": {
           "yellow": 2,
@@ -575231,7 +575237,7 @@
         },
         "penalty": {
           "won": 0,
-          "commited": 1,
+          "commited": 0,
           "scored": 0,
           "missed": 0,
           "saved": null
@@ -575257,7 +575263,7 @@
           "minutes": 108,
           "number": 52,
           "position": "Midfielder",
-          "rating": "6.1",
+          "rating": "6.4",
           "captain": false
         },
         "substitutes": {
@@ -575304,8 +575310,8 @@
           "red": 0
         },
         "penalty": {
-          "won": null,
-          "commited": null,
+          "won": 0,
+          "commited": 0,
           "scored": 0,
           "missed": 0,
           "saved": null
@@ -575369,7 +575375,7 @@
       }
     ],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "340154": {
     "profile": {
@@ -575390,80 +575396,6 @@
       "photo": "https://media.api-sports.io/football/players/340154.png"
     },
     "statistics": [
-      {
-        "team": {
-          "id": 740,
-          "name": "Antwerp",
-          "logo": "https://media.api-sports.io/football/teams/740.png"
-        },
-        "league": {
-          "id": 144,
-          "name": "Jupiler Pro League",
-          "country": "Belgium",
-          "logo": "https://media.api-sports.io/football/leagues/144.png",
-          "flag": "https://media.api-sports.io/flags/be.svg",
-          "season": 2026
-        },
-        "games": {
-          "appearences": 8,
-          "lineups": 8,
-          "minutes": 720,
-          "number": 48,
-          "position": "Midfielder",
-          "rating": "6.68",
-          "captain": false
-        },
-        "substitutes": {
-          "in": 0,
-          "out": 0,
-          "bench": 0
-        },
-        "shots": {
-          "total": 4,
-          "on": 2
-        },
-        "goals": {
-          "total": 1,
-          "conceded": 0,
-          "assists": 0,
-          "saves": 0
-        },
-        "passes": {
-          "total": 275,
-          "key": 8,
-          "accuracy": 84
-        },
-        "tackles": {
-          "total": 13,
-          "blocks": 4,
-          "interceptions": 11
-        },
-        "duels": {
-          "total": 51,
-          "won": 19
-        },
-        "dribbles": {
-          "attempts": 6,
-          "success": 3,
-          "past": null
-        },
-        "fouls": {
-          "drawn": 0,
-          "committed": 9
-        },
-        "cards": {
-          "yellow": 3,
-          "yellowred": 0,
-          "red": 0
-        },
-        "penalty": {
-          "won": 0,
-          "commited": 0,
-          "scored": 0,
-          "missed": 0,
-          "saved": null
-        }
-      },
       {
         "team": {
           "id": 173,
@@ -575533,6 +575465,80 @@
         "penalty": {
           "won": null,
           "commited": null,
+          "scored": 0,
+          "missed": 0,
+          "saved": null
+        }
+      },
+      {
+        "team": {
+          "id": 740,
+          "name": "Antwerp",
+          "logo": "https://media.api-sports.io/football/teams/740.png"
+        },
+        "league": {
+          "id": 144,
+          "name": "Jupiler Pro League",
+          "country": "Belgium",
+          "logo": "https://media.api-sports.io/football/leagues/144.png",
+          "flag": "https://media.api-sports.io/flags/be.svg",
+          "season": 2026
+        },
+        "games": {
+          "appearences": 9,
+          "lineups": 9,
+          "minutes": 810,
+          "number": 48,
+          "position": "Midfielder",
+          "rating": "6.64",
+          "captain": false
+        },
+        "substitutes": {
+          "in": 0,
+          "out": 0,
+          "bench": 0
+        },
+        "shots": {
+          "total": 5,
+          "on": 2
+        },
+        "goals": {
+          "total": 1,
+          "conceded": 0,
+          "assists": 0,
+          "saves": 0
+        },
+        "passes": {
+          "total": 321,
+          "key": 9,
+          "accuracy": 86
+        },
+        "tackles": {
+          "total": 13,
+          "blocks": 4,
+          "interceptions": 11
+        },
+        "duels": {
+          "total": 58,
+          "won": 21
+        },
+        "dribbles": {
+          "attempts": 8,
+          "success": 4,
+          "past": null
+        },
+        "fouls": {
+          "drawn": 1,
+          "committed": 10
+        },
+        "cards": {
+          "yellow": 4,
+          "yellowred": 0,
+          "red": 0
+        },
+        "penalty": {
+          "won": 0,
+          "commited": 0,
           "scored": 0,
           "missed": 0,
           "saved": null
@@ -575754,7 +575760,7 @@
         "end": "2024-12-16"
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "325664": {
     "profile": {
@@ -580531,7 +580537,7 @@
           "minutes": 355,
           "number": 2,
           "position": "Defender",
-          "rating": "6.93",
+          "rating": "6.85",
           "captain": false
         },
         "substitutes": {
@@ -580541,13 +580547,13 @@
         },
         "shots": {
           "total": 1,
-          "on": 0
+          "on": null
         },
         "goals": {
           "total": 0,
           "conceded": 0,
           "assists": 1,
-          "saves": 0
+          "saves": null
         },
         "passes": {
           "total": 131,
@@ -580556,7 +580562,7 @@
         },
         "tackles": {
           "total": 10,
-          "blocks": 0,
+          "blocks": null,
           "interceptions": 6
         },
         "duels": {
@@ -580565,7 +580571,7 @@
         },
         "dribbles": {
           "attempts": 3,
-          "success": 0,
+          "success": null,
           "past": null
         },
         "fouls": {
@@ -580727,7 +580733,7 @@
         "end": "2022-04-16"
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "408200": {
     "profile": {
@@ -584892,7 +584898,7 @@
         "end": "2024-10-18"
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00",
+    "updated_at": "2026-12-18T05:38:27.480993+00:00",
     "profile": {
       "id": 455438,
       "name": "M. Giger",
@@ -584926,17 +584932,17 @@
           "season": 2026
         },
         "games": {
-          "appearences": 2,
-          "lineups": 0,
-          "minutes": 28,
+          "appearences": 3,
+          "lineups": 1,
+          "minutes": 89,
           "number": 88,
           "position": "Attacker",
-          "rating": "1.61",
+          "rating": "2.14",
           "captain": false
         },
         "substitutes": {
           "in": 2,
-          "out": 0,
+          "out": 1,
           "bench": 8
         },
         "shots": {
@@ -584950,18 +584956,18 @@
           "saves": 0
         },
         "passes": {
-          "total": 8,
-          "key": 0,
-          "accuracy": 75
+          "total": 35,
+          "key": 1,
+          "accuracy": 82
         },
         "tackles": {
-          "total": 2,
+          "total": 4,
           "blocks": 0,
           "interceptions": 0
         },
         "duels": {
-          "total": 7,
-          "won": 3
+          "total": 17,
+          "won": 6
         },
         "dribbles": {
           "attempts": 0,
@@ -586530,6 +586536,80 @@
           "logo": "https://media.api-sports.io/football/teams/397.png"
         },
         "league": {
+          "id": 119,
+          "name": "Superliga",
+          "country": "Denmark",
+          "logo": "https://media.api-sports.io/football/leagues/119.png",
+          "flag": "https://media.api-sports.io/flags/dk.svg",
+          "season": 2026
+        },
+        "games": {
+          "appearences": 4,
+          "lineups": 4,
+          "minutes": 270,
+          "number": 7,
+          "position": "Attacker",
+          "rating": "6.48",
+          "captain": false
+        },
+        "substitutes": {
+          "in": 0,
+          "out": 4,
+          "bench": 2
+        },
+        "shots": {
+          "total": 3,
+          "on": 1
+        },
+        "goals": {
+          "total": 1,
+          "conceded": 0,
+          "assists": 0,
+          "saves": null
+        },
+        "passes": {
+          "total": 52,
+          "key": 4,
+          "accuracy": 63
+        },
+        "tackles": {
+          "total": 3,
+          "blocks": null,
+          "interceptions": null
+        },
+        "duels": {
+          "total": 37,
+          "won": 10
+        },
+        "dribbles": {
+          "attempts": 9,
+          "success": 2,
+          "past": null
+        },
+        "fouls": {
+          "drawn": 2,
+          "committed": 2
+        },
+        "cards": {
+          "yellow": 1,
+          "yellowred": 0,
+          "red": 0
+        },
+        "penalty": {
+          "won": null,
+          "commited": null,
+          "scored": 0,
+          "missed": 0,
+          "saved": null
+        }
+      },
+      {
+        "team": {
+          "id": 397,
+          "name": "FC Midtjylland",
+          "logo": "https://media.api-sports.io/football/teams/397.png"
+        },
+        "league": {
           "id": 848,
           "name": "UEFA Europa Conference League",
           "country": "World",
@@ -586673,80 +586753,6 @@
       },
       {
         "team": {
-          "id": 397,
-          "name": "FC Midtjylland",
-          "logo": "https://media.api-sports.io/football/teams/397.png"
-        },
-        "league": {
-          "id": 119,
-          "name": "Superliga",
-          "country": "Denmark",
-          "logo": "https://media.api-sports.io/football/leagues/119.png",
-          "flag": "https://media.api-sports.io/flags/dk.svg",
-          "season": 2026
-        },
-        "games": {
-          "appearences": 4,
-          "lineups": 4,
-          "minutes": 270,
-          "number": 7,
-          "position": "Attacker",
-          "rating": "6.48",
-          "captain": false
-        },
-        "substitutes": {
-          "in": 0,
-          "out": 4,
-          "bench": 2
-        },
-        "shots": {
-          "total": 3,
-          "on": 1
-        },
-        "goals": {
-          "total": 1,
-          "conceded": 0,
-          "assists": 0,
-          "saves": null
-        },
-        "passes": {
-          "total": 52,
-          "key": 4,
-          "accuracy": 63
-        },
-        "tackles": {
-          "total": 3,
-          "blocks": null,
-          "interceptions": null
-        },
-        "duels": {
-          "total": 37,
-          "won": 10
-        },
-        "dribbles": {
-          "attempts": 9,
-          "success": 2,
-          "past": null
-        },
-        "fouls": {
-          "drawn": 2,
-          "committed": 2
-        },
-        "cards": {
-          "yellow": 1,
-          "yellowred": 0,
-          "red": 0
-        },
-        "penalty": {
-          "won": null,
-          "commited": null,
-          "scored": 0,
-          "missed": 0,
-          "saved": null
-        }
-      },
-      {
-        "team": {
           "id": 998,
           "name": "Trabzonspor",
           "logo": "https://media.api-sports.io/football/teams/998.png"
@@ -586765,7 +586771,7 @@
           "minutes": 375,
           "number": 9,
           "position": "Attacker",
-          "rating": "7.32",
+          "rating": "7.38",
           "captain": false
         },
         "substitutes": {
@@ -586790,7 +586796,7 @@
         },
         "tackles": {
           "total": 4,
-          "blocks": 0,
+          "blocks": 1,
           "interceptions": 0
         },
         "duels": {
@@ -586952,9 +586958,14 @@
         "type": "Inactive",
         "start": "2025-08-08",
         "end": null
+      },
+      {
+        "type": "Inactive",
+        "start": "2025-07-08",
+        "end": null
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "324750": {
     "profile": {
@@ -775880,7 +775891,7 @@
     ]
   },
   "443668": {
-    "updated_at": "2026-12-08T15:46:01.448346+00:00",
+    "updated_at": "2026-12-18T05:38:27.480993+00:00",
     "profile": {
       "id": 443668,
       "name": "Rayane Belid",
@@ -775899,6 +775910,80 @@
       "photo": "https://media.api-sports.io/football/players/443668.png"
     },
     "statistics": [
+      {
+        "team": {
+          "id": 728,
+          "name": "Rayo Vallecano",
+          "logo": "https://media.api-sports.io/football/teams/728.png"
+        },
+        "league": {
+          "id": 140,
+          "name": "La Liga",
+          "country": "Spain",
+          "logo": "https://media.api-sports.io/football/leagues/140.png",
+          "flag": "https://media.api-sports.io/flags/es.svg",
+          "season": 2026
+        },
+        "games": {
+          "appearences": 1,
+          "lineups": 0,
+          "minutes": 23,
+          "number": 37,
+          "position": "Attacker",
+          "rating": "2.23",
+          "captain": false
+        },
+        "substitutes": {
+          "in": 1,
+          "out": 0,
+          "bench": 12
+        },
+        "shots": {
+          "total": 0,
+          "on": 0
+        },
+        "goals": {
+          "total": 0,
+          "conceded": 0,
+          "assists": 0,
+          "saves": 0
+        },
+        "passes": {
+          "total": 5,
+          "key": 0,
+          "accuracy": 100
+        },
+        "tackles": {
+          "total": 0,
+          "blocks": 0,
+          "interceptions": 0
+        },
+        "duels": {
+          "total": 3,
+          "won": 1
+        },
+        "dribbles": {
+          "attempts": 0,
+          "success": 0,
+          "past": null
+        },
+        "fouls": {
+          "drawn": 0,
+          "committed": 0
+        },
+        "cards": {
+          "yellow": 0,
+          "yellowred": 0,
+          "red": 0
+        },
+        "penalty": {
+          "won": 0,
+          "commited": 0,
+          "scored": 0,
+          "missed": 0,
+          "saved": null
+        }
+      },
       {
         "team": {
           "id": 728,
@@ -775968,80 +776053,6 @@
         "penalty": {
           "won": 0,
           "commited": 0,
-          "scored": 0,
-          "missed": 0,
-          "saved": null
-        }
-      },
-      {
-        "team": {
-          "id": 728,
-          "name": "Rayo Vallecano",
-          "logo": "https://media.api-sports.io/football/teams/728.png"
-        },
-        "league": {
-          "id": 140,
-          "name": "La Liga",
-          "country": "Spain",
-          "logo": "https://media.api-sports.io/football/leagues/140.png",
-          "flag": "https://media.api-sports.io/flags/es.svg",
-          "season": 2026
-        },
-        "games": {
-          "appearences": 1,
-          "lineups": 0,
-          "minutes": 23,
-          "number": 37,
-          "position": "Attacker",
-          "rating": "0.79",
-          "captain": false
-        },
-        "substitutes": {
-          "in": 1,
-          "out": 0,
-          "bench": 11
-        },
-        "shots": {
-          "total": 0,
-          "on": 0
-        },
-        "goals": {
-          "total": 0,
-          "conceded": 0,
-          "assists": 0,
-          "saves": 0
-        },
-        "passes": {
-          "total": 5,
-          "key": 0,
-          "accuracy": 100
-        },
-        "tackles": {
-          "total": 0,
-          "blocks": 0,
-          "interceptions": 0
-        },
-        "duels": {
-          "total": 3,
-          "won": 1
-        },
-        "dribbles": {
-          "attempts": 0,
-          "success": 0,
-          "past": null
-        },
-        "fouls": {
-          "drawn": 0,
-          "committed": 0
-        },
-        "cards": {
-          "yellow": 0,
-          "yellowred": 0,
-          "red": 0
-        },
-        "penalty": {
-          "won": null,
-          "commited": null,
           "scored": 0,
           "missed": 0,
           "saved": null
@@ -776141,7 +776152,7 @@
     "sidelined": []
   },
   "390554": {
-    "updated_at": "2026-12-08T15:46:01.448346+00:00",
+    "updated_at": "2026-12-18T05:38:27.480993+00:00",
     "profile": {
       "id": 390554,
       "name": "R. Dantas",
@@ -781525,7 +781536,7 @@
     "sidelined": []
   },
   "366630": {
-    "updated_at": "2026-12-08T15:46:01.448346+00:00",
+    "updated_at": "2026-12-18T05:38:27.480993+00:00",
     "profile": {
       "id": 366630,
       "name": "T. Sellars-Fleming",
@@ -873367,18 +873378,18 @@
           "season": 2026
         },
         "games": {
-          "appearences": 6,
+          "appearences": 7,
           "lineups": 1,
-          "minutes": 170,
+          "minutes": 215,
           "number": 10,
           "position": "Attacker",
-          "rating": "4.77",
+          "rating": "4.94",
           "captain": false
         },
         "substitutes": {
-          "in": 5,
+          "in": 6,
           "out": 1,
-          "bench": 8
+          "bench": 9
         },
         "shots": {
           "total": 4,
@@ -873391,27 +873402,27 @@
           "saves": 0
         },
         "passes": {
-          "total": 43,
+          "total": 54,
           "key": 1,
-          "accuracy": 67
+          "accuracy": 72
         },
         "tackles": {
-          "total": 6,
+          "total": 7,
           "blocks": 1,
-          "interceptions": 0
+          "interceptions": 1
         },
         "duels": {
-          "total": 40,
-          "won": 16
+          "total": 51,
+          "won": 20
         },
         "dribbles": {
-          "attempts": 16,
-          "success": 8,
+          "attempts": 21,
+          "success": 10,
           "past": null
         },
         "fouls": {
-          "drawn": 0,
-          "committed": 5
+          "drawn": 1,
+          "committed": 6
         },
         "cards": {
           "yellow": 1,
@@ -873449,7 +873460,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T02:19:04.450098+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "524966": {
     "profile": {
@@ -873560,7 +873571,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T02:19:04.450098+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "521018": {
     "profile": {
@@ -873672,7 +873683,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T02:19:04.450098+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "50936": {
     "profile": {
@@ -873848,7 +873859,7 @@
         "end": null
       }
     ],
-    "updated_at": "2026-12-08T02:19:04.450098+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "506478": {
     "profile": {
@@ -873959,7 +873970,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T02:19:04.450098+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "49927": {
     "career": [
@@ -874017,7 +874028,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T02:19:04.450098+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "536455": {
     "career": [
@@ -874230,7 +874241,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "445967": {
     "career": [
@@ -874291,7 +874302,7 @@
         "end": "2023-12-24"
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "428477": {
     "profile": {
@@ -874332,7 +874343,7 @@
           "minutes": 105,
           "number": 27,
           "position": "Midfielder",
-          "rating": "5.3",
+          "rating": "6.63",
           "captain": false
         },
         "substitutes": {
@@ -874352,7 +874363,7 @@
         },
         "passes": {
           "total": 29,
-          "key": 0,
+          "key": null,
           "accuracy": 82
         },
         "tackles": {
@@ -874420,7 +874431,7 @@
         "end": "2025-03-18"
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "426666": {
     "profile": {
@@ -874530,21 +874541,21 @@
           "season": 2026
         },
         "games": {
-          "appearences": 8,
-          "lineups": 5,
-          "minutes": 453,
+          "appearences": 9,
+          "lineups": 6,
+          "minutes": 524,
           "number": 80,
           "position": "Attacker",
-          "rating": "5.7",
+          "rating": "6.58",
           "captain": false
         },
         "substitutes": {
           "in": 3,
-          "out": 5,
+          "out": 6,
           "bench": 4
         },
         "shots": {
-          "total": 5,
+          "total": 4,
           "on": 2
         },
         "goals": {
@@ -874554,27 +874565,27 @@
           "saves": 0
         },
         "passes": {
-          "total": 115,
+          "total": 132,
           "key": 5,
           "accuracy": 86
         },
         "tackles": {
-          "total": 4,
-          "blocks": 2,
-          "interceptions": 2
+          "total": 8,
+          "blocks": 1,
+          "interceptions": 4
         },
         "duels": {
-          "total": 57,
-          "won": 22
+          "total": 67,
+          "won": 28
         },
         "dribbles": {
-          "attempts": 19,
+          "attempts": 20,
           "success": 7,
           "past": null
         },
         "fouls": {
-          "drawn": 9,
-          "committed": 7
+          "drawn": 11,
+          "committed": 8
         },
         "cards": {
           "yellow": 0,
@@ -874582,8 +874593,8 @@
           "red": 0
         },
         "penalty": {
-          "won": null,
-          "commited": null,
+          "won": 0,
+          "commited": 0,
           "scored": 0,
           "missed": 0,
           "saved": null
@@ -874645,7 +874656,7 @@
       }
     ],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "404085": {
     "profile": {
@@ -874775,7 +874786,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "401398": {
     "profile": {
@@ -874796,6 +874807,154 @@
       "photo": "https://media.api-sports.io/football/players/401398.png"
     },
     "statistics": [
+      {
+        "team": {
+          "id": 1389,
+          "name": "Falkirk",
+          "logo": "https://media.api-sports.io/football/teams/1389.png"
+        },
+        "league": {
+          "id": 179,
+          "name": "Premiership",
+          "country": "Scotland",
+          "logo": "https://media.api-sports.io/football/leagues/179.png",
+          "flag": "https://media.api-sports.io/flags/gb-sct.svg",
+          "season": 2026
+        },
+        "games": {
+          "appearences": 14,
+          "lineups": 14,
+          "minutes": 1123,
+          "number": 42,
+          "position": "Midfielder",
+          "rating": "7.1",
+          "captain": false
+        },
+        "substitutes": {
+          "in": 0,
+          "out": 11,
+          "bench": 0
+        },
+        "shots": {
+          "total": 16,
+          "on": 7
+        },
+        "goals": {
+          "total": 2,
+          "conceded": 0,
+          "assists": 3,
+          "saves": 0
+        },
+        "passes": {
+          "total": 240,
+          "key": 10,
+          "accuracy": 77
+        },
+        "tackles": {
+          "total": 22,
+          "blocks": 3,
+          "interceptions": 5
+        },
+        "duels": {
+          "total": 107,
+          "won": 55
+        },
+        "dribbles": {
+          "attempts": 45,
+          "success": 28,
+          "past": null
+        },
+        "fouls": {
+          "drawn": 4,
+          "committed": 17
+        },
+        "cards": {
+          "yellow": 5,
+          "yellowred": 0,
+          "red": 0
+        },
+        "penalty": {
+          "won": 0,
+          "commited": 0,
+          "scored": 0,
+          "missed": 0,
+          "saved": null
+        }
+      },
+      {
+        "team": {
+          "id": 69,
+          "name": "Derby",
+          "logo": "https://media.api-sports.io/football/teams/69.png"
+        },
+        "league": {
+          "id": 40,
+          "name": "Championship",
+          "country": "England",
+          "logo": "https://media.api-sports.io/football/leagues/40.png",
+          "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+          "season": 2026
+        },
+        "games": {
+          "appearences": 1,
+          "lineups": 0,
+          "minutes": 12,
+          "number": 37,
+          "position": "Midfielder",
+          "rating": "6.3",
+          "captain": false
+        },
+        "substitutes": {
+          "in": 1,
+          "out": 0,
+          "bench": 4
+        },
+        "shots": {
+          "total": null,
+          "on": null
+        },
+        "goals": {
+          "total": 0,
+          "conceded": 0,
+          "assists": 0,
+          "saves": null
+        },
+        "passes": {
+          "total": 3,
+          "key": null,
+          "accuracy": null
+        },
+        "tackles": {
+          "total": null,
+          "blocks": null,
+          "interceptions": null
+        },
+        "duels": {
+          "total": null,
+          "won": null
+        },
+        "dribbles": {
+          "attempts": null,
+          "success": null,
+          "past": null
+        },
+        "fouls": {
+          "drawn": null,
+          "committed": null
+        },
+        "cards": {
+          "yellow": 0,
+          "yellowred": 0,
+          "red": 0
+        },
+        "penalty": {
+          "won": null,
+          "commited": null,
+          "scored": 0,
+          "missed": 0,
+          "saved": null
+        }
+      },
       {
         "team": {
           "id": 69,
@@ -874869,157 +875028,19 @@
           "missed": 0,
           "saved": null
         }
-      },
-      {
-        "team": {
-          "id": 69,
-          "name": "Derby",
-          "logo": "https://media.api-sports.io/football/teams/69.png"
-        },
-        "league": {
-          "id": 40,
-          "name": "Championship",
-          "country": "England",
-          "logo": "https://media.api-sports.io/football/leagues/40.png",
-          "flag": "https://media.api-sports.io/flags/gb-eng.svg",
-          "season": 2026
-        },
-        "games": {
-          "appearences": 1,
-          "lineups": 0,
-          "minutes": 12,
-          "number": 37,
-          "position": "Midfielder",
-          "rating": "5.79",
-          "captain": false
-        },
-        "substitutes": {
-          "in": 1,
-          "out": 0,
-          "bench": 4
-        },
-        "shots": {
-          "total": 0,
-          "on": 0
-        },
-        "goals": {
-          "total": 0,
-          "conceded": 0,
-          "assists": 0,
-          "saves": 0
-        },
-        "passes": {
-          "total": 3,
-          "key": 0,
-          "accuracy": null
-        },
-        "tackles": {
-          "total": 0,
-          "blocks": 0,
-          "interceptions": 0
-        },
-        "duels": {
-          "total": 0,
-          "won": 0
-        },
-        "dribbles": {
-          "attempts": 0,
-          "success": 0,
-          "past": null
-        },
-        "fouls": {
-          "drawn": 0,
-          "committed": 0
-        },
-        "cards": {
-          "yellow": 0,
-          "yellowred": 0,
-          "red": 0
-        },
-        "penalty": {
-          "won": null,
-          "commited": null,
-          "scored": 0,
-          "missed": 0,
-          "saved": null
-        }
-      },
+      }
+    ],
+    "career": [
       {
         "team": {
           "id": 1389,
           "name": "Falkirk",
           "logo": "https://media.api-sports.io/football/teams/1389.png"
         },
-        "league": {
-          "id": 179,
-          "name": "Premiership",
-          "country": "Scotland",
-          "logo": "https://media.api-sports.io/football/leagues/179.png",
-          "flag": "https://media.api-sports.io/flags/gb-sct.svg",
-          "season": 2026
-        },
-        "games": {
-          "appearences": 13,
-          "lineups": 13,
-          "minutes": 1033,
-          "number": 42,
-          "position": "Midfielder",
-          "rating": "6.88",
-          "captain": false
-        },
-        "substitutes": {
-          "in": 0,
-          "out": 11,
-          "bench": 0
-        },
-        "shots": {
-          "total": 20,
-          "on": 6
-        },
-        "goals": {
-          "total": 2,
-          "conceded": 0,
-          "assists": 3,
-          "saves": 0
-        },
-        "passes": {
-          "total": 212,
-          "key": 10,
-          "accuracy": 76
-        },
-        "tackles": {
-          "total": 21,
-          "blocks": 8,
-          "interceptions": 4
-        },
-        "duels": {
-          "total": 95,
-          "won": 48
-        },
-        "dribbles": {
-          "attempts": 38,
-          "success": 22,
-          "past": null
-        },
-        "fouls": {
-          "drawn": 4,
-          "committed": 15
-        },
-        "cards": {
-          "yellow": 4,
-          "yellowred": 0,
-          "red": 0
-        },
-        "penalty": {
-          "won": null,
-          "commited": null,
-          "scored": 0,
-          "missed": 0,
-          "saved": null
-        }
-      }
-    ],
-    "career": [
+        "seasons": [
+          2026
+        ]
+      },
       {
         "team": {
           "id": 69,
@@ -875027,18 +875048,9 @@
           "logo": "https://media.api-sports.io/football/teams/69.png"
         },
         "seasons": [
-          2026,
           2025,
           2024
         ]
-      },
-      {
-        "team": {
-          "id": 1389,
-          "name": "Falkirk",
-          "logo": "https://media.api-sports.io/football/teams/1389.png"
-        },
-        "seasons": []
       },
       {
         "team": {
@@ -875063,7 +875075,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "381266": {
     "profile": {
@@ -875269,7 +875281,7 @@
     ],
     "trophies": [],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "365518": {
     "profile": {
@@ -875384,7 +875396,7 @@
           "minutes": 948,
           "number": 30,
           "position": "Midfielder",
-          "rating": "6.66",
+          "rating": "6.76",
           "captain": false
         },
         "substitutes": {
@@ -875393,7 +875405,7 @@
           "bench": 3
         },
         "shots": {
-          "total": 9,
+          "total": 8,
           "on": 6
         },
         "goals": {
@@ -875404,21 +875416,21 @@
         },
         "passes": {
           "total": 401,
-          "key": 11,
-          "accuracy": 86
+          "key": 10,
+          "accuracy": 87
         },
         "tackles": {
-          "total": 14,
-          "blocks": 1,
-          "interceptions": 11
+          "total": 15,
+          "blocks": 2,
+          "interceptions": 10
         },
         "duels": {
-          "total": 69,
-          "won": 27
+          "total": 66,
+          "won": 26
         },
         "dribbles": {
-          "attempts": 14,
-          "success": 6,
+          "attempts": 12,
+          "success": 5,
           "past": null
         },
         "fouls": {
@@ -875431,8 +875443,8 @@
           "red": 0
         },
         "penalty": {
-          "won": null,
-          "commited": null,
+          "won": 0,
+          "commited": 0,
           "scored": 0,
           "missed": 0,
           "saved": null
@@ -875564,7 +875576,7 @@
       }
     ],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "364816": {
     "profile": {
@@ -875661,80 +875673,6 @@
       },
       {
         "team": {
-          "id": 2402,
-          "name": "Gyori ETO FC",
-          "logo": "https://media.api-sports.io/football/teams/2402.png"
-        },
-        "league": {
-          "id": 271,
-          "name": "NB I",
-          "country": "Hungary",
-          "logo": "https://media.api-sports.io/football/leagues/271.png",
-          "flag": "https://media.api-sports.io/flags/hu.svg",
-          "season": 2026
-        },
-        "games": {
-          "appearences": 3,
-          "lineups": 1,
-          "minutes": 116,
-          "number": 77,
-          "position": "Midfielder",
-          "rating": "4.79",
-          "captain": false
-        },
-        "substitutes": {
-          "in": 2,
-          "out": 1,
-          "bench": 2
-        },
-        "shots": {
-          "total": 1,
-          "on": 0
-        },
-        "goals": {
-          "total": 0,
-          "conceded": 0,
-          "assists": 0,
-          "saves": 0
-        },
-        "passes": {
-          "total": 68,
-          "key": 2,
-          "accuracy": 82
-        },
-        "tackles": {
-          "total": 0,
-          "blocks": 0,
-          "interceptions": 3
-        },
-        "duels": {
-          "total": 7,
-          "won": 5
-        },
-        "dribbles": {
-          "attempts": 1,
-          "success": 1,
-          "past": null
-        },
-        "fouls": {
-          "drawn": 3,
-          "committed": 0
-        },
-        "cards": {
-          "yellow": 0,
-          "yellowred": 0,
-          "red": 0
-        },
-        "penalty": {
-          "won": null,
-          "commited": null,
-          "scored": 0,
-          "missed": 0,
-          "saved": null
-        }
-      },
-      {
-        "team": {
           "id": 1142,
           "name": "Deportes Tolima",
           "logo": "https://media.api-sports.io/football/teams/1142.png"
@@ -875806,6 +875744,80 @@
           "missed": 0,
           "saved": null
         }
+      },
+      {
+        "team": {
+          "id": 2402,
+          "name": "Gyori ETO FC",
+          "logo": "https://media.api-sports.io/football/teams/2402.png"
+        },
+        "league": {
+          "id": 271,
+          "name": "NB I",
+          "country": "Hungary",
+          "logo": "https://media.api-sports.io/football/leagues/271.png",
+          "flag": "https://media.api-sports.io/flags/hu.svg",
+          "season": 2026
+        },
+        "games": {
+          "appearences": 7,
+          "lineups": 4,
+          "minutes": 116,
+          "number": 77,
+          "position": "Midfielder",
+          "rating": "3.83",
+          "captain": false
+        },
+        "substitutes": {
+          "in": 3,
+          "out": 4,
+          "bench": 6
+        },
+        "shots": {
+          "total": 1,
+          "on": 0
+        },
+        "goals": {
+          "total": 0,
+          "conceded": 0,
+          "assists": 0,
+          "saves": 0
+        },
+        "passes": {
+          "total": 68,
+          "key": 2,
+          "accuracy": 82
+        },
+        "tackles": {
+          "total": 0,
+          "blocks": 0,
+          "interceptions": 3
+        },
+        "duels": {
+          "total": 7,
+          "won": 5
+        },
+        "dribbles": {
+          "attempts": 1,
+          "success": 1,
+          "past": null
+        },
+        "fouls": {
+          "drawn": 3,
+          "committed": 0
+        },
+        "cards": {
+          "yellow": 0,
+          "yellowred": 0,
+          "red": 0
+        },
+        "penalty": {
+          "won": null,
+          "commited": null,
+          "scored": 0,
+          "missed": 0,
+          "saved": null
+        }
       }
     ],
     "career": [
@@ -875866,7 +875878,7 @@
         "end": "2025-05-12"
       }
     ],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "361397": {
     "career": [
@@ -875968,7 +875980,7 @@
       }
     ],
     "sidelined": [],
-    "updated_at": "2026-12-08T15:46:01.448346+00:00"
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   },
   "344113": {
     "career": [
@@ -902249,5 +902261,11 @@
     "trophies": [],
     "sidelined": [],
     "updated_at": "2026-12-17T20:43:05.320323+00:00"
+  },
+  "651985": {
+    "career": [],
+    "trophies": [],
+    "sidelined": [],
+    "updated_at": "2026-12-18T05:38:27.480993+00:00"
   }
 }
