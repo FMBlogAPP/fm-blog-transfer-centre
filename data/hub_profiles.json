@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-23T19:12:19.746840+00:00",
+    "updated_at": "2026-12-24T00:35:31.537559+00:00",
     "players": 8553,
     "squad_teams": 539,
     "clubs": 540,
@@ -3219,6 +3219,80 @@
             "logo": "https://media.api-sports.io/football/teams/34.png"
           },
           "league": {
+            "id": 48,
+            "name": "League Cup",
+            "country": "England",
+            "logo": "https://media.api-sports.io/football/leagues/48.png",
+            "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+            "season": 2026
+          },
+          "games": {
+            "appearences": 0,
+            "lineups": 0,
+            "minutes": null,
+            "number": 51,
+            "position": "Defender",
+            "rating": null,
+            "captain": false
+          },
+          "substitutes": {
+            "in": 0,
+            "out": 0,
+            "bench": 1
+          },
+          "shots": {
+            "total": null,
+            "on": null
+          },
+          "goals": {
+            "total": 0,
+            "conceded": 0,
+            "assists": 0,
+            "saves": null
+          },
+          "passes": {
+            "total": null,
+            "key": null,
+            "accuracy": null
+          },
+          "tackles": {
+            "total": null,
+            "blocks": null,
+            "interceptions": null
+          },
+          "duels": {
+            "total": null,
+            "won": null
+          },
+          "dribbles": {
+            "attempts": null,
+            "success": null,
+            "past": null
+          },
+          "fouls": {
+            "drawn": null,
+            "committed": null
+          },
+          "cards": {
+            "yellow": 0,
+            "yellowred": 0,
+            "red": 0
+          },
+          "penalty": {
+            "won": null,
+            "commited": null,
+            "scored": 0,
+            "missed": 0,
+            "saved": null
+          }
+        },
+        {
+          "team": {
+            "id": 34,
+            "name": "Newcastle",
+            "logo": "https://media.api-sports.io/football/teams/34.png"
+          },
+          "league": {
             "id": 39,
             "name": "Premier League",
             "country": "England",
@@ -3301,12 +3375,12 @@
             "season": 2026
           },
           "games": {
-            "appearences": 1,
-            "lineups": 0,
-            "minutes": 18,
+            "appearences": 2,
+            "lineups": 1,
+            "minutes": 108,
             "number": 2,
             "position": "Defender",
-            "rating": "3.6",
+            "rating": "7.12",
             "captain": false
           },
           "substitutes": {
@@ -3325,27 +3399,27 @@
             "saves": 0
           },
           "passes": {
-            "total": 7,
-            "key": 1,
-            "accuracy": 85
+            "total": 72,
+            "key": 3,
+            "accuracy": 84
           },
           "tackles": {
-            "total": 2,
+            "total": 4,
             "blocks": 0,
             "interceptions": 0
           },
           "duels": {
-            "total": 6,
-            "won": 5
+            "total": 13,
+            "won": 8
           },
           "dribbles": {
-            "attempts": 0,
-            "success": 0,
+            "attempts": 1,
+            "success": 1,
             "past": null
           },
           "fouls": {
             "drawn": 0,
-            "committed": 0
+            "committed": 2
           },
           "cards": {
             "yellow": 0,
@@ -3355,80 +3429,6 @@
           "penalty": {
             "won": 0,
             "commited": 0,
-            "scored": 0,
-            "missed": 0,
-            "saved": null
-          }
-        },
-        {
-          "team": {
-            "id": 34,
-            "name": "Newcastle",
-            "logo": "https://media.api-sports.io/football/teams/34.png"
-          },
-          "league": {
-            "id": 48,
-            "name": "League Cup",
-            "country": "England",
-            "logo": "https://media.api-sports.io/football/leagues/48.png",
-            "flag": "https://media.api-sports.io/flags/gb-eng.svg",
-            "season": 2026
-          },
-          "games": {
-            "appearences": 0,
-            "lineups": 0,
-            "minutes": null,
-            "number": 51,
-            "position": "Defender",
-            "rating": null,
-            "captain": false
-          },
-          "substitutes": {
-            "in": 0,
-            "out": 0,
-            "bench": 1
-          },
-          "shots": {
-            "total": null,
-            "on": null
-          },
-          "goals": {
-            "total": 0,
-            "conceded": 0,
-            "assists": 0,
-            "saves": null
-          },
-          "passes": {
-            "total": null,
-            "key": null,
-            "accuracy": null
-          },
-          "tackles": {
-            "total": null,
-            "blocks": null,
-            "interceptions": null
-          },
-          "duels": {
-            "total": null,
-            "won": null
-          },
-          "dribbles": {
-            "attempts": null,
-            "success": null,
-            "past": null
-          },
-          "fouls": {
-            "drawn": null,
-            "committed": null
-          },
-          "cards": {
-            "yellow": 0,
-            "yellowred": 0,
-            "red": 0
-          },
-          "penalty": {
-            "won": null,
-            "commited": null,
             "scored": 0,
             "missed": 0,
             "saved": null
@@ -3519,7 +3519,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "453792": {
@@ -51600,7 +51600,7 @@
       ],
       "trophies": [],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "153411": {
@@ -80491,12 +80491,12 @@
             "season": 2026
           },
           "games": {
-            "appearences": 9,
-            "lineups": 9,
-            "minutes": 359,
+            "appearences": 10,
+            "lineups": 10,
+            "minutes": 440,
             "number": 2,
             "position": "Defender",
-            "rating": "6.73",
+            "rating": "6.7",
             "captain": false
           },
           "substitutes": {
@@ -80515,27 +80515,27 @@
             "saves": 0
           },
           "passes": {
-            "total": 97,
+            "total": 121,
             "key": 5,
-            "accuracy": 76
+            "accuracy": 73
           },
           "tackles": {
-            "total": 10,
-            "blocks": 1,
-            "interceptions": 3
+            "total": 15,
+            "blocks": 2,
+            "interceptions": 4
           },
           "duels": {
-            "total": 31,
-            "won": 12
+            "total": 40,
+            "won": 18
           },
           "dribbles": {
-            "attempts": 6,
-            "success": 1,
+            "attempts": 8,
+            "success": 2,
             "past": null
           },
           "fouls": {
             "drawn": 1,
-            "committed": 7
+            "committed": 8
           },
           "cards": {
             "yellow": 3,
@@ -80615,7 +80615,7 @@
           "end": "2024-12-09"
         }
       ],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "182770": {
@@ -169210,7 +169210,7 @@
       ],
       "trophies": [],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "334879": {
@@ -196520,12 +196520,12 @@
             "season": 2026
           },
           "games": {
-            "appearences": 7,
-            "lineups": 5,
-            "minutes": 434,
+            "appearences": 8,
+            "lineups": 6,
+            "minutes": 524,
             "number": 21,
             "position": "Defender",
-            "rating": "5.9",
+            "rating": "6.73",
             "captain": false
           },
           "substitutes": {
@@ -196534,7 +196534,7 @@
             "bench": 4
           },
           "shots": {
-            "total": 4,
+            "total": 5,
             "on": 0
           },
           "goals": {
@@ -196544,30 +196544,30 @@
             "saves": 0
           },
           "passes": {
-            "total": 328,
+            "total": 376,
             "key": 3,
-            "accuracy": 87
+            "accuracy": 86
           },
           "tackles": {
-            "total": 8,
-            "blocks": 2,
-            "interceptions": 4
+            "total": 14,
+            "blocks": 3,
+            "interceptions": 6
           },
           "duels": {
-            "total": 33,
-            "won": 22
+            "total": 48,
+            "won": 30
           },
           "dribbles": {
-            "attempts": 3,
-            "success": 1,
+            "attempts": 4,
+            "success": 2,
             "past": null
           },
           "fouls": {
             "drawn": 4,
-            "committed": 2
+            "committed": 6
           },
           "cards": {
-            "yellow": 0,
+            "yellow": 1,
             "yellowred": 0,
             "red": 0
           },
@@ -196688,7 +196688,7 @@
           "end": null
         }
       ],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "395762": {
@@ -221083,7 +221083,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "327592": {
@@ -222650,7 +222650,7 @@
           "substitutes": {
             "in": 2,
             "out": 4,
-            "bench": 4
+            "bench": 5
           },
           "shots": {
             "total": 1,
@@ -222798,7 +222798,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "609507": {
@@ -233123,6 +233123,80 @@
         },
         {
           "team": {
+            "id": 7414,
+            "name": "Muğlaspor",
+            "logo": "https://media.api-sports.io/football/teams/7414.png"
+          },
+          "league": {
+            "id": 204,
+            "name": "1. Lig",
+            "country": "Turkey",
+            "logo": "https://media.api-sports.io/football/leagues/204.png",
+            "flag": "https://media.api-sports.io/flags/tr.svg",
+            "season": 2026
+          },
+          "games": {
+            "appearences": 13,
+            "lineups": 3,
+            "minutes": 391,
+            "number": 13,
+            "position": "Attacker",
+            "rating": "6.6",
+            "captain": false
+          },
+          "substitutes": {
+            "in": 10,
+            "out": 3,
+            "bench": 11
+          },
+          "shots": {
+            "total": 6,
+            "on": 2
+          },
+          "goals": {
+            "total": 1,
+            "conceded": 0,
+            "assists": 1,
+            "saves": 0
+          },
+          "passes": {
+            "total": 100,
+            "key": 4,
+            "accuracy": 73
+          },
+          "tackles": {
+            "total": 5,
+            "blocks": 2,
+            "interceptions": 5
+          },
+          "duels": {
+            "total": 40,
+            "won": 20
+          },
+          "dribbles": {
+            "attempts": 7,
+            "success": 1,
+            "past": null
+          },
+          "fouls": {
+            "drawn": 6,
+            "committed": 2
+          },
+          "cards": {
+            "yellow": 1,
+            "yellowred": 0,
+            "red": 0
+          },
+          "penalty": {
+            "won": 0,
+            "commited": 0,
+            "scored": 0,
+            "missed": 0,
+            "saved": null
+          }
+        },
+        {
+          "team": {
             "id": 4716,
             "name": "Casa Pia",
             "logo": "https://media.api-sports.io/football/teams/4716.png"
@@ -233194,80 +233268,6 @@
             "missed": 0,
             "saved": null
           }
-        },
-        {
-          "team": {
-            "id": 7414,
-            "name": "Muğlaspor",
-            "logo": "https://media.api-sports.io/football/teams/7414.png"
-          },
-          "league": {
-            "id": 204,
-            "name": "1. Lig",
-            "country": "Turkey",
-            "logo": "https://media.api-sports.io/football/leagues/204.png",
-            "flag": "https://media.api-sports.io/flags/tr.svg",
-            "season": 2026
-          },
-          "games": {
-            "appearences": 12,
-            "lineups": 2,
-            "minutes": 317,
-            "number": 13,
-            "position": "Attacker",
-            "rating": "6.63",
-            "captain": false
-          },
-          "substitutes": {
-            "in": 10,
-            "out": 2,
-            "bench": 11
-          },
-          "shots": {
-            "total": 6,
-            "on": 2
-          },
-          "goals": {
-            "total": 1,
-            "conceded": 0,
-            "assists": 0,
-            "saves": 0
-          },
-          "passes": {
-            "total": 79,
-            "key": 3,
-            "accuracy": 70
-          },
-          "tackles": {
-            "total": 5,
-            "blocks": 2,
-            "interceptions": 5
-          },
-          "duels": {
-            "total": 36,
-            "won": 18
-          },
-          "dribbles": {
-            "attempts": 6,
-            "success": 1,
-            "past": null
-          },
-          "fouls": {
-            "drawn": 6,
-            "committed": 2
-          },
-          "cards": {
-            "yellow": 1,
-            "yellowred": 0,
-            "red": 0
-          },
-          "penalty": {
-            "won": 0,
-            "commited": 0,
-            "scored": 0,
-            "missed": 0,
-            "saved": null
-          }
         }
       ],
       "career": [
@@ -233283,6 +233283,14 @@
         },
         {
           "team": {
+            "id": 7414,
+            "name": "Muğlaspor",
+            "logo": "https://media.api-sports.io/football/teams/7414.png"
+          },
+          "seasons": []
+        },
+        {
+          "team": {
             "id": 4716,
             "name": "Casa Pia",
             "logo": "https://media.api-sports.io/football/teams/4716.png"
@@ -233291,14 +233299,6 @@
             2025,
             2024
           ]
-        },
-        {
-          "team": {
-            "id": 7414,
-            "name": "Muğlaspor",
-            "logo": "https://media.api-sports.io/football/teams/7414.png"
-          },
-          "seasons": []
         },
         {
           "team": {
@@ -233353,7 +233353,7 @@
           "end": "2025-05-08"
         }
       ],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "41154": {
@@ -268134,21 +268134,21 @@
             "season": 2026
           },
           "games": {
-            "appearences": 10,
-            "lineups": 8,
-            "minutes": 598,
+            "appearences": 11,
+            "lineups": 9,
+            "minutes": 669,
             "number": 11,
             "position": "Attacker",
-            "rating": "6.64",
+            "rating": "6.67",
             "captain": false
           },
           "substitutes": {
             "in": 2,
-            "out": 8,
+            "out": 9,
             "bench": 2
           },
           "shots": {
-            "total": 13,
+            "total": 12,
             "on": 4
           },
           "goals": {
@@ -268158,26 +268158,26 @@
             "saves": 0
           },
           "passes": {
-            "total": 217,
-            "key": 7,
+            "total": 228,
+            "key": 9,
             "accuracy": 82
           },
           "tackles": {
             "total": 13,
-            "blocks": 2,
+            "blocks": 0,
             "interceptions": 3
           },
           "duels": {
-            "total": 79,
-            "won": 30
+            "total": 81,
+            "won": 32
           },
           "dribbles": {
-            "attempts": 19,
-            "success": 8,
+            "attempts": 20,
+            "success": 9,
             "past": null
           },
           "fouls": {
-            "drawn": 4,
+            "drawn": 5,
             "committed": 7
           },
           "cards": {
@@ -268238,7 +268238,7 @@
       ],
       "trophies": [],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "314078": {
@@ -270628,7 +270628,7 @@
           "substitutes": {
             "in": 9,
             "out": 0,
-            "bench": 12
+            "bench": 13
           },
           "shots": {
             "total": null,
@@ -270795,7 +270795,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "381841": {
@@ -284998,7 +284998,7 @@
           "substitutes": {
             "in": 3,
             "out": 0,
-            "bench": 10
+            "bench": 11
           },
           "shots": {
             "total": 0,
@@ -285151,7 +285151,7 @@
           "end": "2024-09-21"
         }
       ],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "8646": {
@@ -293019,17 +293019,17 @@
             "season": 2026
           },
           "games": {
-            "appearences": 7,
-            "lineups": 0,
-            "minutes": 168,
+            "appearences": 8,
+            "lineups": 1,
+            "minutes": 231,
             "number": 20,
             "position": "Attacker",
-            "rating": "6.47",
+            "rating": "6.46",
             "captain": false
           },
           "substitutes": {
             "in": 7,
-            "out": 0,
+            "out": 1,
             "bench": 8
           },
           "shots": {
@@ -293043,26 +293043,26 @@
             "saves": 0
           },
           "passes": {
-            "total": 52,
+            "total": 64,
             "key": 3,
-            "accuracy": 82
+            "accuracy": 79
           },
           "tackles": {
             "total": 0,
             "blocks": 0,
-            "interceptions": 0
+            "interceptions": 1
           },
           "duels": {
-            "total": 16,
-            "won": 4
+            "total": 26,
+            "won": 8
           },
           "dribbles": {
-            "attempts": 5,
-            "success": 1,
+            "attempts": 7,
+            "success": 2,
             "past": null
           },
           "fouls": {
-            "drawn": 3,
+            "drawn": 6,
             "committed": 1
           },
           "cards": {
@@ -293219,7 +293219,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "508805": {
@@ -297569,10 +297569,10 @@
           "games": {
             "appearences": 9,
             "lineups": 9,
-            "minutes": 630,
+            "minutes": 700,
             "number": 42,
             "position": "Defender",
-            "rating": "6.73",
+            "rating": "6.69",
             "captain": false
           },
           "substitutes": {
@@ -297591,18 +297591,18 @@
             "saves": 0
           },
           "passes": {
-            "total": 179,
-            "key": 0,
-            "accuracy": 77
+            "total": 216,
+            "key": 2,
+            "accuracy": 78
           },
           "tackles": {
-            "total": 12,
-            "blocks": 4,
-            "interceptions": 15
+            "total": 13,
+            "blocks": 5,
+            "interceptions": 16
           },
           "duels": {
-            "total": 44,
-            "won": 28
+            "total": 50,
+            "won": 31
           },
           "dribbles": {
             "attempts": 3,
@@ -297611,7 +297611,7 @@
           },
           "fouls": {
             "drawn": 6,
-            "committed": 8
+            "committed": 9
           },
           "cards": {
             "yellow": 2,
@@ -297699,7 +297699,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "310135": {
@@ -298974,7 +298974,7 @@
             "minutes": 1,
             "number": 24,
             "position": "Defender",
-            "rating": "0",
+            "rating": null,
             "captain": false
           },
           "substitutes": {
@@ -298983,37 +298983,37 @@
             "bench": 5
           },
           "shots": {
-            "total": 0,
-            "on": 0
+            "total": null,
+            "on": null
           },
           "goals": {
             "total": 0,
             "conceded": 0,
             "assists": 0,
-            "saves": 0
+            "saves": null
           },
           "passes": {
             "total": 1,
-            "key": 0,
+            "key": null,
             "accuracy": 100
           },
           "tackles": {
-            "total": 0,
-            "blocks": 0,
-            "interceptions": 0
+            "total": null,
+            "blocks": null,
+            "interceptions": null
           },
           "duels": {
-            "total": 0,
-            "won": 0
+            "total": null,
+            "won": null
           },
           "dribbles": {
-            "attempts": 0,
-            "success": 0,
+            "attempts": null,
+            "success": null,
             "past": null
           },
           "fouls": {
-            "drawn": 0,
-            "committed": 0
+            "drawn": null,
+            "committed": null
           },
           "cards": {
             "yellow": 0,
@@ -299043,18 +299043,18 @@
             "season": 2026
           },
           "games": {
-            "appearences": 10,
+            "appearences": 11,
             "lineups": 6,
-            "minutes": 416,
+            "minutes": 427,
             "number": 44,
             "position": "Defender",
-            "rating": "5.62",
+            "rating": "6.28",
             "captain": false
           },
           "substitutes": {
-            "in": 4,
+            "in": 5,
             "out": 2,
-            "bench": 6
+            "bench": 7
           },
           "shots": {
             "total": 0,
@@ -299067,7 +299067,7 @@
             "saves": 0
           },
           "passes": {
-            "total": 131,
+            "total": 133,
             "key": 1,
             "accuracy": 64
           },
@@ -299077,8 +299077,8 @@
             "interceptions": 8
           },
           "duels": {
-            "total": 40,
-            "won": 19
+            "total": 41,
+            "won": 20
           },
           "dribbles": {
             "attempts": 2,
@@ -299166,7 +299166,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "414382": {
@@ -330866,80 +330866,6 @@
         },
         {
           "team": {
-            "id": 559,
-            "name": "FCSB",
-            "logo": "https://media.api-sports.io/football/teams/559.png"
-          },
-          "league": {
-            "id": 283,
-            "name": "Liga I",
-            "country": "Romania",
-            "logo": "https://media.api-sports.io/football/leagues/283.png",
-            "flag": "https://media.api-sports.io/flags/ro.svg",
-            "season": 2026
-          },
-          "games": {
-            "appearences": 8,
-            "lineups": 6,
-            "minutes": 481,
-            "number": 10,
-            "position": "Attacker",
-            "rating": "6.8",
-            "captain": false
-          },
-          "substitutes": {
-            "in": 2,
-            "out": 3,
-            "bench": 2
-          },
-          "shots": {
-            "total": 23,
-            "on": 11
-          },
-          "goals": {
-            "total": 1,
-            "conceded": 0,
-            "assists": 0,
-            "saves": 0
-          },
-          "passes": {
-            "total": 176,
-            "key": 6,
-            "accuracy": 75
-          },
-          "tackles": {
-            "total": 11,
-            "blocks": 0,
-            "interceptions": 2
-          },
-          "duels": {
-            "total": 94,
-            "won": 46
-          },
-          "dribbles": {
-            "attempts": 31,
-            "success": 15,
-            "past": null
-          },
-          "fouls": {
-            "drawn": 12,
-            "committed": 10
-          },
-          "cards": {
-            "yellow": 3,
-            "yellowred": 0,
-            "red": 0
-          },
-          "penalty": {
-            "won": 0,
-            "commited": 0,
-            "scored": 0,
-            "missed": 1,
-            "saved": null
-          }
-        },
-        {
-          "team": {
             "id": 774,
             "name": "Romania",
             "logo": "https://media.api-sports.io/football/teams/774.png"
@@ -331011,9 +330937,93 @@
             "missed": 0,
             "saved": null
           }
+        },
+        {
+          "team": {
+            "id": 559,
+            "name": "FCSB",
+            "logo": "https://media.api-sports.io/football/teams/559.png"
+          },
+          "league": {
+            "id": 283,
+            "name": "Liga I",
+            "country": "Romania",
+            "logo": "https://media.api-sports.io/football/leagues/283.png",
+            "flag": "https://media.api-sports.io/flags/ro.svg",
+            "season": 2026
+          },
+          "games": {
+            "appearences": 9,
+            "lineups": 7,
+            "minutes": 571,
+            "number": 10,
+            "position": "Attacker",
+            "rating": "6.77",
+            "captain": false
+          },
+          "substitutes": {
+            "in": 2,
+            "out": 3,
+            "bench": 2
+          },
+          "shots": {
+            "total": 26,
+            "on": 11
+          },
+          "goals": {
+            "total": 1,
+            "conceded": 0,
+            "assists": 0,
+            "saves": 0
+          },
+          "passes": {
+            "total": 205,
+            "key": 6,
+            "accuracy": 75
+          },
+          "tackles": {
+            "total": 11,
+            "blocks": 0,
+            "interceptions": 2
+          },
+          "duels": {
+            "total": 117,
+            "won": 55
+          },
+          "dribbles": {
+            "attempts": 40,
+            "success": 19,
+            "past": null
+          },
+          "fouls": {
+            "drawn": 17,
+            "committed": 11
+          },
+          "cards": {
+            "yellow": 3,
+            "yellowred": 0,
+            "red": 0
+          },
+          "penalty": {
+            "won": 0,
+            "commited": 0,
+            "scored": 0,
+            "missed": 1,
+            "saved": null
+          }
         }
       ],
       "career": [
+        {
+          "team": {
+            "id": 559,
+            "name": "FCSB",
+            "logo": "https://media.api-sports.io/football/teams/559.png"
+          },
+          "seasons": [
+            2026
+          ]
+        },
         {
           "team": {
             "id": 774,
@@ -331028,16 +331038,6 @@
             2022,
             2020,
             2018
-          ]
-        },
-        {
-          "team": {
-            "id": 559,
-            "name": "FCSB",
-            "logo": "https://media.api-sports.io/football/teams/559.png"
-          },
-          "seasons": [
-            2026
           ]
         },
         {
@@ -331225,7 +331225,7 @@
           "end": "2025-03-07"
         }
       ],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "610759": {
@@ -335459,21 +335459,21 @@
             "season": 2026
           },
           "games": {
-            "appearences": 9,
-            "lineups": 7,
-            "minutes": 625,
+            "appearences": 10,
+            "lineups": 8,
+            "minutes": 705,
             "number": 10,
             "position": "Attacker",
-            "rating": "7.71",
+            "rating": "7.57",
             "captain": false
           },
           "substitutes": {
             "in": 2,
-            "out": 3,
+            "out": 4,
             "bench": 2
           },
           "shots": {
-            "total": 21,
+            "total": 22,
             "on": 14
           },
           "goals": {
@@ -335483,8 +335483,8 @@
             "saves": 0
           },
           "passes": {
-            "total": 142,
-            "key": 10,
+            "total": 157,
+            "key": 11,
             "accuracy": 73
           },
           "tackles": {
@@ -335493,17 +335493,17 @@
             "interceptions": 2
           },
           "duels": {
-            "total": 91,
-            "won": 39
+            "total": 98,
+            "won": 40
           },
           "dribbles": {
-            "attempts": 25,
+            "attempts": 27,
             "success": 6,
             "past": null
           },
           "fouls": {
-            "drawn": 20,
-            "committed": 11
+            "drawn": 21,
+            "committed": 14
           },
           "cards": {
             "yellow": 2,
@@ -335792,7 +335792,7 @@
           "end": "2020-02-06"
         }
       ],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "37188": {
@@ -336212,22 +336212,22 @@
             "season": 2026
           },
           "games": {
-            "appearences": 13,
-            "lineups": 9,
-            "minutes": 722,
+            "appearences": 14,
+            "lineups": 10,
+            "minutes": 808,
             "number": 17,
             "position": "Attacker",
-            "rating": "6.65",
+            "rating": "6.69",
             "captain": false
           },
           "substitutes": {
             "in": 4,
-            "out": 8,
+            "out": 9,
             "bench": 4
           },
           "shots": {
-            "total": 11,
-            "on": 7
+            "total": 13,
+            "on": 8
           },
           "goals": {
             "total": 1,
@@ -336236,26 +336236,26 @@
             "saves": 0
           },
           "passes": {
-            "total": 174,
-            "key": 8,
-            "accuracy": 74
+            "total": 192,
+            "key": 10,
+            "accuracy": 76
           },
           "tackles": {
-            "total": 10,
-            "blocks": 1,
+            "total": 14,
+            "blocks": 2,
             "interceptions": 5
           },
           "duels": {
-            "total": 118,
-            "won": 49
+            "total": 128,
+            "won": 55
           },
           "dribbles": {
-            "attempts": 21,
-            "success": 9,
+            "attempts": 22,
+            "success": 10,
             "past": null
           },
           "fouls": {
-            "drawn": 22,
+            "drawn": 23,
             "committed": 10
           },
           "cards": {
@@ -336314,7 +336314,7 @@
       ],
       "trophies": [],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "286551": {
@@ -341694,80 +341694,6 @@
       "statistics": [
         {
           "team": {
-            "id": 224,
-            "name": "Vitória SC",
-            "logo": "https://media.api-sports.io/football/teams/224.png"
-          },
-          "league": {
-            "id": 94,
-            "name": "Primeira Liga",
-            "country": "Portugal",
-            "logo": "https://media.api-sports.io/football/leagues/94.png",
-            "flag": "https://media.api-sports.io/flags/pt.svg",
-            "season": 2026
-          },
-          "games": {
-            "appearences": 8,
-            "lineups": 7,
-            "minutes": 642,
-            "number": 21,
-            "position": "Defender",
-            "rating": "6.72",
-            "captain": false
-          },
-          "substitutes": {
-            "in": 1,
-            "out": 1,
-            "bench": 1
-          },
-          "shots": {
-            "total": 5,
-            "on": 3
-          },
-          "goals": {
-            "total": 1,
-            "conceded": 0,
-            "assists": 0,
-            "saves": 0
-          },
-          "passes": {
-            "total": 395,
-            "key": 0,
-            "accuracy": 86
-          },
-          "tackles": {
-            "total": 9,
-            "blocks": 1,
-            "interceptions": 9
-          },
-          "duels": {
-            "total": 51,
-            "won": 22
-          },
-          "dribbles": {
-            "attempts": 2,
-            "success": 1,
-            "past": null
-          },
-          "fouls": {
-            "drawn": 6,
-            "committed": 9
-          },
-          "cards": {
-            "yellow": 7,
-            "yellowred": 0,
-            "red": 0
-          },
-          "penalty": {
-            "won": 0,
-            "commited": 0,
-            "scored": 0,
-            "missed": 0,
-            "saved": null
-          }
-        },
-        {
-          "team": {
             "id": 3603,
             "name": "Samsunspor",
             "logo": "https://media.api-sports.io/football/teams/3603.png"
@@ -341839,19 +341765,6 @@
             "missed": 0,
             "saved": null
           }
-        }
-      ],
-      "career": [
-        {
-          "team": {
-            "id": 3603,
-            "name": "Samsunspor",
-            "logo": "https://media.api-sports.io/football/teams/3603.png"
-          },
-          "seasons": [
-            2026,
-            2025
-          ]
         },
         {
           "team": {
@@ -341859,11 +341772,97 @@
             "name": "Vitória SC",
             "logo": "https://media.api-sports.io/football/teams/224.png"
           },
+          "league": {
+            "id": 94,
+            "name": "Primeira Liga",
+            "country": "Portugal",
+            "logo": "https://media.api-sports.io/football/leagues/94.png",
+            "flag": "https://media.api-sports.io/flags/pt.svg",
+            "season": 2026
+          },
+          "games": {
+            "appearences": 9,
+            "lineups": 8,
+            "minutes": 732,
+            "number": 21,
+            "position": "Defender",
+            "rating": "6.7",
+            "captain": false
+          },
+          "substitutes": {
+            "in": 1,
+            "out": 1,
+            "bench": 1
+          },
+          "shots": {
+            "total": 5,
+            "on": 3
+          },
+          "goals": {
+            "total": 1,
+            "conceded": 0,
+            "assists": 0,
+            "saves": 0
+          },
+          "passes": {
+            "total": 433,
+            "key": 0,
+            "accuracy": 84
+          },
+          "tackles": {
+            "total": 9,
+            "blocks": 2,
+            "interceptions": 10
+          },
+          "duels": {
+            "total": 61,
+            "won": 27
+          },
+          "dribbles": {
+            "attempts": 2,
+            "success": 1,
+            "past": null
+          },
+          "fouls": {
+            "drawn": 7,
+            "committed": 11
+          },
+          "cards": {
+            "yellow": 8,
+            "yellowred": 0,
+            "red": 0
+          },
+          "penalty": {
+            "won": 0,
+            "commited": 0,
+            "scored": 0,
+            "missed": 0,
+            "saved": null
+          }
+        }
+      ],
+      "career": [
+        {
+          "team": {
+            "id": 224,
+            "name": "Vitória SC",
+            "logo": "https://media.api-sports.io/football/teams/224.png"
+          },
           "seasons": [
+            2026,
+            2025,
             2024,
             2023,
             2021
           ]
+        },
+        {
+          "team": {
+            "id": 3603,
+            "name": "Samsunspor",
+            "logo": "https://media.api-sports.io/football/teams/3603.png"
+          },
+          "seasons": []
         },
         {
           "team": {
@@ -342016,7 +342015,7 @@
           "end": "2021-12-02"
         }
       ],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "631673": {
@@ -352448,7 +352447,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "271395": {
@@ -437981,7 +437980,7 @@
           "end": "2023-03-18"
         }
       ],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "524412": {
@@ -446715,7 +446714,7 @@
       ],
       "trophies": [],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "303095": {
@@ -530068,7 +530067,7 @@
           "substitutes": {
             "in": 4,
             "out": 0,
-            "bench": 9
+            "bench": 10
           },
           "shots": {
             "total": 1,
@@ -530234,7 +530233,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "407958": {
@@ -552090,18 +552089,18 @@
             "season": 2026
           },
           "games": {
-            "appearences": 3,
+            "appearences": 4,
             "lineups": 2,
-            "minutes": 194,
+            "minutes": 199,
             "number": 3,
             "position": "Defender",
-            "rating": "6.3",
+            "rating": "6.1",
             "captain": false
           },
           "substitutes": {
-            "in": 1,
+            "in": 2,
             "out": 0,
-            "bench": 3
+            "bench": 4
           },
           "shots": {
             "total": 1,
@@ -552234,7 +552233,7 @@
           "end": "2025-05-02"
         }
       ],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "13575": {
@@ -561514,7 +561513,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "2830": {
@@ -760297,17 +760296,17 @@
             "season": 2026
           },
           "games": {
-            "appearences": 5,
-            "lineups": 5,
-            "minutes": 436,
+            "appearences": 6,
+            "lineups": 6,
+            "minutes": 481,
             "number": 5,
             "position": "Defender",
-            "rating": "6.5",
+            "rating": "6.53",
             "captain": false
           },
           "substitutes": {
             "in": 0,
-            "out": 2,
+            "out": 3,
             "bench": 7
           },
           "shots": {
@@ -760321,18 +760320,18 @@
             "saves": 0
           },
           "passes": {
-            "total": 202,
+            "total": 218,
             "key": 2,
             "accuracy": 83
           },
           "tackles": {
-            "total": 12,
-            "blocks": 1,
-            "interceptions": 9
+            "total": 14,
+            "blocks": 2,
+            "interceptions": 10
           },
           "duels": {
-            "total": 41,
-            "won": 24
+            "total": 45,
+            "won": 26
           },
           "dribbles": {
             "attempts": 0,
@@ -760341,10 +760340,10 @@
           },
           "fouls": {
             "drawn": 5,
-            "committed": 6
+            "committed": 8
           },
           "cards": {
-            "yellow": 0,
+            "yellow": 1,
             "yellowred": 0,
             "red": 0
           },
@@ -760433,7 +760432,7 @@
           "end": "2023-12-24"
         }
       ],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "35925": {
@@ -764255,7 +764254,7 @@
       ],
       "trophies": [],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00"
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00"
     },
     "339633": {
       "id": 339633,
@@ -767258,7 +767257,7 @@
           "substitutes": {
             "in": 5,
             "out": 0,
-            "bench": 5
+            "bench": 6
           },
           "shots": {
             "total": null,
@@ -767352,7 +767351,7 @@
       ],
       "trophies": [],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "326177": {
@@ -864453,7 +864452,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00"
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00"
     },
     "675572": {
       "id": 675572,
@@ -958351,7 +958350,7 @@
       ],
       "trophies": [],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "585305": {
@@ -960315,21 +960314,21 @@
             "season": 2026
           },
           "games": {
-            "appearences": 7,
-            "lineups": 2,
-            "minutes": 192,
+            "appearences": 8,
+            "lineups": 3,
+            "minutes": 250,
             "number": 28,
             "position": "Attacker",
-            "rating": "6.64",
+            "rating": "6.62",
             "captain": false
           },
           "substitutes": {
             "in": 5,
-            "out": 2,
+            "out": 3,
             "bench": 8
           },
           "shots": {
-            "total": 6,
+            "total": 7,
             "on": 2
           },
           "goals": {
@@ -960339,26 +960338,26 @@
             "saves": 0
           },
           "passes": {
-            "total": 56,
+            "total": 64,
             "key": 0,
             "accuracy": 75
           },
           "tackles": {
-            "total": 0,
+            "total": 1,
             "blocks": 0,
             "interceptions": 1
           },
           "duels": {
-            "total": 22,
-            "won": 11
+            "total": 31,
+            "won": 14
           },
           "dribbles": {
-            "attempts": 8,
+            "attempts": 11,
             "success": 2,
             "past": null
           },
           "fouls": {
-            "drawn": 8,
+            "drawn": 10,
             "committed": 1
           },
           "cards": {
@@ -960453,7 +960452,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "565706": {
@@ -966055,18 +966054,18 @@
             "season": 2026
           },
           "games": {
-            "appearences": 12,
+            "appearences": 13,
             "lineups": 5,
-            "minutes": 549,
+            "minutes": 570,
             "number": 83,
             "position": "Midfielder",
-            "rating": "6.73",
+            "rating": "6.75",
             "captain": false
           },
           "substitutes": {
-            "in": 7,
+            "in": 8,
             "out": 4,
-            "bench": 7
+            "bench": 8
           },
           "shots": {
             "total": 5,
@@ -966079,27 +966078,27 @@
             "saves": 0
           },
           "passes": {
-            "total": 229,
+            "total": 241,
             "key": 8,
             "accuracy": 75
           },
           "tackles": {
-            "total": 12,
+            "total": 14,
             "blocks": 1,
             "interceptions": 2
           },
           "duels": {
-            "total": 64,
-            "won": 28
+            "total": 73,
+            "won": 35
           },
           "dribbles": {
-            "attempts": 6,
-            "success": 4,
+            "attempts": 12,
+            "success": 9,
             "past": null
           },
           "fouls": {
             "drawn": 9,
-            "committed": 11
+            "committed": 13
           },
           "cards": {
             "yellow": 0,
@@ -966298,7 +966297,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "147756": {
@@ -966733,21 +966732,21 @@
             "season": 2026
           },
           "games": {
-            "appearences": 3,
-            "lineups": 1,
-            "minutes": 94,
+            "appearences": 4,
+            "lineups": 2,
+            "minutes": 139,
             "number": 99,
             "position": "Attacker",
-            "rating": "7.12",
+            "rating": "6.61",
             "captain": false
           },
           "substitutes": {
             "in": 2,
-            "out": 1,
+            "out": 2,
             "bench": 9
           },
           "shots": {
-            "total": 3,
+            "total": 2,
             "on": 1
           },
           "goals": {
@@ -966757,18 +966756,18 @@
             "saves": 0
           },
           "passes": {
-            "total": 17,
-            "key": 0,
-            "accuracy": 58
+            "total": 27,
+            "key": 1,
+            "accuracy": 62
           },
           "tackles": {
             "total": 2,
-            "blocks": 1,
+            "blocks": 0,
             "interceptions": 0
           },
           "duels": {
-            "total": 8,
-            "won": 4
+            "total": 14,
+            "won": 7
           },
           "dribbles": {
             "attempts": 0,
@@ -966776,8 +966775,8 @@
             "past": null
           },
           "fouls": {
-            "drawn": 0,
-            "committed": 1
+            "drawn": 1,
+            "committed": 3
           },
           "cards": {
             "yellow": 0,
@@ -966918,7 +966917,7 @@
           "end": null
         }
       ],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "431": {
@@ -966955,21 +966954,21 @@
             "season": 2026
           },
           "games": {
-            "appearences": 3,
+            "appearences": 4,
             "lineups": 0,
-            "minutes": 34,
+            "minutes": 35,
             "number": 18,
             "position": "Defender",
             "rating": "6.5",
             "captain": false
           },
           "substitutes": {
-            "in": 3,
+            "in": 4,
             "out": 0,
-            "bench": 8
+            "bench": 9
           },
           "shots": {
-            "total": null,
+            "total": 0,
             "on": 0
           },
           "goals": {
@@ -966979,9 +966978,9 @@
             "saves": 0
           },
           "passes": {
-            "total": 17,
+            "total": 18,
             "key": 1,
-            "accuracy": 76
+            "accuracy": 72
           },
           "tackles": {
             "total": 1,
@@ -967186,7 +967185,7 @@
           "end": "2020-04-01"
         }
       ],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "498996": {
@@ -967266,7 +967265,7 @@
           "substitutes": {
             "in": 0,
             "out": 0,
-            "bench": 4
+            "bench": 5
           },
           "shots": {
             "total": 0,
@@ -967285,7 +967284,7 @@
           },
           "tackles": {
             "total": 0,
-            "blocks": 0,
+            "blocks": null,
             "interceptions": 0
           },
           "duels": {
@@ -967463,7 +967462,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "50216": {
@@ -967743,16 +967742,16 @@
           "games": {
             "appearences": 1,
             "lineups": 0,
-            "minutes": 6,
+            "minutes": 9,
             "number": 77,
             "position": "Attacker",
-            "rating": "6.5",
+            "rating": "3.35",
             "captain": false
           },
           "substitutes": {
             "in": 1,
             "out": 0,
-            "bench": 3
+            "bench": 4
           },
           "shots": {
             "total": 0,
@@ -967771,7 +967770,7 @@
           },
           "tackles": {
             "total": 0,
-            "blocks": null,
+            "blocks": 0,
             "interceptions": 0
           },
           "duels": {
@@ -967793,8 +967792,8 @@
             "red": 0
           },
           "penalty": {
-            "won": null,
-            "commited": null,
+            "won": 0,
+            "commited": 0,
             "scored": 0,
             "missed": 0,
             "saved": null
@@ -967846,7 +967845,7 @@
       ],
       "trophies": [],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "169735": {
@@ -987996,7 +987995,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00"
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00"
     },
     "236367": {
       "id": 236367,
@@ -993652,7 +993651,7 @@
       ],
       "trophies": [],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00",
       "injured": false
     },
     "568201": {
@@ -993893,7 +993892,7 @@
       "career": [],
       "trophies": [],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00"
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00"
     },
     "384411": {
       "id": 384411,
@@ -1034522,7 +1034521,7 @@
         }
       ],
       "sidelined": [],
-      "details_updated_at": "2026-12-16T21:17:20.033127+00:00"
+      "details_updated_at": "2026-12-24T00:33:33.454001+00:00"
     },
     "308315": {
       "id": 308315,
@@ -1188025,101 +1188024,6 @@
           ]
         },
         {
-          "id": 1540,
-          "name": "M. Rose",
-          "firstname": "Marco",
-          "lastname": "Rose",
-          "age": 49,
-          "birth": {
-            "date": "1976-09-11",
-            "place": "Leipzig",
-            "country": "Germany"
-          },
-          "nationality": "Germany",
-          "height": "187 cm",
-          "weight": "83 kg",
-          "photo": "https://media.api-sports.io/football/coachs/1540.png",
-          "team": {
-            "id": 35,
-            "name": "Bournemouth",
-            "logo": "https://media.api-sports.io/football/teams/35.png"
-          },
-          "career": [
-            {
-              "team": {
-                "id": 35,
-                "name": "Bournemouth",
-                "logo": "https://media.api-sports.io/football/teams/35.png"
-              },
-              "start": "2026-10-01",
-              "end": null
-            },
-            {
-              "team": {
-                "id": 24751,
-                "name": "RB Leipzig U21",
-                "logo": "https://media.api-sports.io/football/teams/24751.png"
-              },
-              "start": "2024-08-01",
-              "end": "2024-10-01"
-            },
-            {
-              "team": {
-                "id": 173,
-                "name": "RB Leipzig",
-                "logo": "https://media.api-sports.io/football/teams/173.png"
-              },
-              "start": "2022-09-01",
-              "end": "2025-03-01"
-            },
-            {
-              "team": {
-                "id": 165,
-                "name": "Borussia Dortmund",
-                "logo": "https://media.api-sports.io/football/teams/165.png"
-              },
-              "start": "2021-07-01",
-              "end": "2022-06-01"
-            },
-            {
-              "team": {
-                "id": 163,
-                "name": "Borussia M'gladbach",
-                "logo": "https://media.api-sports.io/football/teams/163.png"
-              },
-              "start": "2019-07-01",
-              "end": "2021-06-01"
-            },
-            {
-              "team": {
-                "id": 571,
-                "name": "Salzburg",
-                "logo": "https://media.api-sports.io/football/teams/571.png"
-              },
-              "start": "2017-06-01",
-              "end": "2019-06-01"
-            },
-            {
-              "team": {
-                "id": 7928,
-                "name": "Salzburg U19",
-                "logo": "https://media.api-sports.io/football/teams/7928.png"
-              },
-              "start": "2016-07-01",
-              "end": "2017-06-01"
-            },
-            {
-              "team": {
-                "id": 9355,
-                "name": "Lokomotive Leipzig",
-                "logo": "https://media.api-sports.io/football/teams/9355.png"
-              },
-              "start": "2012-07-01",
-              "end": "2013-06-01"
-            }
-          ]
-        },
-        {
           "id": 12777,
           "name": "J. Tindall",
           "firstname": "Jason",
@@ -1188198,12 +1188102,12 @@
           "name": "Bournemouth",
           "logo": "https://media.api-sports.io/football/teams/35.png"
         },
-        "form": "LDDDLLWWWWWWDLL",
+        "form": "LDDDLLWWWWWWDLLD",
         "fixtures": {
           "played": {
-            "home": 8,
+            "home": 9,
             "away": 7,
-            "total": 15
+            "total": 16
           },
           "wins": {
             "home": 3,
@@ -1188211,9 +1188115,9 @@
             "total": 6
           },
           "draws": {
-            "home": 3,
+            "home": 4,
             "away": 1,
-            "total": 4
+            "total": 5
           },
           "loses": {
             "home": 2,
@@ -1188224,9 +1188128,9 @@
         "goals": {
           "for": {
             "total": {
-              "home": 9,
+              "home": 10,
               "away": 12,
-              "total": 21
+              "total": 22
             },
             "average": {
               "home": "1.1",
@@ -1188236,27 +1188140,27 @@
             "minute": {
               "0-15": {
                 "total": 3,
-                "percentage": "15.79%"
+                "percentage": "15.00%"
               },
               "16-30": {
                 "total": 3,
-                "percentage": "15.79%"
+                "percentage": "15.00%"
               },
               "31-45": {
-                "total": 7,
-                "percentage": "36.84%"
+                "total": 8,
+                "percentage": "40.00%"
               },
               "46-60": {
                 "total": 3,
-                "percentage": "15.79%"
+                "percentage": "15.00%"
               },
               "61-75": {
                 "total": 2,
-                "percentage": "10.53%"
+                "percentage": "10.00%"
               },
               "76-90": {
                 "total": 1,
-                "percentage": "5.26%"
+                "percentage": "5.00%"
               },
               "91-105": {
                 "total": null,
@@ -1188269,32 +1188173,32 @@
             },
             "under_over": {
               "0.5": {
-                "over": 12,
+                "over": 13,
                 "under": 3
               },
               "1.5": {
                 "over": 8,
-                "under": 7
+                "under": 8
               },
               "2.5": {
                 "over": 1,
-                "under": 14
+                "under": 15
               },
               "3.5": {
                 "over": 0,
-                "under": 15
+                "under": 16
               },
               "4.5": {
                 "over": 0,
-                "under": 15
+                "under": 16
               }
             }
           },
           "against": {
             "total": {
-              "home": 6,
+              "home": 7,
               "away": 15,
-              "total": 21
+              "total": 22
             },
             "average": {
               "home": "0.8",
@@ -1188304,27 +1188208,27 @@
             "minute": {
               "0-15": {
                 "total": 3,
-                "percentage": "13.04%"
+                "percentage": "12.50%"
               },
               "16-30": {
                 "total": 2,
-                "percentage": "8.70%"
+                "percentage": "8.33%"
               },
               "31-45": {
                 "total": 3,
-                "percentage": "13.04%"
+                "percentage": "12.50%"
               },
               "46-60": {
                 "total": 6,
-                "percentage": "26.09%"
+                "percentage": "25.00%"
               },
               "61-75": {
                 "total": 5,
-                "percentage": "21.74%"
+                "percentage": "20.83%"
               },
               "76-90": {
-                "total": 4,
-                "percentage": "17.39%"
+                "total": 5,
+                "percentage": "20.83%"
               },
               "91-105": {
                 "total": null,
@@ -1188337,24 +1188241,24 @@
             },
             "under_over": {
               "0.5": {
-                "over": 10,
+                "over": 11,
                 "under": 5
               },
               "1.5": {
                 "over": 6,
-                "under": 9
+                "under": 10
               },
               "2.5": {
                 "over": 2,
-                "under": 13
+                "under": 14
               },
               "3.5": {
                 "over": 2,
-                "under": 13
+                "under": 14
               },
               "4.5": {
                 "over": 1,
-                "under": 14
+                "under": 15
               }
             }
           }
@@ -1188408,7 +1188312,7 @@
         "lineups": [
           {
             "formation": "4-2-3-1",
-            "played": 14
+            "played": 15
           },
           {
             "formation": "4-1-4-1",
@@ -1188419,31 +1188323,31 @@
           "yellow": {
             "0-15": {
               "total": 1,
-              "percentage": "2.78%"
+              "percentage": "2.70%"
             },
             "16-30": {
               "total": 4,
-              "percentage": "11.11%"
+              "percentage": "10.81%"
             },
             "31-45": {
               "total": 4,
-              "percentage": "11.11%"
+              "percentage": "10.81%"
             },
             "46-60": {
               "total": 7,
-              "percentage": "19.44%"
+              "percentage": "18.92%"
             },
             "61-75": {
               "total": 6,
-              "percentage": "16.67%"
+              "percentage": "16.22%"
             },
             "76-90": {
               "total": 9,
-              "percentage": "25.00%"
+              "percentage": "24.32%"
             },
             "91-105": {
-              "total": 5,
-              "percentage": "13.89%"
+              "total": 6,
+              "percentage": "16.22%"
             },
             "106-120": {
               "total": null,
@@ -1188486,7 +1188390,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 34
     },
     "36": {
@@ -1202434,17 +1202338,17 @@
           "name": "Real Madrid",
           "logo": "https://media.api-sports.io/football/teams/541.png"
         },
-        "form": "WWWLWWLWWWWWWLWDW",
+        "form": "WWWLWWLWWWWWWLWDWW",
         "fixtures": {
           "played": {
             "home": 8,
-            "away": 9,
-            "total": 17
+            "away": 10,
+            "total": 18
           },
           "wins": {
             "home": 7,
-            "away": 6,
-            "total": 13
+            "away": 7,
+            "total": 14
           },
           "draws": {
             "home": 0,
@@ -1202461,38 +1202365,38 @@
           "for": {
             "total": {
               "home": 25,
-              "away": 19,
-              "total": 44
+              "away": 22,
+              "total": 47
             },
             "average": {
               "home": "3.1",
-              "away": "2.1",
+              "away": "2.2",
               "total": "2.6"
             },
             "minute": {
               "0-15": {
                 "total": 3,
-                "percentage": "6.98%"
+                "percentage": "6.52%"
               },
               "16-30": {
-                "total": 7,
-                "percentage": "16.28%"
+                "total": 8,
+                "percentage": "17.39%"
               },
               "31-45": {
                 "total": 7,
-                "percentage": "16.28%"
+                "percentage": "15.22%"
               },
               "46-60": {
                 "total": 4,
-                "percentage": "9.30%"
+                "percentage": "8.70%"
               },
               "61-75": {
-                "total": 9,
-                "percentage": "20.93%"
+                "total": 10,
+                "percentage": "21.74%"
               },
               "76-90": {
-                "total": 13,
-                "percentage": "30.23%"
+                "total": 14,
+                "percentage": "30.43%"
               },
               "91-105": {
                 "total": null,
@@ -1202505,24 +1202409,24 @@
             },
             "under_over": {
               "0.5": {
-                "over": 16,
+                "over": 17,
                 "under": 1
               },
               "1.5": {
-                "over": 12,
+                "over": 13,
                 "under": 5
               },
               "2.5": {
-                "over": 9,
+                "over": 10,
                 "under": 8
               },
               "3.5": {
                 "over": 6,
-                "under": 11
+                "under": 12
               },
               "4.5": {
                 "over": 1,
-                "under": 16
+                "under": 17
               }
             }
           },
@@ -1202534,7 +1202438,7 @@
             },
             "average": {
               "home": "0.8",
-              "away": "0.9",
+              "away": "0.8",
               "total": "0.8"
             },
             "minute": {
@@ -1202574,23 +1202478,23 @@
             "under_over": {
               "0.5": {
                 "over": 11,
-                "under": 6
+                "under": 7
               },
               "1.5": {
                 "over": 3,
-                "under": 14
+                "under": 15
               },
               "2.5": {
                 "over": 0,
-                "under": 17
+                "under": 18
               },
               "3.5": {
                 "over": 0,
-                "under": 17
+                "under": 18
               },
               "4.5": {
                 "over": 0,
-                "under": 17
+                "under": 18
               }
             }
           }
@@ -1202622,8 +1202526,8 @@
         },
         "clean_sheet": {
           "home": 3,
-          "away": 3,
-          "total": 6
+          "away": 4,
+          "total": 7
         },
         "failed_to_score": {
           "home": 0,
@@ -1202632,19 +1202536,19 @@
         },
         "penalty": {
           "scored": {
-            "total": 4,
-            "percentage": "66.67%"
+            "total": 5,
+            "percentage": "71.43%"
           },
           "missed": {
             "total": 2,
-            "percentage": "33.33%"
+            "percentage": "28.57%"
           },
-          "total": 6
+          "total": 7
         },
         "lineups": [
           {
             "formation": "4-2-3-1",
-            "played": 16
+            "played": 17
           },
           {
             "formation": "4-1-4-1",
@@ -1202654,32 +1202558,32 @@
         "cards": {
           "yellow": {
             "0-15": {
-              "total": 2,
-              "percentage": "5.88%"
+              "total": 3,
+              "percentage": "8.33%"
             },
             "16-30": {
               "total": 3,
-              "percentage": "8.82%"
+              "percentage": "8.33%"
             },
             "31-45": {
               "total": 1,
-              "percentage": "2.94%"
+              "percentage": "2.78%"
             },
             "46-60": {
               "total": 4,
-              "percentage": "11.76%"
+              "percentage": "11.11%"
             },
             "61-75": {
               "total": 7,
-              "percentage": "20.59%"
+              "percentage": "19.44%"
             },
             "76-90": {
-              "total": 7,
-              "percentage": "20.59%"
+              "total": 8,
+              "percentage": "22.22%"
             },
             "91-105": {
               "total": 9,
-              "percentage": "26.47%"
+              "percentage": "25.00%"
             },
             "106-120": {
               "total": null,
@@ -1202687,7 +1202591,7 @@
             },
             "": {
               "total": 1,
-              "percentage": "2.94%"
+              "percentage": "2.78%"
             }
           },
           "red": {
@@ -1202726,7 +1202630,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 36
     },
     "542": {
@@ -1204536,17 +1204440,17 @@
           "name": "Getafe",
           "logo": "https://media.api-sports.io/football/teams/546.png"
         },
-        "form": "LWLDDLWLDLWLLDLL",
+        "form": "LWLDDLWLDLWLLDLLW",
         "fixtures": {
           "played": {
-            "home": 8,
+            "home": 9,
             "away": 8,
-            "total": 16
+            "total": 17
           },
           "wins": {
-            "home": 3,
+            "home": 4,
             "away": 0,
-            "total": 3
+            "total": 4
           },
           "draws": {
             "home": 3,
@@ -1204562,9 +1204466,9 @@
         "goals": {
           "for": {
             "total": {
-              "home": 8,
+              "home": 9,
               "away": 0,
-              "total": 8
+              "total": 9
             },
             "average": {
               "home": "1.0",
@@ -1204578,7 +1204482,7 @@
               },
               "16-30": {
                 "total": 1,
-                "percentage": "12.50%"
+                "percentage": "11.11%"
               },
               "31-45": {
                 "total": null,
@@ -1204586,15 +1204490,15 @@
               },
               "46-60": {
                 "total": 1,
-                "percentage": "12.50%"
+                "percentage": "11.11%"
               },
               "61-75": {
                 "total": 3,
-                "percentage": "37.50%"
+                "percentage": "33.33%"
               },
               "76-90": {
-                "total": 3,
-                "percentage": "37.50%"
+                "total": 4,
+                "percentage": "44.44%"
               },
               "91-105": {
                 "total": null,
@@ -1204607,24 +1204511,24 @@
             },
             "under_over": {
               "0.5": {
-                "over": 6,
+                "over": 7,
                 "under": 10
               },
               "1.5": {
                 "over": 1,
-                "under": 15
+                "under": 16
               },
               "2.5": {
                 "over": 1,
-                "under": 15
+                "under": 16
               },
               "3.5": {
                 "over": 0,
-                "under": 16
+                "under": 17
               },
               "4.5": {
                 "over": 0,
-                "under": 16
+                "under": 17
               }
             }
           },
@@ -1204635,9 +1204539,9 @@
               "total": 26
             },
             "average": {
-              "home": "1.3",
+              "home": "1.1",
               "away": "2.0",
-              "total": "1.6"
+              "total": "1.5"
             },
             "minute": {
               "0-15": {
@@ -1204676,23 +1204580,23 @@
             "under_over": {
               "0.5": {
                 "over": 13,
-                "under": 3
+                "under": 4
               },
               "1.5": {
                 "over": 7,
-                "under": 9
+                "under": 10
               },
               "2.5": {
                 "over": 5,
-                "under": 11
+                "under": 12
               },
               "3.5": {
                 "over": 1,
-                "under": 15
+                "under": 16
               },
               "4.5": {
                 "over": 0,
-                "under": 16
+                "under": 17
               }
             }
           }
@@ -1204723,9 +1204627,9 @@
           }
         },
         "clean_sheet": {
-          "home": 2,
+          "home": 3,
           "away": 1,
-          "total": 3
+          "total": 4
         },
         "failed_to_score": {
           "home": 2,
@@ -1204734,19 +1204638,19 @@
         },
         "penalty": {
           "scored": {
-            "total": 0,
-            "percentage": "0%"
+            "total": 1,
+            "percentage": "100.00%"
           },
           "missed": {
             "total": 0,
             "percentage": "0%"
           },
-          "total": 0
+          "total": 1
         },
         "lineups": [
           {
             "formation": "4-4-2",
-            "played": 4
+            "played": 5
           },
           {
             "formation": "3-5-2",
@@ -1204780,32 +1204684,32 @@
         "cards": {
           "yellow": {
             "0-15": {
-              "total": 3,
-              "percentage": "5.66%"
+              "total": 4,
+              "percentage": "7.02%"
             },
             "16-30": {
-              "total": 5,
-              "percentage": "9.43%"
+              "total": 6,
+              "percentage": "10.53%"
             },
             "31-45": {
               "total": 7,
-              "percentage": "13.21%"
+              "percentage": "12.28%"
             },
             "46-60": {
-              "total": 15,
-              "percentage": "28.30%"
+              "total": 16,
+              "percentage": "28.07%"
             },
             "61-75": {
               "total": 11,
-              "percentage": "20.75%"
+              "percentage": "19.30%"
             },
             "76-90": {
               "total": 9,
-              "percentage": "16.98%"
+              "percentage": "15.79%"
             },
             "91-105": {
-              "total": 3,
-              "percentage": "5.66%"
+              "total": 4,
+              "percentage": "7.02%"
             },
             "106-120": {
               "total": null,
@@ -1204848,7 +1204752,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 30
     },
     "548": {
@@ -1207246,17 +1207150,17 @@
           "name": "Lazio",
           "logo": "https://media.api-sports.io/football/teams/487.png"
         },
-        "form": "WWWDWWWWWWDWWDW",
+        "form": "WWWDWWWWWWDWWDWW",
         "fixtures": {
           "played": {
             "home": 8,
-            "away": 7,
-            "total": 15
+            "away": 8,
+            "total": 16
           },
           "wins": {
             "home": 6,
-            "away": 6,
-            "total": 12
+            "away": 7,
+            "total": 13
           },
           "draws": {
             "home": 2,
@@ -1207273,38 +1207177,38 @@
           "for": {
             "total": {
               "home": 17,
-              "away": 17,
-              "total": 34
+              "away": 23,
+              "total": 40
             },
             "average": {
               "home": "2.1",
-              "away": "2.4",
-              "total": "2.3"
+              "away": "2.9",
+              "total": "2.5"
             },
             "minute": {
               "0-15": {
                 "total": 6,
-                "percentage": "17.14%"
+                "percentage": "14.63%"
               },
               "16-30": {
-                "total": 5,
-                "percentage": "14.29%"
+                "total": 6,
+                "percentage": "14.63%"
               },
               "31-45": {
-                "total": 6,
-                "percentage": "17.14%"
+                "total": 7,
+                "percentage": "17.07%"
               },
               "46-60": {
-                "total": 8,
-                "percentage": "22.86%"
+                "total": 10,
+                "percentage": "24.39%"
               },
               "61-75": {
-                "total": 5,
-                "percentage": "14.29%"
+                "total": 7,
+                "percentage": "17.07%"
               },
               "76-90": {
                 "total": 5,
-                "percentage": "14.29%"
+                "percentage": "12.20%"
               },
               "91-105": {
                 "total": null,
@@ -1207317,23 +1207221,23 @@
             },
             "under_over": {
               "0.5": {
-                "over": 15,
+                "over": 16,
                 "under": 0
               },
               "1.5": {
-                "over": 12,
+                "over": 13,
                 "under": 3
               },
               "2.5": {
-                "over": 4,
+                "over": 5,
                 "under": 11
               },
               "3.5": {
-                "over": 1,
+                "over": 2,
                 "under": 14
               },
               "4.5": {
-                "over": 1,
+                "over": 2,
                 "under": 14
               }
             }
@@ -1207341,12 +1207245,12 @@
           "against": {
             "total": {
               "home": 8,
-              "away": 5,
-              "total": 13
+              "away": 7,
+              "total": 15
             },
             "average": {
               "home": "1.0",
-              "away": "0.7",
+              "away": "0.9",
               "total": "0.9"
             },
             "minute": {
@@ -1207356,27 +1207260,27 @@
               },
               "16-30": {
                 "total": 3,
-                "percentage": "25.00%"
+                "percentage": "21.43%"
               },
               "31-45": {
                 "total": 2,
-                "percentage": "16.67%"
+                "percentage": "14.29%"
               },
               "46-60": {
                 "total": 3,
-                "percentage": "25.00%"
+                "percentage": "21.43%"
               },
               "61-75": {
                 "total": 3,
-                "percentage": "25.00%"
+                "percentage": "21.43%"
               },
               "76-90": {
-                "total": null,
-                "percentage": null
+                "total": 3,
+                "percentage": "21.43%"
               },
               "91-105": {
-                "total": 1,
-                "percentage": "8.33%"
+                "total": null,
+                "percentage": null
               },
               "106-120": {
                 "total": null,
@@ -1207385,24 +1207289,24 @@
             },
             "under_over": {
               "0.5": {
-                "over": 10,
+                "over": 11,
                 "under": 5
               },
               "1.5": {
-                "over": 3,
+                "over": 4,
                 "under": 12
               },
               "2.5": {
                 "over": 0,
-                "under": 15
+                "under": 16
               },
               "3.5": {
                 "over": 0,
-                "under": 15
+                "under": 16
               },
               "4.5": {
                 "over": 0,
-                "under": 15
+                "under": 16
               }
             }
           }
@@ -1207456,38 +1207360,38 @@
         "lineups": [
           {
             "formation": "4-3-3",
-            "played": 15
+            "played": 16
           }
         ],
         "cards": {
           "yellow": {
             "0-15": {
-              "total": null,
-              "percentage": null
+              "total": 1,
+              "percentage": "3.85%"
             },
             "16-30": {
               "total": 4,
-              "percentage": "17.39%"
+              "percentage": "15.38%"
             },
             "31-45": {
-              "total": 4,
-              "percentage": "17.39%"
+              "total": 5,
+              "percentage": "19.23%"
             },
             "46-60": {
-              "total": 3,
-              "percentage": "13.04%"
+              "total": 4,
+              "percentage": "15.38%"
             },
             "61-75": {
               "total": 2,
-              "percentage": "8.70%"
+              "percentage": "7.69%"
             },
             "76-90": {
               "total": 7,
-              "percentage": "30.43%"
+              "percentage": "26.92%"
             },
             "91-105": {
               "total": 3,
-              "percentage": "13.04%"
+              "percentage": "11.54%"
             },
             "106-120": {
               "total": null,
@@ -1207530,7 +1207434,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 32
     },
     "488": {
@@ -1210006,17 +1209910,17 @@
           "name": "Udinese",
           "logo": "https://media.api-sports.io/football/teams/494.png"
         },
-        "form": "DWLLLLLLDLLDWLL",
+        "form": "DWLLLLLLDLLDWLLW",
         "fixtures": {
           "played": {
             "home": 8,
-            "away": 7,
-            "total": 15
+            "away": 8,
+            "total": 16
           },
           "wins": {
             "home": 1,
-            "away": 1,
-            "total": 2
+            "away": 2,
+            "total": 3
           },
           "draws": {
             "home": 1,
@@ -1210033,38 +1209937,38 @@
           "for": {
             "total": {
               "home": 7,
-              "away": 9,
-              "total": 16
+              "away": 11,
+              "total": 18
             },
             "average": {
               "home": "0.9",
-              "away": "1.3",
+              "away": "1.4",
               "total": "1.1"
             },
             "minute": {
               "0-15": {
                 "total": 2,
-                "percentage": "12.50%"
+                "percentage": "11.11%"
               },
               "16-30": {
                 "total": 3,
-                "percentage": "18.75%"
+                "percentage": "16.67%"
               },
               "31-45": {
                 "total": 5,
-                "percentage": "31.25%"
+                "percentage": "27.78%"
               },
               "46-60": {
                 "total": 2,
-                "percentage": "12.50%"
+                "percentage": "11.11%"
               },
               "61-75": {
-                "total": 2,
-                "percentage": "12.50%"
+                "total": 3,
+                "percentage": "16.67%"
               },
               "76-90": {
-                "total": 2,
-                "percentage": "12.50%"
+                "total": 3,
+                "percentage": "16.67%"
               },
               "91-105": {
                 "total": null,
@@ -1210077,24 +1209981,24 @@
             },
             "under_over": {
               "0.5": {
-                "over": 10,
+                "over": 11,
                 "under": 5
               },
               "1.5": {
-                "over": 4,
+                "over": 5,
                 "under": 11
               },
               "2.5": {
                 "over": 2,
-                "under": 13
+                "under": 14
               },
               "3.5": {
                 "over": 0,
-                "under": 15
+                "under": 16
               },
               "4.5": {
                 "over": 0,
-                "under": 15
+                "under": 16
               }
             }
           },
@@ -1210106,8 +1210010,8 @@
             },
             "average": {
               "home": "2.1",
-              "away": "2.3",
-              "total": "2.2"
+              "away": "2.0",
+              "total": "2.1"
             },
             "minute": {
               "0-15": {
@@ -1210131,12 +1210035,12 @@
                 "percentage": "18.18%"
               },
               "76-90": {
-                "total": 7,
-                "percentage": "21.21%"
+                "total": 6,
+                "percentage": "18.18%"
               },
               "91-105": {
-                "total": null,
-                "percentage": null
+                "total": 1,
+                "percentage": "3.03%"
               },
               "106-120": {
                 "total": null,
@@ -1210146,23 +1210050,23 @@
             "under_over": {
               "0.5": {
                 "over": 13,
-                "under": 2
+                "under": 3
               },
               "1.5": {
                 "over": 10,
-                "under": 5
+                "under": 6
               },
               "2.5": {
                 "over": 5,
-                "under": 10
+                "under": 11
               },
               "3.5": {
                 "over": 3,
-                "under": 12
+                "under": 13
               },
               "4.5": {
                 "over": 2,
-                "under": 13
+                "under": 14
               }
             }
           }
@@ -1210175,7 +1210079,7 @@
           },
           "wins": {
             "home": "1-0",
-            "away": "2-3"
+            "away": "0-2"
           },
           "loses": {
             "home": "2-5",
@@ -1210194,8 +1210098,8 @@
         },
         "clean_sheet": {
           "home": 1,
-          "away": 1,
-          "total": 2
+          "away": 2,
+          "total": 3
         },
         "failed_to_score": {
           "home": 3,
@@ -1210220,7 +1210124,7 @@
           },
           {
             "formation": "3-5-2",
-            "played": 3
+            "played": 4
           },
           {
             "formation": "3-1-4-2",
@@ -1210231,39 +1210135,35 @@
           "yellow": {
             "0-15": {
               "total": 3,
-              "percentage": "11.54%"
+              "percentage": "11.11%"
             },
             "16-30": {
               "total": 5,
-              "percentage": "19.23%"
+              "percentage": "18.52%"
             },
             "31-45": {
               "total": 4,
-              "percentage": "15.38%"
+              "percentage": "14.81%"
             },
             "46-60": {
               "total": 4,
-              "percentage": "15.38%"
+              "percentage": "14.81%"
             },
             "61-75": {
               "total": 1,
-              "percentage": "3.85%"
+              "percentage": "3.70%"
             },
             "76-90": {
-              "total": 5,
-              "percentage": "19.23%"
+              "total": 6,
+              "percentage": "22.22%"
             },
             "91-105": {
-              "total": 3,
-              "percentage": "11.54%"
+              "total": 4,
+              "percentage": "14.81%"
             },
             "106-120": {
               "total": null,
               "percentage": null
-            },
-            "": {
-              "total": 1,
-              "percentage": "3.85%"
             }
           },
           "red": {
@@ -1210302,7 +1210202,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 28
     },
     "495": {
@@ -1213020,17 +1212920,17 @@
           "name": "Bologna",
           "logo": "https://media.api-sports.io/football/teams/500.png"
         },
-        "form": "LLDLDWLWWWWDDWL",
+        "form": "LLDLDWLWWWWDDWLW",
         "fixtures": {
           "played": {
             "home": 7,
-            "away": 8,
-            "total": 15
+            "away": 9,
+            "total": 16
           },
           "wins": {
             "home": 2,
-            "away": 4,
-            "total": 6
+            "away": 5,
+            "total": 7
           },
           "draws": {
             "home": 3,
@@ -1213047,110 +1212947,42 @@
           "for": {
             "total": {
               "home": 8,
-              "away": 11,
-              "total": 19
+              "away": 14,
+              "total": 22
             },
             "average": {
               "home": "1.1",
-              "away": "1.4",
-              "total": "1.3"
+              "away": "1.6",
+              "total": "1.4"
             },
             "minute": {
               "0-15": {
                 "total": 3,
-                "percentage": "16.67%"
+                "percentage": "14.29%"
               },
               "16-30": {
                 "total": 1,
-                "percentage": "5.56%"
+                "percentage": "4.76%"
               },
               "31-45": {
                 "total": 4,
-                "percentage": "22.22%"
+                "percentage": "19.05%"
               },
               "46-60": {
-                "total": 4,
-                "percentage": "22.22%"
+                "total": 5,
+                "percentage": "23.81%"
               },
               "61-75": {
-                "total": 3,
-                "percentage": "16.67%"
+                "total": 4,
+                "percentage": "19.05%"
               },
               "76-90": {
-                "total": 2,
-                "percentage": "11.11%"
+                "total": 4,
+                "percentage": "19.05%"
               },
               "91-105": {
-                "total": 1,
-                "percentage": "5.56%"
-              },
-              "106-120": {
                 "total": null,
                 "percentage": null
-              }
-            },
-            "under_over": {
-              "0.5": {
-                "over": 11,
-                "under": 4
-              },
-              "1.5": {
-                "over": 6,
-                "under": 9
-              },
-              "2.5": {
-                "over": 1,
-                "under": 14
-              },
-              "3.5": {
-                "over": 1,
-                "under": 14
-              },
-              "4.5": {
-                "over": 0,
-                "under": 15
-              }
-            }
-          },
-          "against": {
-            "total": {
-              "home": 9,
-              "away": 8,
-              "total": 17
-            },
-            "average": {
-              "home": "1.3",
-              "away": "1.0",
-              "total": "1.1"
-            },
-            "minute": {
-              "0-15": {
-                "total": 2,
-                "percentage": "11.11%"
-              },
-              "16-30": {
-                "total": 2,
-                "percentage": "11.11%"
-              },
-              "31-45": {
-                "total": 1,
-                "percentage": "5.56%"
-              },
-              "46-60": {
-                "total": 3,
-                "percentage": "16.67%"
-              },
-              "61-75": {
-                "total": 6,
-                "percentage": "33.33%"
-              },
-              "76-90": {
-                "total": 3,
-                "percentage": "16.67%"
-              },
-              "91-105": {
-                "total": 1,
-                "percentage": "5.56%"
               },
               "106-120": {
                 "total": null,
@@ -1213160,23 +1212992,91 @@
             "under_over": {
               "0.5": {
                 "over": 12,
-                "under": 3
+                "under": 4
               },
               "1.5": {
-                "over": 4,
-                "under": 11
+                "over": 7,
+                "under": 9
               },
               "2.5": {
-                "over": 1,
+                "over": 2,
                 "under": 14
               },
               "3.5": {
-                "over": 0,
+                "over": 1,
                 "under": 15
               },
               "4.5": {
                 "over": 0,
+                "under": 16
+              }
+            }
+          },
+          "against": {
+            "total": {
+              "home": 9,
+              "away": 9,
+              "total": 18
+            },
+            "average": {
+              "home": "1.3",
+              "away": "1.0",
+              "total": "1.1"
+            },
+            "minute": {
+              "0-15": {
+                "total": 3,
+                "percentage": "15.79%"
+              },
+              "16-30": {
+                "total": 2,
+                "percentage": "10.53%"
+              },
+              "31-45": {
+                "total": 1,
+                "percentage": "5.26%"
+              },
+              "46-60": {
+                "total": 3,
+                "percentage": "15.79%"
+              },
+              "61-75": {
+                "total": 6,
+                "percentage": "31.58%"
+              },
+              "76-90": {
+                "total": 4,
+                "percentage": "21.05%"
+              },
+              "91-105": {
+                "total": null,
+                "percentage": null
+              },
+              "106-120": {
+                "total": null,
+                "percentage": null
+              }
+            },
+            "under_over": {
+              "0.5": {
+                "over": 13,
+                "under": 3
+              },
+              "1.5": {
+                "over": 4,
+                "under": 12
+              },
+              "2.5": {
+                "over": 1,
                 "under": 15
+              },
+              "3.5": {
+                "over": 0,
+                "under": 16
+              },
+              "4.5": {
+                "over": 0,
+                "under": 16
               }
             }
           }
@@ -1213218,19 +1213118,19 @@
         },
         "penalty": {
           "scored": {
-            "total": 3,
+            "total": 4,
             "percentage": "100.00%"
           },
           "missed": {
             "total": 0,
             "percentage": "0%"
           },
-          "total": 3
+          "total": 4
         },
         "lineups": [
           {
             "formation": "3-4-3",
-            "played": 6
+            "played": 7
           },
           {
             "formation": "3-4-2-1",
@@ -1213249,27 +1213149,27 @@
             },
             "16-30": {
               "total": 5,
-              "percentage": "16.67%"
+              "percentage": "14.71%"
             },
             "31-45": {
-              "total": 7,
-              "percentage": "23.33%"
+              "total": 9,
+              "percentage": "26.47%"
             },
             "46-60": {
-              "total": 4,
-              "percentage": "13.33%"
+              "total": 5,
+              "percentage": "14.71%"
             },
             "61-75": {
               "total": 5,
-              "percentage": "16.67%"
+              "percentage": "14.71%"
             },
             "76-90": {
-              "total": 6,
-              "percentage": "20.00%"
+              "total": 7,
+              "percentage": "20.59%"
             },
             "91-105": {
               "total": 3,
-              "percentage": "10.00%"
+              "percentage": "8.82%"
             },
             "106-120": {
               "total": null,
@@ -1213312,7 +1213212,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 31
     },
     "502": {
@@ -1225922,56 +1225822,6 @@
           ]
         },
         {
-          "id": 5853,
-          "name": "M. Lustrinelli",
-          "firstname": null,
-          "lastname": null,
-          "age": null,
-          "birth": {
-            "date": null,
-            "place": null,
-            "country": null
-          },
-          "nationality": null,
-          "height": null,
-          "weight": null,
-          "photo": "https://media.api-sports.io/football/coachs/5853.png",
-          "team": {
-            "id": 182,
-            "name": "Union Berlin",
-            "logo": "https://media.api-sports.io/football/teams/182.png"
-          },
-          "career": [
-            {
-              "team": {
-                "id": 182,
-                "name": "Union Berlin",
-                "logo": "https://media.api-sports.io/football/teams/182.png"
-              },
-              "start": "2026-10-01",
-              "end": null
-            },
-            {
-              "team": {
-                "id": 8226,
-                "name": "Switzerland U21",
-                "logo": "https://media.api-sports.io/football/teams/8226.png"
-              },
-              "start": "2019-09-01",
-              "end": "2022-06-01"
-            },
-            {
-              "team": {
-                "id": 1012,
-                "name": "FC Thun",
-                "logo": "https://media.api-sports.io/football/teams/1012.png"
-              },
-              "start": "2017-04-01",
-              "end": "2026-01-01"
-            }
-          ]
-        },
-        {
           "id": 10298,
           "name": "A. Hofschneider",
           "firstname": "André",
@@ -1226077,12 +1225927,12 @@
           "name": "Union Berlin",
           "logo": "https://media.api-sports.io/football/teams/182.png"
         },
-        "form": "DLLLWDDDLLLLL",
+        "form": "DLLLWDDDLLLLLL",
         "fixtures": {
           "played": {
-            "home": 7,
+            "home": 8,
             "away": 6,
-            "total": 13
+            "total": 14
           },
           "wins": {
             "home": 1,
@@ -1226095,47 +1225945,47 @@
             "total": 4
           },
           "loses": {
-            "home": 3,
+            "home": 4,
             "away": 5,
-            "total": 8
+            "total": 9
           }
         },
         "goals": {
           "for": {
             "total": {
-              "home": 8,
+              "home": 9,
               "away": 3,
-              "total": 11
+              "total": 12
             },
             "average": {
               "home": "1.1",
               "away": "0.5",
-              "total": "0.8"
+              "total": "0.9"
             },
             "minute": {
               "0-15": {
                 "total": 2,
-                "percentage": "16.67%"
+                "percentage": "15.38%"
               },
               "16-30": {
                 "total": 1,
-                "percentage": "8.33%"
+                "percentage": "7.69%"
               },
               "31-45": {
                 "total": 2,
-                "percentage": "16.67%"
+                "percentage": "15.38%"
               },
               "46-60": {
                 "total": 1,
-                "percentage": "8.33%"
+                "percentage": "7.69%"
               },
               "61-75": {
                 "total": 2,
-                "percentage": "16.67%"
+                "percentage": "15.38%"
               },
               "76-90": {
-                "total": 4,
-                "percentage": "33.33%"
+                "total": 5,
+                "percentage": "38.46%"
               },
               "91-105": {
                 "total": null,
@@ -1226148,62 +1225998,62 @@
             },
             "under_over": {
               "0.5": {
-                "over": 9,
+                "over": 10,
                 "under": 4
               },
               "1.5": {
                 "over": 1,
-                "under": 12
+                "under": 13
               },
               "2.5": {
                 "over": 1,
-                "under": 12
+                "under": 13
               },
               "3.5": {
                 "over": 0,
-                "under": 13
+                "under": 14
               },
               "4.5": {
                 "over": 0,
-                "under": 13
+                "under": 14
               }
             }
           },
           "against": {
             "total": {
-              "home": 14,
+              "home": 19,
               "away": 18,
-              "total": 32
+              "total": 37
             },
             "average": {
-              "home": "2.0",
+              "home": "2.4",
               "away": "3.0",
-              "total": "2.5"
+              "total": "2.6"
             },
             "minute": {
               "0-15": {
-                "total": 3,
-                "percentage": "9.68%"
+                "total": 5,
+                "percentage": "13.89%"
               },
               "16-30": {
                 "total": 5,
-                "percentage": "16.13%"
+                "percentage": "13.89%"
               },
               "31-45": {
-                "total": 3,
-                "percentage": "9.68%"
+                "total": 4,
+                "percentage": "11.11%"
               },
               "46-60": {
                 "total": 4,
-                "percentage": "12.90%"
+                "percentage": "11.11%"
               },
               "61-75": {
-                "total": 8,
-                "percentage": "25.81%"
+                "total": 9,
+                "percentage": "25.00%"
               },
               "76-90": {
-                "total": 8,
-                "percentage": "25.81%"
+                "total": 9,
+                "percentage": "25.00%"
               },
               "91-105": {
                 "total": null,
@@ -1226216,23 +1226066,23 @@
             },
             "under_over": {
               "0.5": {
-                "over": 11,
+                "over": 12,
                 "under": 2
               },
               "1.5": {
-                "over": 9,
+                "over": 10,
                 "under": 4
               },
               "2.5": {
-                "over": 5,
+                "over": 6,
                 "under": 8
               },
               "3.5": {
-                "over": 3,
+                "over": 4,
                 "under": 10
               },
               "4.5": {
-                "over": 2,
+                "over": 3,
                 "under": 11
               }
             }
@@ -1226298,6 +1226148,10 @@
             "played": 2
           },
           {
+            "formation": "3-5-2",
+            "played": 2
+          },
+          {
             "formation": "3-4-1-2",
             "played": 1
           },
@@ -1226308,41 +1226162,37 @@
           {
             "formation": "3-4-2-1",
             "played": 1
-          },
-          {
-            "formation": "3-5-2",
-            "played": 1
           }
         ],
         "cards": {
           "yellow": {
             "0-15": {
               "total": 3,
-              "percentage": "8.82%"
+              "percentage": "8.11%"
             },
             "16-30": {
               "total": 4,
-              "percentage": "11.76%"
+              "percentage": "10.81%"
             },
             "31-45": {
               "total": 11,
-              "percentage": "32.35%"
+              "percentage": "29.73%"
             },
             "46-60": {
-              "total": 2,
-              "percentage": "5.88%"
+              "total": 3,
+              "percentage": "8.11%"
             },
             "61-75": {
-              "total": 4,
-              "percentage": "11.76%"
+              "total": 6,
+              "percentage": "16.22%"
             },
             "76-90": {
               "total": 8,
-              "percentage": "23.53%"
+              "percentage": "21.62%"
             },
             "91-105": {
               "total": 2,
-              "percentage": "5.88%"
+              "percentage": "5.41%"
             },
             "106-120": {
               "total": null,
@@ -1226385,7 +1226235,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 29
     },
     "185": {
@@ -1283899,17 +1283749,17 @@
           "name": "Beşiktaş",
           "logo": "https://media.api-sports.io/football/teams/549.png"
         },
-        "form": "WLWWWLWLWDWWDWW",
+        "form": "WLWWWLWLWDWWDWWW",
         "fixtures": {
           "played": {
-            "home": 8,
+            "home": 9,
             "away": 7,
-            "total": 15
+            "total": 16
           },
           "wins": {
-            "home": 7,
+            "home": 8,
             "away": 3,
-            "total": 10
+            "total": 11
           },
           "draws": {
             "home": 1,
@@ -1283925,9 +1283775,9 @@
         "goals": {
           "for": {
             "total": {
-              "home": 24,
+              "home": 27,
               "away": 13,
-              "total": 37
+              "total": 40
             },
             "average": {
               "home": "3.0",
@@ -1283937,31 +1283787,31 @@
             "minute": {
               "0-15": {
                 "total": 2,
-                "percentage": "5.56%"
+                "percentage": "5.13%"
               },
               "16-30": {
                 "total": 7,
-                "percentage": "19.44%"
+                "percentage": "17.95%"
               },
               "31-45": {
-                "total": 6,
-                "percentage": "16.67%"
+                "total": 7,
+                "percentage": "17.95%"
               },
               "46-60": {
-                "total": 3,
-                "percentage": "8.33%"
+                "total": 4,
+                "percentage": "10.26%"
               },
               "61-75": {
-                "total": 6,
-                "percentage": "16.67%"
+                "total": 7,
+                "percentage": "17.95%"
               },
               "76-90": {
-                "total": 9,
-                "percentage": "25.00%"
+                "total": 11,
+                "percentage": "28.21%"
               },
               "91-105": {
-                "total": 3,
-                "percentage": "8.33%"
+                "total": 1,
+                "percentage": "2.56%"
               },
               "106-120": {
                 "total": null,
@@ -1283970,24 +1283820,24 @@
             },
             "under_over": {
               "0.5": {
-                "over": 13,
+                "over": 14,
                 "under": 2
               },
               "1.5": {
-                "over": 11,
+                "over": 12,
                 "under": 4
               },
               "2.5": {
-                "over": 6,
+                "over": 7,
                 "under": 9
               },
               "3.5": {
                 "over": 3,
-                "under": 12
+                "under": 13
               },
               "4.5": {
                 "over": 2,
-                "under": 13
+                "under": 14
               }
             }
           },
@@ -1283998,9 +1283848,9 @@
               "total": 18
             },
             "average": {
-              "home": "0.8",
+              "home": "0.7",
               "away": "1.7",
-              "total": "1.2"
+              "total": "1.1"
             },
             "minute": {
               "0-15": {
@@ -1284039,23 +1283889,23 @@
             "under_over": {
               "0.5": {
                 "over": 11,
-                "under": 4
+                "under": 5
               },
               "1.5": {
                 "over": 6,
-                "under": 9
+                "under": 10
               },
               "2.5": {
                 "over": 1,
-                "under": 14
+                "under": 15
               },
               "3.5": {
                 "over": 0,
-                "under": 15
+                "under": 16
               },
               "4.5": {
                 "over": 0,
-                "under": 15
+                "under": 16
               }
             }
           }
@@ -1284086,9 +1283936,9 @@
           }
         },
         "clean_sheet": {
-          "home": 4,
+          "home": 5,
           "away": 0,
-          "total": 4
+          "total": 5
         },
         "failed_to_score": {
           "home": 0,
@@ -1284109,38 +1283959,38 @@
         "lineups": [
           {
             "formation": "4-1-4-1",
-            "played": 15
+            "played": 16
           }
         ],
         "cards": {
           "yellow": {
             "0-15": {
               "total": 3,
-              "percentage": "9.38%"
+              "percentage": "8.82%"
             },
             "16-30": {
               "total": 1,
-              "percentage": "3.13%"
+              "percentage": "2.94%"
             },
             "31-45": {
               "total": 5,
-              "percentage": "15.63%"
+              "percentage": "14.71%"
             },
             "46-60": {
               "total": 8,
-              "percentage": "25.00%"
+              "percentage": "23.53%"
             },
             "61-75": {
-              "total": 4,
-              "percentage": "12.50%"
+              "total": 5,
+              "percentage": "14.71%"
             },
             "76-90": {
-              "total": 7,
-              "percentage": "21.88%"
+              "total": 8,
+              "percentage": "23.53%"
             },
             "91-105": {
               "total": 4,
-              "percentage": "12.50%"
+              "percentage": "11.76%"
             },
             "106-120": {
               "total": null,
@@ -1284183,7 +1284033,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 31
     },
     "564": {
@@ -1310330,17 +1310180,17 @@
           "name": "BSC Young Boys",
           "logo": "https://media.api-sports.io/football/teams/565.png"
         },
-        "form": "WWDWDWDDWWWLWWWWW",
+        "form": "WWDWDWDDWWWLWWWWWW",
         "fixtures": {
           "played": {
             "home": 9,
-            "away": 8,
-            "total": 17
+            "away": 9,
+            "total": 18
           },
           "wins": {
             "home": 6,
-            "away": 6,
-            "total": 12
+            "away": 7,
+            "total": 13
           },
           "draws": {
             "home": 2,
@@ -1310357,42 +1310207,42 @@
           "for": {
             "total": {
               "home": 30,
-              "away": 21,
-              "total": 51
+              "away": 23,
+              "total": 53
             },
             "average": {
               "home": "3.3",
               "away": "2.6",
-              "total": "3.0"
+              "total": "2.9"
             },
             "minute": {
               "0-15": {
                 "total": 5,
-                "percentage": "10.00%"
+                "percentage": "9.62%"
               },
               "16-30": {
                 "total": 8,
-                "percentage": "16.00%"
+                "percentage": "15.38%"
               },
               "31-45": {
                 "total": 10,
-                "percentage": "20.00%"
+                "percentage": "19.23%"
               },
               "46-60": {
-                "total": 12,
-                "percentage": "24.00%"
+                "total": 13,
+                "percentage": "25.00%"
               },
               "61-75": {
-                "total": 9,
-                "percentage": "18.00%"
+                "total": 10,
+                "percentage": "19.23%"
               },
               "76-90": {
-                "total": 6,
-                "percentage": "12.00%"
+                "total": 5,
+                "percentage": "9.62%"
               },
               "91-105": {
-                "total": null,
-                "percentage": null
+                "total": 1,
+                "percentage": "1.92%"
               },
               "106-120": {
                 "total": null,
@@ -1310401,32 +1310251,32 @@
             },
             "under_over": {
               "0.5": {
-                "over": 17,
+                "over": 18,
                 "under": 0
               },
               "1.5": {
-                "over": 15,
+                "over": 16,
                 "under": 2
               },
               "2.5": {
                 "over": 11,
-                "under": 6
+                "under": 7
               },
               "3.5": {
                 "over": 5,
-                "under": 12
+                "under": 13
               },
               "4.5": {
                 "over": 2,
-                "under": 15
+                "under": 16
               }
             }
           },
           "against": {
             "total": {
               "home": 20,
-              "away": 8,
-              "total": 28
+              "away": 9,
+              "total": 29
             },
             "average": {
               "home": "2.2",
@@ -1310436,31 +1310286,31 @@
             "minute": {
               "0-15": {
                 "total": 4,
-                "percentage": "13.79%"
+                "percentage": "13.33%"
               },
               "16-30": {
                 "total": 3,
-                "percentage": "10.34%"
+                "percentage": "10.00%"
               },
               "31-45": {
-                "total": 5,
-                "percentage": "17.24%"
+                "total": 4,
+                "percentage": "13.33%"
               },
               "46-60": {
-                "total": 5,
-                "percentage": "17.24%"
+                "total": 7,
+                "percentage": "23.33%"
               },
               "61-75": {
                 "total": 3,
-                "percentage": "10.34%"
+                "percentage": "10.00%"
               },
               "76-90": {
-                "total": 9,
-                "percentage": "31.03%"
+                "total": 8,
+                "percentage": "26.67%"
               },
               "91-105": {
-                "total": null,
-                "percentage": null
+                "total": 1,
+                "percentage": "3.33%"
               },
               "106-120": {
                 "total": null,
@@ -1310469,24 +1310319,24 @@
             },
             "under_over": {
               "0.5": {
-                "over": 12,
+                "over": 13,
                 "under": 5
               },
               "1.5": {
                 "over": 11,
-                "under": 6
+                "under": 7
               },
               "2.5": {
                 "over": 3,
-                "under": 14
+                "under": 15
               },
               "3.5": {
                 "over": 1,
-                "under": 16
+                "under": 17
               },
               "4.5": {
                 "over": 1,
-                "under": 16
+                "under": 17
               }
             }
           }
@@ -1310528,19 +1310378,19 @@
         },
         "penalty": {
           "scored": {
-            "total": 2,
+            "total": 4,
             "percentage": "100.00%"
           },
           "missed": {
             "total": 0,
             "percentage": "0%"
           },
-          "total": 2
+          "total": 4
         },
         "lineups": [
           {
             "formation": "4-2-3-1",
-            "played": 10
+            "played": 11
           },
           {
             "formation": "4-4-1-1",
@@ -1310558,32 +1310408,32 @@
         "cards": {
           "yellow": {
             "0-15": {
-              "total": 2,
-              "percentage": "5.56%"
+              "total": 3,
+              "percentage": "7.89%"
             },
             "16-30": {
               "total": 6,
-              "percentage": "16.67%"
+              "percentage": "15.79%"
             },
             "31-45": {
               "total": 7,
-              "percentage": "19.44%"
+              "percentage": "18.42%"
             },
             "46-60": {
-              "total": 4,
-              "percentage": "11.11%"
+              "total": 5,
+              "percentage": "13.16%"
             },
             "61-75": {
               "total": 7,
-              "percentage": "19.44%"
+              "percentage": "18.42%"
             },
             "76-90": {
               "total": 7,
-              "percentage": "19.44%"
+              "percentage": "18.42%"
             },
             "91-105": {
               "total": 2,
-              "percentage": "5.56%"
+              "percentage": "5.26%"
             },
             "106-120": {
               "total": null,
@@ -1310591,7 +1310441,7 @@
             },
             "": {
               "total": 1,
-              "percentage": "2.78%"
+              "percentage": "2.63%"
             }
           },
           "red": {
@@ -1310630,7 +1310480,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 28
     },
     "606": {
@@ -1314544,17 +1314394,17 @@
           "name": "Grasshoppers",
           "logo": "https://media.api-sports.io/football/teams/1013.png"
         },
-        "form": "DLLLWDWLLLDDDLWLD",
+        "form": "DLLLWDWLLLDDDLWLDW",
         "fixtures": {
           "played": {
-            "home": 8,
+            "home": 9,
             "away": 9,
-            "total": 17
+            "total": 18
           },
           "wins": {
-            "home": 2,
+            "home": 3,
             "away": 1,
-            "total": 3
+            "total": 4
           },
           "draws": {
             "home": 3,
@@ -1314570,39 +1314420,39 @@
         "goals": {
           "for": {
             "total": {
-              "home": 12,
+              "home": 15,
               "away": 10,
-              "total": 22
+              "total": 25
             },
             "average": {
-              "home": "1.5",
+              "home": "1.7",
               "away": "1.1",
-              "total": "1.3"
+              "total": "1.4"
             },
             "minute": {
               "0-15": {
                 "total": 1,
-                "percentage": "4.55%"
+                "percentage": "4.00%"
               },
               "16-30": {
-                "total": 5,
-                "percentage": "22.73%"
+                "total": 6,
+                "percentage": "24.00%"
               },
               "31-45": {
-                "total": 4,
-                "percentage": "18.18%"
+                "total": 3,
+                "percentage": "12.00%"
               },
               "46-60": {
-                "total": 3,
-                "percentage": "13.64%"
+                "total": 4,
+                "percentage": "16.00%"
               },
               "61-75": {
                 "total": 3,
-                "percentage": "13.64%"
+                "percentage": "12.00%"
               },
               "76-90": {
-                "total": 6,
-                "percentage": "27.27%"
+                "total": 8,
+                "percentage": "32.00%"
               },
               "91-105": {
                 "total": null,
@@ -1314615,32 +1314465,32 @@
             },
             "under_over": {
               "0.5": {
-                "over": 15,
+                "over": 16,
                 "under": 2
               },
               "1.5": {
-                "over": 7,
+                "over": 8,
                 "under": 10
               },
               "2.5": {
-                "over": 0,
+                "over": 1,
                 "under": 17
               },
               "3.5": {
                 "over": 0,
-                "under": 17
+                "under": 18
               },
               "4.5": {
                 "over": 0,
-                "under": 17
+                "under": 18
               }
             }
           },
           "against": {
             "total": {
-              "home": 17,
+              "home": 19,
               "away": 20,
-              "total": 37
+              "total": 39
             },
             "average": {
               "home": "2.1",
@@ -1314650,31 +1314500,31 @@
             "minute": {
               "0-15": {
                 "total": 5,
-                "percentage": "13.51%"
+                "percentage": "12.82%"
               },
               "16-30": {
                 "total": 2,
-                "percentage": "5.41%"
+                "percentage": "5.13%"
               },
               "31-45": {
-                "total": 5,
-                "percentage": "13.51%"
+                "total": 6,
+                "percentage": "15.38%"
               },
               "46-60": {
-                "total": 8,
-                "percentage": "21.62%"
+                "total": 9,
+                "percentage": "23.08%"
               },
               "61-75": {
                 "total": 7,
-                "percentage": "18.92%"
+                "percentage": "17.95%"
               },
               "76-90": {
-                "total": 10,
-                "percentage": "27.03%"
+                "total": 9,
+                "percentage": "23.08%"
               },
               "91-105": {
-                "total": null,
-                "percentage": null
+                "total": 1,
+                "percentage": "2.56%"
               },
               "106-120": {
                 "total": null,
@@ -1314683,24 +1314533,24 @@
             },
             "under_over": {
               "0.5": {
-                "over": 14,
+                "over": 15,
                 "under": 3
               },
               "1.5": {
-                "over": 11,
+                "over": 12,
                 "under": 6
               },
               "2.5": {
                 "over": 5,
-                "under": 12
+                "under": 13
               },
               "3.5": {
                 "over": 4,
-                "under": 13
+                "under": 14
               },
               "4.5": {
                 "over": 3,
-                "under": 14
+                "under": 15
               }
             }
           }
@@ -1314721,7 +1314571,7 @@
           },
           "goals": {
             "for": {
-              "home": 2,
+              "home": 3,
               "away": 2
             },
             "against": {
@@ -1314771,37 +1314621,41 @@
           {
             "formation": "4-2-3-1",
             "played": 1
+          },
+          {
+            "formation": "3-1-4-2",
+            "played": 1
           }
         ],
         "cards": {
           "yellow": {
             "0-15": {
               "total": 2,
-              "percentage": "5.41%"
+              "percentage": "5.26%"
             },
             "16-30": {
-              "total": 3,
-              "percentage": "8.11%"
+              "total": 4,
+              "percentage": "10.53%"
             },
             "31-45": {
               "total": 6,
-              "percentage": "16.22%"
+              "percentage": "15.79%"
             },
             "46-60": {
               "total": 8,
-              "percentage": "21.62%"
+              "percentage": "21.05%"
             },
             "61-75": {
               "total": 6,
-              "percentage": "16.22%"
+              "percentage": "15.79%"
             },
             "76-90": {
               "total": 8,
-              "percentage": "21.62%"
+              "percentage": "21.05%"
             },
             "91-105": {
               "total": 4,
-              "percentage": "10.81%"
+              "percentage": "10.53%"
             },
             "106-120": {
               "total": null,
@@ -1314844,7 +1314698,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 34
     },
     "1014": {
@@ -1315840,12 +1315694,12 @@
           "name": "Servette FC",
           "logo": "https://media.api-sports.io/football/teams/2184.png"
         },
-        "form": "LLWDLLWWLWWLDLDDL",
+        "form": "LLWDLLWWLWWLDLDDLL",
         "fixtures": {
           "played": {
-            "home": 8,
+            "home": 9,
             "away": 9,
-            "total": 17
+            "total": 18
           },
           "wins": {
             "home": 3,
@@ -1315858,17 +1315712,17 @@
             "total": 4
           },
           "loses": {
-            "home": 2,
+            "home": 3,
             "away": 6,
-            "total": 8
+            "total": 9
           }
         },
         "goals": {
           "for": {
             "total": {
-              "home": 8,
+              "home": 9,
               "away": 12,
-              "total": 20
+              "total": 21
             },
             "average": {
               "home": "1.0",
@@ -1315878,31 +1315732,31 @@
             "minute": {
               "0-15": {
                 "total": 5,
-                "percentage": "25.00%"
+                "percentage": "23.81%"
               },
               "16-30": {
                 "total": 4,
-                "percentage": "20.00%"
+                "percentage": "19.05%"
               },
               "31-45": {
                 "total": null,
                 "percentage": null
               },
               "46-60": {
-                "total": 1,
-                "percentage": "5.00%"
+                "total": 2,
+                "percentage": "9.52%"
               },
               "61-75": {
                 "total": 4,
-                "percentage": "20.00%"
+                "percentage": "19.05%"
               },
               "76-90": {
-                "total": 6,
-                "percentage": "30.00%"
+                "total": 5,
+                "percentage": "23.81%"
               },
               "91-105": {
-                "total": null,
-                "percentage": null
+                "total": 1,
+                "percentage": "4.76%"
               },
               "106-120": {
                 "total": null,
@@ -1315911,62 +1315765,62 @@
             },
             "under_over": {
               "0.5": {
-                "over": 11,
+                "over": 12,
                 "under": 6
               },
               "1.5": {
                 "over": 6,
-                "under": 11
+                "under": 12
               },
               "2.5": {
                 "over": 2,
-                "under": 15
+                "under": 16
               },
               "3.5": {
                 "over": 1,
-                "under": 16
+                "under": 17
               },
               "4.5": {
                 "over": 0,
-                "under": 17
+                "under": 18
               }
             }
           },
           "against": {
             "total": {
-              "home": 6,
+              "home": 8,
               "away": 17,
-              "total": 23
+              "total": 25
             },
             "average": {
-              "home": "0.8",
+              "home": "0.9",
               "away": "1.9",
               "total": "1.4"
             },
             "minute": {
               "0-15": {
                 "total": 4,
-                "percentage": "17.39%"
+                "percentage": "16.00%"
               },
               "16-30": {
                 "total": null,
                 "percentage": null
               },
               "31-45": {
-                "total": 4,
-                "percentage": "17.39%"
+                "total": 5,
+                "percentage": "20.00%"
               },
               "46-60": {
                 "total": 5,
-                "percentage": "21.74%"
+                "percentage": "20.00%"
               },
               "61-75": {
-                "total": 4,
-                "percentage": "17.39%"
+                "total": 5,
+                "percentage": "20.00%"
               },
               "76-90": {
                 "total": 6,
-                "percentage": "26.09%"
+                "percentage": "24.00%"
               },
               "91-105": {
                 "total": null,
@@ -1315979,24 +1315833,24 @@
             },
             "under_over": {
               "0.5": {
-                "over": 13,
+                "over": 14,
                 "under": 4
               },
               "1.5": {
-                "over": 7,
+                "over": 8,
                 "under": 10
               },
               "2.5": {
                 "over": 2,
-                "under": 15
+                "under": 16
               },
               "3.5": {
                 "over": 1,
-                "under": 16
+                "under": 17
               },
               "4.5": {
                 "over": 0,
-                "under": 17
+                "under": 18
               }
             }
           }
@@ -1316050,7 +1315904,7 @@
         "lineups": [
           {
             "formation": "4-2-3-1",
-            "played": 11
+            "played": 12
           },
           {
             "formation": "4-4-2",
@@ -1316069,31 +1315923,31 @@
           "yellow": {
             "0-15": {
               "total": 3,
-              "percentage": "6.52%"
+              "percentage": "6.12%"
             },
             "16-30": {
-              "total": 7,
-              "percentage": "15.22%"
+              "total": 8,
+              "percentage": "16.33%"
             },
             "31-45": {
-              "total": 12,
-              "percentage": "26.09%"
+              "total": 13,
+              "percentage": "26.53%"
             },
             "46-60": {
-              "total": 3,
-              "percentage": "6.52%"
+              "total": 4,
+              "percentage": "8.16%"
             },
             "61-75": {
-              "total": 9,
-              "percentage": "19.57%"
+              "total": 8,
+              "percentage": "16.33%"
             },
             "76-90": {
-              "total": 8,
-              "percentage": "17.39%"
+              "total": 9,
+              "percentage": "18.37%"
             },
             "91-105": {
               "total": 4,
-              "percentage": "8.70%"
+              "percentage": "8.16%"
             },
             "106-120": {
               "total": null,
@@ -1316136,7 +1315990,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 32
     },
     "396": {
@@ -1345529,12 +1345383,12 @@
                 "percentage": "17.14%"
               },
               "76-90": {
-                "total": 8,
-                "percentage": "22.86%"
+                "total": 9,
+                "percentage": "25.71%"
               },
               "91-105": {
-                "total": 2,
-                "percentage": "5.71%"
+                "total": 1,
+                "percentage": "2.86%"
               },
               "106-120": {
                 "total": null,
@@ -1345712,7 +1345566,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 30
     },
     "4248": {
@@ -1348674,7 +1348528,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 39
     },
     "567": {
@@ -1351423,20 +1351277,20 @@
       },
       "coaches": [
         {
-          "id": 15948,
-          "name": "B. Fodrek",
-          "firstname": "Branislav",
-          "lastname": "Fodrek",
-          "age": 44,
+          "id": 12311,
+          "name": "R. Kováč",
+          "firstname": "Radoslav",
+          "lastname": "Kováč",
+          "age": 46,
           "birth": {
-            "date": "1981-02-05",
-            "place": "Pozsony",
-            "country": "Slovakia"
+            "date": "1979-11-27",
+            "place": "Prague",
+            "country": "Czechia"
           },
-          "nationality": "Slovakia",
-          "height": "182 cm",
-          "weight": "80 kg",
-          "photo": "https://media.api-sports.io/football/coachs/15948.png",
+          "nationality": "Czechia",
+          "height": "189 cm",
+          "weight": "78 kg",
+          "photo": "https://media.api-sports.io/football/coachs/12311.png",
           "team": {
             "id": 782,
             "name": "Slovan Liberec",
@@ -1351449,26 +1351303,35 @@
                 "name": "Slovan Liberec",
                 "logo": "https://media.api-sports.io/football/teams/782.png"
               },
-              "start": "2026-10-01",
+              "start": "2024-05-01",
               "end": null
             },
             {
               "team": {
-                "id": 2257,
-                "name": "DAC 1904",
-                "logo": "https://media.api-sports.io/football/teams/2257.png"
+                "id": 3724,
+                "name": "Pardubice",
+                "logo": "https://media.api-sports.io/football/teams/3724.png"
               },
-              "start": "2024-11-01",
-              "end": "2025-12-01"
+              "start": "2022-09-01",
+              "end": "2024-05-01"
             },
             {
               "team": {
-                "id": 17978,
-                "name": "Slovakia U17",
-                "logo": "https://media.api-sports.io/football/teams/17978.png"
+                "id": 3726,
+                "name": "Táborsko",
+                "logo": "https://media.api-sports.io/football/teams/3726.png"
               },
-              "start": "2019-10-01",
-              "end": "2024-06-01"
+              "start": "2022-06-01",
+              "end": "2022-09-01"
+            },
+            {
+              "team": {
+                "id": 3717,
+                "name": "Opava",
+                "logo": "https://media.api-sports.io/football/teams/3717.png"
+              },
+              "start": "2020-06-01",
+              "end": "2021-06-01"
             }
           ]
         },
@@ -1351824,7 +1351687,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 37
     },
     "1122": {
@@ -1355464,15 +1355327,15 @@
         {
           "id": 1186,
           "name": "J. Krejčí",
-          "firstname": "Jiří",
-          "lastname": "Krejčí",
-          "age": 60,
+          "firstname": null,
+          "lastname": null,
+          "age": null,
           "birth": {
-            "date": "1965-01-10",
+            "date": null,
             "place": null,
-            "country": "Czechia"
+            "country": null
           },
-          "nationality": "Czechia",
+          "nationality": null,
           "height": null,
           "weight": null,
           "photo": "https://media.api-sports.io/football/coachs/1186.png",
@@ -1355488,26 +1355351,8 @@
                 "name": "Pardubice",
                 "logo": "https://media.api-sports.io/football/teams/3724.png"
               },
-              "start": "2015-03-01",
-              "end": "2022-06-01"
-            },
-            {
-              "team": {
-                "id": 3724,
-                "name": "Pardubice",
-                "logo": "https://media.api-sports.io/football/teams/3724.png"
-              },
-              "start": "2014-12-01",
-              "end": "2015-03-01"
-            },
-            {
-              "team": {
-                "id": 3724,
-                "name": "Pardubice",
-                "logo": "https://media.api-sports.io/football/teams/3724.png"
-              },
-              "start": "2013-05-01",
-              "end": "2014-06-01"
+              "start": "2019-07-01",
+              "end": null
             }
           ]
         },
@@ -1355540,47 +1355385,6 @@
               },
               "start": "2017-07-01",
               "end": "2022-08-01"
-            }
-          ]
-        },
-        {
-          "id": 14988,
-          "name": "J. Trousil",
-          "firstname": "Jan",
-          "lastname": "Trousil",
-          "age": 49,
-          "birth": {
-            "date": "1976-04-09",
-            "place": "Kutna Hora",
-            "country": "Czechia"
-          },
-          "nationality": "Czechia",
-          "height": "191 cm",
-          "weight": "88 kg",
-          "photo": "https://media.api-sports.io/football/coachs/14988.png",
-          "team": {
-            "id": 3724,
-            "name": "Pardubice",
-            "logo": "https://media.api-sports.io/football/teams/3724.png"
-          },
-          "career": [
-            {
-              "team": {
-                "id": 3724,
-                "name": "Pardubice",
-                "logo": "https://media.api-sports.io/football/teams/3724.png"
-              },
-              "start": "2026-10-01",
-              "end": null
-            },
-            {
-              "team": {
-                "id": 7379,
-                "name": "Vyškov",
-                "logo": "https://media.api-sports.io/football/teams/7379.png"
-              },
-              "start": "2021-07-01",
-              "end": "2023-04-01"
             }
           ]
         },
@@ -1355669,15 +1355473,15 @@
         {
           "id": 21952,
           "name": "J. Saňák",
-          "firstname": null,
-          "lastname": null,
+          "firstname": "Jiří",
+          "lastname": "Saňák",
           "age": null,
           "birth": {
             "date": null,
             "place": null,
-            "country": null
+            "country": "Czechia"
           },
-          "nationality": null,
+          "nationality": "Czechia",
           "height": null,
           "weight": null,
           "photo": "https://media.api-sports.io/football/coachs/21952.png",
@@ -1356099,7 +1355903,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 32
     },
     "3733": {
@@ -1356839,15 +1356643,15 @@
         {
           "id": 1182,
           "name": "M. Machálek",
-          "firstname": "Miroslav",
-          "lastname": "Machálek",
+          "firstname": null,
+          "lastname": null,
           "age": null,
           "birth": {
             "date": null,
             "place": null,
-            "country": "Czech Republic"
+            "country": null
           },
-          "nationality": "Czech Republic",
+          "nationality": null,
           "height": null,
           "weight": null,
           "photo": "https://media.api-sports.io/football/coachs/1182.png",
@@ -1356863,130 +1356667,8 @@
                 "name": "Líšeň",
                 "logo": "https://media.api-sports.io/football/teams/4257.png"
               },
-              "start": "2018-07-01",
+              "start": "2019-07-01",
               "end": null
-            },
-            {
-              "team": {
-                "id": 7369,
-                "name": "Uničov",
-                "logo": "https://media.api-sports.io/football/teams/7369.png"
-              },
-              "start": "2012-07-01",
-              "end": "2018-06-30"
-            }
-          ]
-        },
-        {
-          "id": 1802,
-          "name": "R. Nadvornik",
-          "firstname": "Roman",
-          "lastname": "Nadvornik",
-          "age": 52,
-          "birth": {
-            "date": "1973-03-21",
-            "place": null,
-            "country": "Czechia"
-          },
-          "nationality": "Czechia",
-          "height": null,
-          "weight": null,
-          "photo": "https://media.api-sports.io/football/coachs/1802.png",
-          "team": {
-            "id": 4257,
-            "name": "Artis",
-            "logo": "https://media.api-sports.io/football/teams/4257.png"
-          },
-          "career": [
-            {
-              "team": {
-                "id": 4257,
-                "name": "Artis",
-                "logo": "https://media.api-sports.io/football/teams/4257.png"
-              },
-              "start": "2026-10-01",
-              "end": null
-            },
-            {
-              "team": {
-                "id": 3717,
-                "name": "Opava",
-                "logo": "https://media.api-sports.io/football/teams/3717.png"
-              },
-              "start": "2025-03-01",
-              "end": null
-            },
-            {
-              "team": {
-                "id": 3726,
-                "name": "Táborsko",
-                "logo": "https://media.api-sports.io/football/teams/3726.png"
-              },
-              "start": "2022-09-01",
-              "end": "2024-10-01"
-            },
-            {
-              "team": {
-                "id": 4258,
-                "name": "Slavoj Vyšehrad",
-                "logo": "https://media.api-sports.io/football/teams/4258.png"
-              },
-              "start": "2020-07-01",
-              "end": "2020-11-01"
-            },
-            {
-              "team": {
-                "id": 3718,
-                "name": "Příbram",
-                "logo": "https://media.api-sports.io/football/teams/3718.png"
-              },
-              "start": "2019-03-01",
-              "end": "2020-02-01"
-            },
-            {
-              "team": {
-                "id": 3716,
-                "name": "Karviná",
-                "logo": "https://media.api-sports.io/football/teams/3716.png"
-              },
-              "start": "2018-07-01",
-              "end": "2018-11-01"
-            },
-            {
-              "team": {
-                "id": 3726,
-                "name": "Táborsko",
-                "logo": "https://media.api-sports.io/football/teams/3726.png"
-              },
-              "start": "2017-01-01",
-              "end": "2018-06-01"
-            },
-            {
-              "team": {
-                "id": 3726,
-                "name": "Táborsko",
-                "logo": "https://media.api-sports.io/football/teams/3726.png"
-              },
-              "start": "2013-04-01",
-              "end": "2013-12-01"
-            },
-            {
-              "team": {
-                "id": 3729,
-                "name": "Viktoria Žižkov",
-                "logo": "https://media.api-sports.io/football/teams/3729.png"
-              },
-              "start": "2011-11-01",
-              "end": "2013-03-01"
-            },
-            {
-              "team": {
-                "id": 3718,
-                "name": "Příbram",
-                "logo": "https://media.api-sports.io/football/teams/3718.png"
-              },
-              "start": "2010-10-01",
-              "end": "2011-04-01"
             }
           ]
         },
@@ -1357091,38 +1356773,6 @@
                 "logo": "https://media.api-sports.io/football/teams/4257.png"
               },
               "start": "2025-04-01",
-              "end": null
-            }
-          ]
-        },
-        {
-          "id": 26052,
-          "name": "Jiri Chytry",
-          "firstname": null,
-          "lastname": null,
-          "age": null,
-          "birth": {
-            "date": null,
-            "place": null,
-            "country": null
-          },
-          "nationality": null,
-          "height": null,
-          "weight": null,
-          "photo": "https://media.api-sports.io/football/coachs/26052.png",
-          "team": {
-            "id": 4257,
-            "name": "Artis",
-            "logo": "https://media.api-sports.io/football/teams/4257.png"
-          },
-          "career": [
-            {
-              "team": {
-                "id": 4257,
-                "name": "Artis",
-                "logo": "https://media.api-sports.io/football/teams/4257.png"
-              },
-              "start": "2026-01-01",
               "end": null
             }
           ]
@@ -1357480,7 +1357130,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 34
     },
     "553": {
@@ -1368392,7 +1368042,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 34
     },
     "437": {
@@ -1370837,7 +1370487,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 33
     },
     "442": {
@@ -1429715,7 +1429365,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 31
     },
     "2329": {
@@ -1453632,24 +1453282,24 @@
                 "percentage": "16.67%"
               },
               "31-45": {
-                "total": 6,
-                "percentage": "12.50%"
+                "total": 5,
+                "percentage": "10.42%"
               },
               "46-60": {
-                "total": 10,
-                "percentage": "20.83%"
-              },
-              "61-75": {
-                "total": 7,
-                "percentage": "14.58%"
-              },
-              "76-90": {
                 "total": 11,
                 "percentage": "22.92%"
               },
+              "61-75": {
+                "total": 8,
+                "percentage": "16.67%"
+              },
+              "76-90": {
+                "total": 8,
+                "percentage": "16.67%"
+              },
               "91-105": {
-                "total": null,
-                "percentage": null
+                "total": 2,
+                "percentage": "4.17%"
               },
               "106-120": {
                 "total": null,
@@ -1453700,24 +1453350,24 @@
                 "percentage": "14.29%"
               },
               "31-45": {
-                "total": 7,
-                "percentage": "14.29%"
+                "total": 6,
+                "percentage": "12.24%"
               },
               "46-60": {
-                "total": 5,
-                "percentage": "10.20%"
+                "total": 6,
+                "percentage": "12.24%"
               },
               "61-75": {
                 "total": 10,
                 "percentage": "20.41%"
               },
               "76-90": {
-                "total": 16,
-                "percentage": "32.65%"
+                "total": 13,
+                "percentage": "26.53%"
               },
               "91-105": {
-                "total": null,
-                "percentage": null
+                "total": 3,
+                "percentage": "6.12%"
               },
               "106-120": {
                 "total": null,
@@ -1453899,7 +1453549,7 @@
           }
         }
       },
-      "updated_at": "2026-12-16T21:17:20.033127+00:00",
+      "updated_at": "2026-12-24T00:33:33.454001+00:00",
       "squad_count": 33
     },
     "1611": {
